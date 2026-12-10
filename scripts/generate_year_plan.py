@@ -553,6 +553,48 @@ CURATED_COPY = {
         "Faithful God, clear away what competes for our trust and lead our household back to You.",
         "What distraction most often pulls our family's attention away from God?",
     ),
+    29: (
+        "How do favoritism, Joseph's dreams, and his brothers' jealousy create tension in the family?",
+        "Name one strength in each person and practice celebrating it without comparison.",
+        "God, free our family from jealousy and teach us to use every gift with humility.",
+        "When does comparison make it difficult to celebrate someone else?",
+    ),
+    30: (
+        "How do the brothers' harmful choices change Joseph's life, and where might hope still remain?",
+        "Write a safe-help plan naming a trusted adult and one action to take when someone is harmed.",
+        "God who sees, stay near people who are hurt and give us courage to seek safe and truthful help.",
+        "How can our family respond safely when someone is treated unfairly?",
+    ),
+    31: (
+        "How does Joseph choose integrity, leave an unsafe situation, and remain faithful through false accusation?",
+        "Practice one clear boundary sentence: 'No. I need to leave and tell a trusted adult.'",
+        "God of truth, give us courage to choose integrity, honor wise boundaries, and seek help when needed.",
+        "Which trusted adults can help us when a situation feels unsafe or dishonest?",
+    ),
+    32: (
+        "How does Joseph faithfully help others even while he waits and feels forgotten?",
+        "Encourage someone whose quiet work or kindness may be overlooked.",
+        "Faithful God, help us serve well while waiting and remember people who feel forgotten.",
+        "How can we notice and encourage someone whose contribution is easily missed?",
+    ),
+    33: (
+        "How does God give Joseph wisdom to understand the warning and prepare Egypt for famine?",
+        "Make a simple prepare-and-share plan for one household resource.",
+        "Wise God, guide our planning so that preparation makes us calm, responsible, and generous.",
+        "What can our family prepare wisely without becoming fearful?",
+    ),
+    34: (
+        "How does meeting Joseph again awaken the brothers' memory, guilt, and need for truthful change?",
+        "Write one sentence that takes responsibility without blaming someone else.",
+        "God of mercy, bring hidden wrongs into truth and lead us toward honest repair.",
+        "What is the difference between feeling sorry and taking responsibility?",
+    ),
+    35: (
+        "How can Joseph offer mercy while still naming the harm, and how does he recognize God's larger work?",
+        "Draw two arrows: one for a harmful choice and one for a wise, safe step toward healing.",
+        "God of restoration, help us forgive wisely, keep healthy boundaries, and trust You to bring good from harm.",
+        "What can forgiveness look like when trust and safety still need time?",
+    ),
 }
 
 
