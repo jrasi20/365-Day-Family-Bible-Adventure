@@ -6,6 +6,47 @@ This file gives Claude or another contributor enough context to make useful chan
 
 Read `INTERACTIVE_PRODUCT_SPEC.md` and `CONTENT_ARCHITECTURE.md` before changing features or content.
 
+## Repository and current baseline
+
+- Public repository: `https://github.com/jrasi20/365-Day-Family-Bible-Adventure`
+- Current local baseline commit: `93949d5`
+- Default branch: `main`
+- Deployment target: GitHub Pages through `.github/workflows/pages.yml`
+- Demo access code: `ADVENTURE-365`
+- Canonical production content: `data/year-plan.json`
+
+The repository is no longer an empty scaffold. The browser prototype has been manually exercised with the complete 365-day data set, including the Day 365 finale. Do not replace the app wholesale or reintroduce a competing content array.
+
+### Working now
+
+- Buyer-code and family-name onboarding
+- Runtime loading and basic validation of all 365 canonical records
+- Dashboard with current day, completion count, progress ring and streak
+- Full 365-day journey map and day revisiting
+- Read, Discover, Do and Pray guided daily flow
+- Intentional completion, stars and local progress persistence
+- Week-derived family huddle form with saved local responses
+- Prayer/praise entry, answered-prayer status and local persistence
+- Basic SOAP entry creation and display
+- Basic milestone badges and certificate preview
+- Responsive navigation and reduced-motion CSS
+- GitHub Pages packaging workflow
+
+### Prototype limitations Claude should address
+
+- `SAMPLE_DAYS` remains only as an offline/failure fallback; production normally loads the canonical JSON.
+- State is a single localStorage object; journal-scale storage has not moved to IndexedDB.
+- SOAP and prayer tools lack full edit, delete, search, filtering and robust validation.
+- Badges are count-threshold prototypes without comprehensive tests.
+- Huddles use a shared interaction shell and need richer week-specific content.
+- Backup/restore, PWA manifest, service worker, offline UI and certificate export are not implemented.
+- The access code is a low-security client-side gate and must not be presented as strong account security.
+- There is no automated browser test suite yet.
+
+### Print coordination now in the repository
+
+The print edition is actively being produced in `production/`. Approved raster anchors, untouched AI renders, 300-DPI print-safe files and the continuation prompt system are versioned there. Claude should treat `data/year-plan.json` as the alignment contract and must not alter canonical daily content without flagging which print pages require regeneration.
+
 ## Current vision
 
 The project is a 365-day family Bible mega bundle with two coordinated products:
@@ -140,22 +181,24 @@ Changes must preserve all of the following:
 
 ### P0 - Required foundation
 
-- [ ] Validate `year-plan.json` against a documented schema.
-- [ ] Replace any embedded sample content with the canonical content loader.
-- [ ] Build an accessible household onboarding flow.
-- [ ] Implement deterministic progress storage for completed day IDs.
-- [ ] Implement the five-step daily experience.
-- [ ] Implement start/continue navigation and day revisiting.
-- [ ] Add responsive phone, tablet, and desktop layouts.
-- [ ] Add automated checks for 365 unique sequential days.
+- [x] Validate all 365 records during deterministic content generation.
+- [x] Load production content from canonical `year-plan.json`.
+- [x] Build the first accessible household onboarding flow.
+- [x] Implement deterministic local progress for completed day IDs.
+- [x] Implement the guided daily experience and completion action.
+- [x] Implement start/continue navigation and day revisiting.
+- [x] Add responsive phone, tablet and desktop layouts.
+- [x] Add automated generation checks for 365 unique sequential days.
+- [ ] Extract validation into a focused command/test that CI can run without regenerating content.
+- [ ] Remove fallback duplication risk by generating the fallback from canonical data or replacing it with a clear error-state strategy.
 
 ### P1 - Core mega-bundle experience
 
-- [ ] Implement 52 weekly huddles from canonical week boundaries.
-- [ ] Build the year journey map and dashboard progress ring.
+- [x] Derive basic weekly huddles from canonical week boundaries.
+- [x] Build the year journey map and dashboard progress ring.
 - [ ] Implement badges and milestones with unit tests.
-- [ ] Implement SOAP journal CRUD and search.
-- [ ] Implement prayer and praise tracker CRUD and filters.
+- [ ] Complete SOAP journal CRUD, search and IndexedDB migration.
+- [ ] Complete prayer and praise CRUD, filters and IndexedDB migration.
 - [ ] Implement versioned JSON backup and restore.
 - [ ] Add printable progress and journal views.
 - [ ] Build the Day 365 certificate preview and print export.
@@ -296,4 +339,12 @@ Ask the product owner before:
 
 ## Immediate recommended next move
 
-After the initial repository commit, the best next contribution is the canonical data validator plus a content repository module. Together they protect the most important invariant: the printable and interactive products must remain one synchronized 365-day experience.
+Start with a focused interactive hardening branch:
+
+1. Extract a non-mutating canonical content validator and add it to CI.
+2. Split `app/app.js` into content, storage, progress and rendering modules without changing buyer-facing behavior.
+3. Add unit tests for content loading, week boundaries, Day 365 and duplicate completion.
+4. Add a versioned IndexedDB storage adapter plus migration from the existing localStorage state.
+5. Keep the existing visual identity and verify one phone and one desktop viewport after every UI change.
+
+Before coding, record the exact files you will touch so print production and interactive development can proceed in parallel without merge collisions.
