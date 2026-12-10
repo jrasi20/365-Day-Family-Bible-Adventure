@@ -16,12 +16,20 @@ This directory contains the approved visual anchors and final raster exports for
 
 - `pages/001-thank-you-cover.png`
 - `pages/day-001-light-breaks-in.png`
+- `pages/day-002-world-full-of-life.png`
+- `pages/day-003-made-in-gods-image.png`
+- `pages/day-004-gift-of-rest.png`
+- `pages/day-005-garden-home.png`
+- `pages/day-006-made-for-relationship.png`
+- `pages/day-007-wonder-at-creator.png`
 - `pages/week-01-devotional.png`
 - `pages/week-01-huddle.png`
 - `listing-images/01-etsy-hero.png`
 - `listing-images/02-whats-included.png`
 
 All future page generations should use the cover and Day 1 images as visual references to prevent style drift.
+
+Week 1 is now complete: devotional → Days 1–7 → family huddle.
 
 ## Print-safe normalization
 
