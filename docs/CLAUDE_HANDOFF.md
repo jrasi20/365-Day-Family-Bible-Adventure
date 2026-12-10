@@ -9,7 +9,7 @@ Read `INTERACTIVE_PRODUCT_SPEC.md` and `CONTENT_ARCHITECTURE.md` before changing
 ## Repository and current baseline
 
 - Public repository: `https://github.com/jrasi20/365-Day-Family-Bible-Adventure`
-- Current local baseline commit: `93949d5`
+- Current production baseline is the latest `main`; run `git pull --ff-only` and `git log -1` before branching.
 - Default branch: `main`
 - Deployment target: GitHub Pages through `.github/workflows/pages.yml`
 - Demo access code: `ADVENTURE-365`
@@ -57,6 +57,17 @@ The project is a 365-day family Bible mega bundle with two coordinated products:
 The interactive companion is the primary software product. It guides families through the same daily sequence as the print bundle: Read, Discover, Do, Pray, and Mark Complete.
 
 The first release is intentionally not a broad digital planner. A reusable faith planner is a future premium expansion.
+
+### Confirmed print/interactive split
+
+Do not expand the core printable to 700+ pages. The approved strategy is a modular, approximately 500-page print product plus a richer interactive companion:
+
+- Print contains all 365 guided days, 52 devotionals, 52 huddles, 12 monthly check-ins and a small reusable bonus pack.
+- The 52 weekly quizzes live primarily in the interactive companion with instant, gentle feedback.
+- Prayer/praise and SOAP are ongoing interactive journals with full CRUD, search, filters, backup and export.
+- Weekly digital Scripture cards and bookmark rewards may unlock in the app; only a curated sample set belongs in the core print files.
+- One printable quiz and prayer/praise sample may be retained to demonstrate the bonus system.
+- The product must be delivered in monthly or quarterly files so buyers can print only what they need.
 
 ## Product principles
 
@@ -199,6 +210,8 @@ Changes must preserve all of the following:
 - [ ] Implement badges and milestones with unit tests.
 - [ ] Complete SOAP journal CRUD, search and IndexedDB migration.
 - [ ] Complete prayer and praise CRUD, filters and IndexedDB migration.
+- [ ] Add 52 canonical week-aligned cooperative quizzes with explanations and no perfect-score gate.
+- [ ] Add weekly digital Scripture-card/bookmark rewards with accessible download-on-demand output.
 - [ ] Implement versioned JSON backup and restore.
 - [ ] Add printable progress and journal views.
 - [ ] Build the Day 365 certificate preview and print export.
@@ -274,6 +287,10 @@ Make focused fixes and document remaining issues.
 ### Task F - Weekly huddle engine
 
 Derive huddles from canonical day/week data instead of hard-coded ranges. Add tests around week boundaries and Day 365.
+
+### Task G - Weekly quiz engine
+
+Create a data-driven quiz module with one cooperative quiz per canonical week. Questions must align with that week's printed readings, provide gentle explanations, save completion without requiring a perfect score, and include tests for week boundaries and repeat attempts.
 
 ## Work process
 

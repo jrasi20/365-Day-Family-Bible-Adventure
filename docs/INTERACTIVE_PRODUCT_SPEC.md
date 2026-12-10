@@ -22,6 +22,7 @@ The mega bundle includes the complete interactive companion:
 
 - Days 1-365 aligned with the print edition
 - 52 weekly huddles plus a final celebration
+- 52 cooperative, passage-aligned weekly quizzes with gentle feedback
 - Household profiles and shared progress
 - Daily stars, streaks, milestones, and badges
 - Family discussion prompts and practical actions
@@ -29,6 +30,7 @@ The mega bundle includes the complete interactive companion:
 - Prayer and praise tracking
 - Completion certificate
 - Backup and export tools
+- Weekly digital Scripture-card and bookmark rewards, with optional download-on-demand printing
 
 ### Future premium faith planner
 
@@ -199,6 +201,8 @@ Rules:
 - Do not gate daily completion behind perfect quiz performance.
 - Avoid time pressure for young readers.
 
+The weekly quiz is interactive-first. The core printable may include one sample quiz, but the production app owns all 52 quizzes so buyers receive feedback without adding 52 more required print pages.
+
 ## SOAP journal
 
 SOAP entries are private household data.
@@ -222,6 +226,8 @@ Capabilities:
 
 Autosave drafts locally and visibly indicate when an entry is saved.
 
+The SOAP journal is interactive-first. The printable bundle provides a small number of reusable SOAP templates rather than 52 near-duplicate weekly sheets.
+
 ## Prayer and praise tracker
 
 Prayer records include:
@@ -235,6 +241,8 @@ Prayer records include:
 - Praise/reflection note
 
 The interface should celebrate answered prayers without exposing private details on public or shared screens. Provide filters and a printable/exportable view.
+
+Prayer and praise tracking is interactive-first. The printable bundle provides reusable templates and one polished sample instead of repeating the same worksheet every week.
 
 ## Badges and celebrations
 

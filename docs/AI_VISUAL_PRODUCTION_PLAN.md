@@ -13,10 +13,23 @@ Every customer-facing printable page is generated as finished raster artwork. Co
 | Weekly devotionals | 52 | One before each seven-day sequence |
 | Weekly family huddles | 52 | One after each seven-day sequence |
 | Monthly check-ins | 12 | Prayer, praise, growth and next-month intention |
-| SOAP and prayer tools | 15–25 | Adult, family and child variations plus reusable journal pages |
-| Bonuses | 20–35 | Bookmarks, cards, trackers, calendars, reading lists and certificate |
+| Reusable study tools | 4–8 | Family and child SOAP, prayer, praise and gratitude templates; buyers reprint only what they need |
+| Print bonuses | 8–15 | A curated set of bookmarks, Scripture cards, trackers, reading lists and certificate |
 
-Expected final size: approximately **525–550 printable pages**.
+Expected final size: approximately **495–510 printable pages**. Files should be divided by month or quarter so families can print only the section they are using.
+
+## Interactive-first extras
+
+These features belong in the interactive companion instead of being repeated 52 times in the printable core:
+
+- 52 passage-aligned weekly quizzes with instant feedback
+- Ongoing prayer, praise and answered-prayer journal
+- Repeatable SOAP journal with searchable saved entries
+- Progress dashboard, streaks, badges and family milestones
+- Weekly digital Scripture cards and bookmark rewards
+- Optional download-on-demand bonus pages for families that want extra printing
+
+One finished quiz page and one prayer-and-praise page may be included as printable samples. They should not be multiplied across all 52 weeks in the core PDF.
 
 ## Sequence
 
@@ -26,8 +39,9 @@ Expected final size: approximately **525–550 printable pages**.
 4. Week 1 huddle
 5. Repeat the devotional → seven days → huddle rhythm through Week 52
 6. Day 365 year-end celebration
-7. Monthly and reusable tools
-8. Final certificate
+7. Monthly check-ins and reusable tools
+8. Curated bookmark and Scripture-card bonus pack
+9. Final certificate
 
 ## Quality gates
 
