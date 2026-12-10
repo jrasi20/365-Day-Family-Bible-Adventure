@@ -511,6 +511,48 @@ CURATED_COPY = {
         "Provider God, help us trust Your goodness, listen wisely, and notice the provision You give.",
         "What is difficult to surrender, and how can we seek God with trust, safety, and wisdom?",
     ),
+    22: (
+        "How do prayer, patient guidance, and Rebekah's generous service shape this unfolding story?",
+        "Do one helpful task before being asked and notice how ordinary service can bless someone.",
+        "Guiding God, direct our choices and make us generous in the ordinary opportunities You provide.",
+        "Where might God be guiding us through prayer, wisdom, and practical service?",
+    ),
+    23: (
+        "How does Esau trade something lasting for immediate satisfaction, and what warning does that give us?",
+        "Make two columns labeled 'Now' and 'Later' for one decision; consider both before choosing.",
+        "Wise God, slow us down when strong feelings tempt us to trade lasting good for quick relief.",
+        "Which decision needs patience because its consequences will last?",
+    ),
+    24: (
+        "How do favoritism, deception, and hurried desire fracture trust within Isaac's family?",
+        "Practice a repair sentence: 'I told the truth about ____. I am sorry. How can I make it right?'",
+        "God of truth, expose deception in us and give our family courage to confess, repair, and change.",
+        "How can we build a home where truth is safer than pretending?",
+    ),
+    25: (
+        "How does God meet Jacob when he is alone and assure him of presence, promise, and purpose?",
+        "Draw a stairway of paper steps and write one truth about God's presence on each step.",
+        "God who is near, meet us in uncertain places and help us remember that we are not alone.",
+        "Where do we most need to remember God's presence today?",
+    ),
+    26: (
+        "How does Jacob's night of struggle change his name, his walk, and the way he faces the future?",
+        "Write one honest question for God and one dependable truth you can hold while you wait.",
+        "God who meets us in struggle, transform our fear and teach us to cling to Your grace.",
+        "How can a difficult struggle shape us without defining us?",
+    ),
+    27: (
+        "How do humility, courage, and unexpected welcome open a path toward reconciliation?",
+        "Practice both parts of repair: a sincere apology and a gracious, safe response.",
+        "God of reconciliation, soften our hearts and guide us toward truthful, wise, and peaceful repair.",
+        "Which relationship needs a careful next step toward peace?",
+    ),
+    28: (
+        "Why does Jacob call his household to remove false gods and return together to worship at Bethel?",
+        "Choose one distraction to set aside for a day and replace it with a family reminder of God.",
+        "Faithful God, clear away what competes for our trust and lead our household back to You.",
+        "What distraction most often pulls our family's attention away from God?",
+    ),
 }
 
 
