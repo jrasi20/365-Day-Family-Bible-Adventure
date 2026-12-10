@@ -22,12 +22,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate the canonical 365-day plan
+        run: |
+          python scripts/validate_year_plan.py
+          python -m unittest discover tests
       - name: Build static artifact
         shell: bash
         run: |
           mkdir -p dist/data
           cp -R app/. dist/
-          cp data/year-plan.json dist/data/year-plan.json
+          cp data/year-plan.json data/weeks.json dist/data/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
