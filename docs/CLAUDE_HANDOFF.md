@@ -213,32 +213,42 @@ Changes must preserve all of the following:
 - [x] Implement start/continue navigation and day revisiting.
 - [x] Add responsive phone, tablet and desktop layouts.
 - [x] Add automated generation checks for 365 unique sequential days.
-- [ ] Extract validation into a focused command/test that CI can run without regenerating content.
-- [ ] Remove fallback duplication risk by generating the fallback from canonical data or replacing it with a clear error-state strategy.
+- [x] Extract validation into a focused command/test that CI can run without regenerating content.
+- [x] Remove fallback duplication risk by generating the fallback from canonical data or replacing it with a clear error-state strategy.
 
 ### P1 - Core mega-bundle experience
 
 - [x] Derive basic weekly huddles from canonical week boundaries.
 - [x] Build the year journey map and dashboard progress ring.
-- [ ] Implement badges and milestones with unit tests.
-- [ ] Complete SOAP journal CRUD, search and IndexedDB migration.
-- [ ] Complete prayer and praise CRUD, filters and IndexedDB migration.
+- [x] Implement badges and milestones with unit tests.
+- [x] Complete SOAP journal CRUD, search and IndexedDB migration.
+- [x] Complete prayer and praise CRUD, filters and IndexedDB migration.
 - [ ] Add 52 canonical week-aligned cooperative quizzes with explanations and no perfect-score gate.
 - [ ] Add weekly digital Scripture-card/bookmark rewards with accessible download-on-demand output.
-- [ ] Implement versioned JSON backup and restore.
-- [ ] Add printable progress and journal views.
-- [ ] Build the Day 365 certificate preview and print export.
+- [x] Implement versioned JSON backup and restore.
+- [x] Add printable progress and journal views.
+- [x] Build the Day 365 certificate preview and print export.
 
 ### P2 - Production readiness
 
-- [ ] Add application manifest and offline service worker.
+- [x] Add application manifest and offline service worker.
 - [ ] Add content caching and explicit offline state.
 - [ ] Run keyboard, contrast, zoom, and reduced-motion audits.
-- [ ] Test storage migration and backup round trips.
+- [x] Test storage migration and backup round trips.
 - [ ] Add error boundaries and friendly recovery states.
 - [ ] Add cross-browser and responsive test coverage.
-- [ ] Document buyer access-code validation and threat limits.
-- [ ] Document deployment, rollback, and recovery.
+- [x] Document buyer access-code validation and threat limits.
+- [x] Document deployment, rollback, and recovery.
+
+### Status (2026-12-10, Claude)
+
+Interactive companion v1 is built: see `CHANGELOG.md` and `app/README.md` (architecture, checks, deploy,
+network requests, access-code limits). Still open in P2: per-view error boundaries, a manual keyboard and
+screen-reader audit on real devices, and Safari/Firefox coverage (automation is Chromium only).
+
+**Alignment blocker found:** the approved print page `production/pages/day-001-light-breaks-in.png` uses
+different Discover / Do / Pray / Family Question wording than Day 1 in `data/year-plan.json`. One of them
+must change before release, and print pages should be generated from the canonical record.
 
 ### P3 - Post-launch options
 

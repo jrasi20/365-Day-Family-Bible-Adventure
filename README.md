@@ -37,7 +37,7 @@ This initial repository establishes the content system, print scope, interactive
 
 ## Local preview
 
-Open `app/index.html` in a browser. The initial app uses an embedded sample dataset and localStorage. A later integration step will load `data/year-plan.json` through the deployed site.
+From the repository root run `py -m http.server 8365` and open `http://localhost:8365/app/`. See `app/README.md` for checks, deployment and architecture, and `ASSET_REQUESTS.md` for the art and audio wish list.
 
 ## GitHub Pages
 

@@ -10,3 +10,8 @@ print/generated/
 __pycache__/
 *.py[cod]
 
+
+# buyer delivery files (access code, QR) never go to the public repo
+_etsy_delivery/
+qa/out/
+_incoming/
