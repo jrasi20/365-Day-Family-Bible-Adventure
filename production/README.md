@@ -15,21 +15,15 @@ This directory contains the approved visual anchors and final raster exports for
 ## Current approved anchors
 
 - `pages/001-thank-you-cover.png`
-- `pages/day-001-light-breaks-in.png`
-- `pages/day-002-world-full-of-life.png`
-- `pages/day-003-made-in-gods-image.png`
-- `pages/day-004-gift-of-rest.png`
-- `pages/day-005-garden-home.png`
-- `pages/day-006-made-for-relationship.png`
-- `pages/day-007-wonder-at-creator.png`
-- `pages/week-01-devotional.png`
-- `pages/week-01-huddle.png`
-- `listing-images/01-etsy-hero.png`
-- `listing-images/02-whats-included.png`
+- `pages/week-01-family-devotional-combined.png`
+- `pages/week-01-days-01-04.png`
+- `pages/week-01-days-05-07.png`
 
-All future page generations should use the cover and Day 1 images as visual references to prevent style drift.
+All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Week 1 is now complete: devotional → Days 1–7 → family huddle.
+Week 1 is now complete in the approved three-page rhythm: all-in-one family devotional → Days 1–4 → Days 5–7.
+
+The earlier one-day-per-page Week 1 images, separate devotional, separate huddle and existing Etsy gallery images are retained only as legacy prototypes. They must not be assembled into the 190-page production PDF or used to advertise the new page count. The Etsy gallery will be regenerated after the condensed print system is approved.
 
 ## Print-safe normalization
 

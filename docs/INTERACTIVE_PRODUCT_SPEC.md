@@ -21,7 +21,7 @@ The experience should feel joyful, achievable, family-centered, and premium with
 The mega bundle includes the complete interactive companion:
 
 - Days 1-365 aligned with the print edition
-- 52 weekly huddles plus a final celebration
+- 52 expanded weekly huddles plus a final celebration, aligned with the condensed huddle section on each printed weekly devotional page
 - 52 cooperative, passage-aligned weekly quizzes with gentle feedback
 - Household profiles and shared progress
 - Daily stars, streaks, milestones, and badges
@@ -166,6 +166,8 @@ Do not punish families for missed days. Use grace-oriented language and provide 
 ## Weekly huddles
 
 Each weekly huddle occurs after the associated daily sequence and must match the printed huddle.
+
+The printable edition places a concise mini-huddle on the same page as that week's family devotional. The interactive companion provides the elaborate version with saved responses, quiz feedback, celebrations and reward unlocks.
 
 Every huddle should include:
 

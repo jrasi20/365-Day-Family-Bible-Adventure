@@ -2,34 +2,29 @@
 
 ## Target product
 
-A premium **500+ page** printable yearlong family Bible adventure organized into twelve monthly books and five Etsy delivery packages.
+A premium **190-page** printable yearlong family Bible adventure organized into twelve monthly books and a reusable bonus pack.
 
 ## Proposed page architecture
 
-- Welcome, contents, how-to, goals, covenant, year map, and tracker pages.
-- 4 quarterly overview pages.
-- 52 weekly devotionals.
-- 365 daily adventure pages.
-- 52 weekly family huddles.
+- 6 opening pages: welcome, contents, how-to, goals, covenant and year map.
+- 52 all-in-one weekly family devotional pages.
+- 105 grouped daily-reading pages: two per full week plus Day 365.
 - 12 monthly reflection and celebration pages.
-- 4 quarterly reflection pages.
-- SOAP pages for adults, families, and children.
-- Prayer journal, ACTS prayer, prayer-and-praise tracker, answered-prayer log.
-- Scripture bookmarks and cards.
-- Bible books tracker, sermon notes, gratitude pages, grace days, and notes.
-- Final certificate as the last page.
+- 8 reusable SOAP, prayer, praise, gratitude, quiz-response and sermon-note tools.
+- 6 bonus pages of Scripture cards, bookmarks, trackers and reading lists.
+- 1 final certificate.
 
-Expected scope: approximately 510-530 pages depending on bonus-page count.
+Locked scope: **190 pages**.
 
 ## Weekly order
 
 Every week must be sequential and self-contained:
 
-1. Weekly devotional.
-2. Daily pages for that week.
-3. Weekly family huddle.
+1. All-in-one weekly family devotional, including a mini-huddle.
+2. Grouped daily-reading page for the first four days.
+3. Grouped daily-reading page for the final three days.
 
-No daily page may cross a weekly or monthly file boundary.
+No grouped page may cross a weekly or monthly file boundary.
 
 ## Monthly delivery
 

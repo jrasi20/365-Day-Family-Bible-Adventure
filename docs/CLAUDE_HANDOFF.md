@@ -60,9 +60,12 @@ The first release is intentionally not a broad digital planner. A reusable faith
 
 ### Confirmed print/interactive split
 
-Do not expand the core printable to 700+ pages. The approved strategy is a modular, approximately 500-page print product plus a richer interactive companion:
+Do not expand the core printable to 700+ pages. The approved strategy is a modular, approximately 190-page print product plus a richer interactive companion:
 
-- Print contains all 365 guided days, 52 devotionals, 52 huddles, 12 monthly check-ins and a small reusable bonus pack.
+- Print contains all 365 guided days on 105 grouped reading pages, 52 multipurpose weekly family devotional pages, 12 monthly check-ins and a small reusable bonus pack.
+- Each full week uses exactly three core print pages: one weekly family devotional, one grouped page for the first four days and one grouped page for the final three days.
+- Grouped pages must never cross weekly boundaries.
+- Each weekly page combines the devotional, Big Truth, discussion, activity, mini-huddle, prayer focus and compact SOAP prompt. Do not create a separate printed huddle page for every week.
 - The 52 weekly quizzes live primarily in the interactive companion with instant, gentle feedback.
 - Prayer/praise and SOAP are ongoing interactive journals with full CRUD, search, filters, backup and export.
 - Weekly digital Scripture cards and bookmark rewards may unlock in the app; only a curated sample set belongs in the core print files.

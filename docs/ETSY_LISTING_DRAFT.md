@@ -8,7 +8,7 @@
 
 - Suggested launch price: **$9.99** for the first sales and reviews
 - Suggested regular price after validation: **$14.99–$19.99**
-- Do not use the $2.99 price from the 30-day product; this edition contains a full year, approximately 500 printable pages and an interactive companion.
+- Do not use the $2.99 price from the 30-day product; this edition contains a full year, approximately 190 printable pages and an interactive companion.
 
 ## Short opening
 
@@ -18,14 +18,13 @@ The 2027 365-Day Family Bible Adventure combines a complete printable reading sy
 
 ## What buyers receive
 
-- 365 daily Bible adventures
-- 52 weekly family devotionals
-- 52 family huddles
+- 365 daily Bible adventures arranged on 105 printer-friendly grouped reading pages
+- 52 all-in-one weekly family devotional pages with discussion, mini-huddle, activity, prayer and SOAP prompts
 - 12 monthly check-ins
-- Reusable SOAP, prayer, praise and gratitude pages
+- Reusable SOAP, prayer, praise, gratitude, quiz-response and sermon-note pages
 - Curated bookmarks, Scripture cards, reading trackers and completion certificate
 - Interactive companion with 52 weekly quizzes, repeatable SOAP and prayer journals, progress, badges, streaks and family activities
-- Approximately 500 US Letter printable pages, delivered in manageable sections so buyers print only what they need
+- Approximately 190 US Letter printable pages, delivered in manageable sections so buyers print only what they need
 
 ## Why families will love it
 
@@ -35,6 +34,7 @@ The 2027 365-Day Family Bible Adventure combines a complete printable reading sy
 - Connects the printable pages and digital experience to the same 365-day sequence
 - Builds a visible record of prayers, discoveries and spiritual growth
 - Avoids unnecessary repeated printing: ongoing quizzes and journals live in the interactive companion
+- Uses only three core pages per week: one family devotional plus two grouped daily-reading pages
 
 ## Important digital-product note
 
@@ -61,8 +61,8 @@ This is a digital download. No physical journal, book, tablet or printed product
 1. 365-day mega-bundle hero
 2. What is included
 3. How the printable and interactive companion work together
-4. 365 daily Read–Discover–Do–Pray pages
-5. 52 devotionals and 52 huddles
+4. 365 daily adventures on printer-friendly grouped pages
+5. 52 all-in-one weekly family devotionals
 6. Reusable SOAP, prayer and monthly reflection pages
 7. Bookmarks, Scripture cards, trackers and certificate
 8. 52 interactive quizzes, journal, badges and progress

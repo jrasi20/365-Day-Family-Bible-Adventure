@@ -120,22 +120,16 @@ The recommended production structure is modular rather than one enormous upload 
 4. **Quarter 3: Days 183-273**
 5. **Quarter 4: Days 274-365**
 
-### Reusable companion pages
+### Printable companion pages
 
-- 52 weekly devotionals
-- 52 weekly family huddles
-- Adult, family, and child SOAP pages
-- Prayer journal and answered-prayer tracker
-- Gratitude and praise pages
-- Scripture memory cards and bookmarks
-- Books of the Bible tracker
-- Sermon and reflection notes
-- Grace-day and catch-up pages
-- Quarterly reflection pages
-- Midyear celebration
-- Year-end certificate
+- 52 all-in-one weekly family devotionals with mini-huddles
+- 105 grouped daily-reading pages: two per full week plus Day 365
+- 12 monthly reflection pages
+- 8 reusable SOAP, prayer, praise, gratitude, quiz-response and sermon-note tools
+- 6 curated Scripture-card, bookmark, tracker and reading-list bonus pages
+- Final certificate
 
-The exact final page count is a production decision. Page count should be determined after testing legibility, Etsy's per-file upload limits, and whether daily layouts use one day per page or multi-day spreads.
+The approved printable contains exactly 190 pages. Each full week uses three core pages: one all-in-one family devotional, one grouped reading page for the first four days and one grouped reading page for the final three days. Grouped pages never cross weekly boundaries.
 
 ## Interactive companion architecture
 

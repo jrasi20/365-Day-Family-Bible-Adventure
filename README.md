@@ -49,5 +49,5 @@ Read `docs/CLAUDE_HANDOFF.md` before making changes. Keep work scoped, preserve 
 
 ## Production assets
 
-Approved AI-generated raster pages and Etsy gallery images live in `production/`. See `docs/AI_VISUAL_PRODUCTION_PLAN.md` for the approximately 500-page modular print plan and `docs/ETSY_LISTING_DRAFT.md` for the listing copy and gallery sequence.
+Approved AI-generated raster pages and Etsy gallery images live in `production/`. See `docs/AI_VISUAL_PRODUCTION_PLAN.md` for the approximately 190-page modular print plan and `docs/ETSY_LISTING_DRAFT.md` for the listing copy and gallery sequence.
 

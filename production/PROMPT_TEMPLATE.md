@@ -3,8 +3,8 @@
 Use the built-in image-generation workflow. Each new printable must reference:
 
 1. `source-ai/001-thank-you-cover.png` for the brand palette and border language.
-2. `source-ai/day-001-light-breaks-in.png` for daily-page hierarchy and typography.
-3. The relevant approved devotional or huddle anchor when generating those page families.
+2. `source-ai/week-01-family-devotional-combined.png` for weekly anchor hierarchy.
+3. `source-ai/week-01-days-01-04.png` and `source-ai/week-01-days-05-07.png` for grouped daily-reading hierarchy.
 
 ## Shared printable prompt
 
@@ -36,8 +36,8 @@ Constraints: exact quoted copy; modern families only; no ancient clothing; no wa
 ## Approved generated anchors
 
 - Opening thank-you cover: exact 2027 product title, shop thank-you and Etsy review request.
-- Day 1: Genesis 1:1–5 with Read, Discover, Do, Pray, family question, truth and global footer.
-- Week 1 devotional: Creation & Wonder with devotional, discussion, action, prayer and weekly truth.
-- Week 1 huddle: five writable reflection areas, family challenge, prayer and footer.
-- Etsy image 1: spiral journal + interactive tablet hero with 500+, 365 and 52-count benefits.
+- Week 1 all-in-one devotional: Creation & Wonder with devotional, Big Truth, discussion, challenge, mini-huddle, prayer, SOAP and interactive invitation.
+- Week 1 Days 1–4 grouped page: four readable daily cards with Discover, Do, Pray and checkboxes.
+- Week 1 Days 5–7 grouped page: three readable daily cards with Discover, Do, Pray and checkboxes.
+- Etsy image 1: spiral journal + interactive tablet hero with 190 pages, 365 days and 52-week benefits.
 - Etsy image 2: complete bundle contents overview.
