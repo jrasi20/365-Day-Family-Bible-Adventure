@@ -47,3 +47,7 @@ The included workflow packages `app/` and `data/` into a static Pages artifact. 
 
 Read `docs/CLAUDE_HANDOFF.md` before making changes. Keep work scoped, preserve the data contract, and update relevant QA documentation with every feature.
 
+## Production assets
+
+Approved AI-generated raster pages and Etsy gallery images live in `production/`. See `docs/AI_VISUAL_PRODUCTION_PLAN.md` for the 525–550 page build plan and `docs/ETSY_LISTING_DRAFT.md` for the listing copy and gallery sequence.
+

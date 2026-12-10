@@ -201,6 +201,8 @@ The special Day 365 record is intentionally outside the 52 complete seven-day bl
 - Keep daily instructions short enough for mobile screens and printable cards.
 - Confirm every activity can be completed with ordinary household materials.
 - Remove duplicated titles and unnecessarily repeated prompts.
+- Reject banned copy scaffolds, exact prompt duplicates, and any six-word opening stem used more than 28 times.
+- Read each prompt beside its Bible reference to catch category matches that are structurally valid but semantically weak.
 - Confirm references use consistent book names and verse formatting.
 
 ### Bible-reference review
@@ -245,4 +247,7 @@ The canonical plan contains:
 - 52 complete seven-day weeks (364 standard days)
 - 1 distinct Day 365 celebration
 - 9 required fields on every record
+- 365 unique Discover, Do, Pray, and family discussion prompts
+- Daily prompts anchored to the specific Scripture reference, weekly truth, and an age-inclusive response
+- Automated checks for banned templates, duplicate prompts, and overused opening stems
 

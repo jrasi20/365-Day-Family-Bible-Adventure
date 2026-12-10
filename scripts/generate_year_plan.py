@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 
 
@@ -322,45 +323,390 @@ WEEKS = [
 ]
 
 
-DISCOVER = [
-    "Notice what this passage reveals about God as {title} unfolds.",
-    "Look for a choice or response that shapes the story of {theme}.",
-    "Find one detail that shows God's character or care.",
-    "Identify a problem in the passage and how God meets it.",
-    "Watch for a promise, warning, or invitation worth remembering.",
-    "Consider what changes for the people after this encounter.",
-    "Name the main truth your family can carry into the week.",
-]
+TEACHING_BOOKS = (
+    "Psalm", "Proverbs", "Ecclesiastes", "Isaiah", "Jeremiah", "Lamentations",
+    "Romans", "1 Corinthians", "2 Corinthians", "Galatians", "Ephesians",
+    "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians",
+    "1 Timothy", "2 Timothy", "Titus", "Hebrews", "James", "1 Peter",
+    "2 Peter", "1 John", "2 John", "3 John", "Jude", "Revelation",
+)
 
-DO = [
-    "Draw one memorable detail and label what it teaches about God.",
-    "Act out the key moment, then describe one wise response.",
-    "Choose one small obedience step your family can practice today.",
-    "Make a simple symbol or object that helps you remember the passage.",
-    "Encourage someone with the truth your family discovered.",
-    "Serve together in one practical way connected to today's theme.",
-    "Add one word or picture to your weekly family memory page.",
-]
 
-PRAY = [
-    "God, open our eyes to know You and trust You today.",
-    "God, give our family courage to respond to You with faith.",
-    "God, shape our choices so they reflect Your goodness.",
-    "God, meet us in our needs and help us notice Your care.",
-    "God, help us remember Your promises when life feels uncertain.",
-    "God, use our family to bring kindness and hope to someone else.",
-    "God, thank You for what You taught us; help us live it this week.",
-]
+def is_teaching_passage(scripture):
+    return scripture.startswith(TEACHING_BOOKS)
 
-PROMPTS = [
-    "What surprised you most, and why?",
-    "Which person's response would you copy or change?",
-    "What does this passage help us believe about God?",
-    "Where might our family need this truth right now?",
-    "What promise or warning should we remember?",
-    "Who could be encouraged by what we learned?",
-    "How did this week's passages connect into one bigger message?",
-]
+
+def response_trait(title, truth):
+    groups = [
+        (("repent", "sin", "wrong", "deny", "false", "pulled away"), "honest repentance"),
+        (("courage", "giant", "battle", "fear", "brave", "strong", "bold", "calls out"), "courage"),
+        (("promise", "faith", "believe", "hope", "wait", "anchor"), "trust"),
+        (("called", "answers the call", "follow", "listen", "obey", "sent", "choose"), "obedience"),
+        (("serve", "servant", "humble", "wash", "least"), "humility"),
+        (("mercy", "compassion", "kind", "welcome", "neighbor", "forgive"), "compassion"),
+        (("thank", "praise", "worship", "rejoice", "celebrate", "blessing"), "gratitude"),
+        (("wisdom", "truth", "word", "teach", "scripture"), "wisdom"),
+        (("trial", "hard", "prison", "suffer", "endure", "race"), "perseverance"),
+        (("share", "gift", "generous", "open hands", "giving"), "generosity"),
+        (("peace", "rest", "safe", "care", "anxious"), "peace"),
+        (("love", "friend", "community", "church", "together"), "faithful love"),
+    ]
+    def matches(text, keyword):
+        if " " in keyword:
+            return keyword in text
+        return re.search(rf"\b{re.escape(keyword)}\b", text) is not None
+
+    for text in (title.lower(), truth.lower()):
+        for words, trait in groups:
+            if any(matches(text, word) for word in words):
+                return trait
+    return "faithfulness"
+
+
+def prayer_gift(truth):
+    text = truth.lower()
+    gifts = [
+        (("grace", "forgive"), "Your undeserved grace"),
+        (("jesus", "son", "messiah"), "Jesus and the life He gives"),
+        (("spirit",), "the presence and help of Your Spirit"),
+        (("rescue", "free", "saving"), "Your power to rescue"),
+        (("promise", "covenant"), "Your dependable promises"),
+        (("provide", "need"), "Your daily provision"),
+        (("wisdom", "teach"), "the wisdom You give"),
+        (("hope", "new creation"), "the hope You keep before us"),
+        (("community", "church", "people"), "the people You gather and shape"),
+        (("love", "compassion"), "Your faithful love"),
+        (("create", "creator"), "the life and beauty You create"),
+    ]
+    for words, gift in gifts:
+        if any(word in text for word in words):
+            return gift
+    return "Your faithfulness in every generation"
+
+
+WEEK_ONE_COPY = {
+    1: (
+        "Why does the Bible begin with God bringing light into darkness, and what does that show about His authority?",
+        "Turn off the room lights, switch on one lamp, and name something good God brought into creation.",
+        "Creator God, thank You for bringing light and order. Help our family reflect Your goodness today.",
+        "Where do we need God's light, clarity, or hope in our family right now?",
+    ),
+    2: (
+        "How do the variety and abundance of living things display God's imagination and care?",
+        "List or sketch seven living things your family is grateful God made.",
+        "Creator God, thank You for filling the world with life. Teach us to care for what You have made.",
+        "Which part of creation fills you with wonder, and what does it teach you about God?",
+    ),
+    3: (
+        "What dignity and responsibility come from every person being made in God's image?",
+        "Make simple family portraits and write one God-given strength beside each person.",
+        "God, thank You for giving every person value. Help us treat one another with honor and care.",
+        "How can we show that every person matters to God today?",
+    ),
+    4: (
+        "Why does God's completed work include rest, and what makes rest different from laziness?",
+        "Plan a ten-minute family pause with no screens, chores, or rushing.",
+        "God, thank You for the gift of rest. Teach us to stop, receive Your peace, and trust Your care.",
+        "What keeps our family from resting well, and what small change could help?",
+    ),
+    5: (
+        "What do the garden, the work, and the boundary show about God's good design for people?",
+        "Draw a garden with three labels: gift, responsibility, and boundary.",
+        "God, thank You for giving people purpose and provision. Help us care for what You entrust to us.",
+        "What responsibility has God given our family that we can handle more faithfully?",
+    ),
+    6: (
+        "What does the first human partnership teach about companionship, mutual help, and belonging?",
+        "Let each person name one way another family member helps them.",
+        "God, thank You that we are not meant to live alone. Make our home a place of faithful help and belonging.",
+        "How can we help someone in our family feel seen and supported this week?",
+    ),
+    7: (
+        "How does the vastness of creation make God's attention to human beings even more remarkable?",
+        "Find three signs of creation outdoors or through a window, and offer one sentence of praise for each.",
+        "Majestic God, thank You for knowing and caring for us. Fill our family with humble wonder.",
+        "What makes you feel small in a good way, and how does that deepen your trust in God?",
+    ),
+}
+
+
+def copy_category(title):
+    text = title.lower()
+    categories = [
+        (("resurrection", "empty tomb", "risen", "alive again"), "resurrection"),
+        (("cross", "crucified", "calvary", "sacrifice"), "cross"),
+        (("spirit", "pentecost", "wind and fire"), "spirit"),
+        (("prayer", "pray"), "prayer"),
+        (("promise", "covenant", "rainbow", "anchor"), "promise"),
+        (("wisdom", "truth", "word", "scripture", "teaching"), "wisdom"),
+        (("courage", "giant", "battle", "fear", "brave"), "courage"),
+        (("rescue", "freedom", "deliver", "sea opens", "exodus"), "rescue"),
+        (("serve", "kind", "welcome", "neighbor", "compassion", "generous", "sharing", "love your"), "service"),
+        (("heal", "restored", "made well", "cleansed", "blind", "leper", "lame"), "healing"),
+        (("bread", "meal", "supper", "feast", "fed", "food"), "provision"),
+        (("worship", "praise", "song", "rejoice", "celebrat"), "worship"),
+        (("sin", "repent", "forgive", "mercy", "confess", "wrong choice"), "repentance"),
+        (("mission", "sent", "gospel", "good news", "witness"), "mission"),
+        (("king", "kingdom", "throne", "crown"), "kingdom"),
+        (("dream", "vision"), "vision"),
+        (("storm", "sea", "river", "water", "flood"), "water"),
+        (("journey", "road", "path", "return", "leaving", "crossing", "new land"), "journey"),
+        (("temple", "tabernacle", "wall", "foundation", "build"), "building"),
+    ]
+    for words, category in categories:
+        if any(word in text for word in words):
+            return category
+    return "general"
+
+
+DISCOVER_BY_CATEGORY = {
+    "resurrection": "How does Jesus' victory over death transform the fear and grief in this passage?",
+    "cross": "What does Jesus' willing sacrifice reveal about both God's holiness and His love?",
+    "spirit": "How does the Holy Spirit equip ordinary people to speak, serve, or endure faithfully?",
+    "prayer": "What changes when God's people bring this need honestly to Him?",
+    "promise": "What makes God's promise dependable even when people or circumstances are not?",
+    "wisdom": "What is presented as true and trustworthy, and how should it shape a person's choices?",
+    "courage": "Does courage here grow from ability, favorable circumstances, or trust in God?",
+    "rescue": "How does God make a way when His people cannot rescue themselves?",
+    "service": "Who receives practical care, and what barrier must be crossed to offer it?",
+    "healing": "What kind of restoration occurs, and what does it reveal about God's compassion?",
+    "provision": "How does God meet physical need while also teaching a deeper spiritual truth?",
+    "worship": "What specific truth about God gives the people a reason to worship?",
+    "repentance": "What does honest repentance require, and where does mercy appear?",
+    "mission": "Who is being sent, to whom, and what enables that mission?",
+    "kingdom": "How does God's way of ruling challenge ordinary ideas about power and greatness?",
+    "vision": "What does the central image communicate about God's purpose or future?",
+    "water": "How does the water scene expose human limits and God's authority?",
+    "journey": "Which turning point on this journey requires the greatest trust in God?",
+    "building": "What does this building project reveal about worship, obedience, or community?",
+}
+
+
+def discover_for(title, scripture, truth, position, day_number):
+    category = copy_category(title)
+    if category in DISCOVER_BY_CATEGORY:
+        question = DISCOVER_BY_CATEGORY[category]
+        return f"In {scripture}, {question[0].lower()}{question[1:]}"
+    if is_teaching_passage(scripture):
+        templates = [
+            "Which instruction is clearest here, and what reason does the writer give for obeying it?",
+            "What mistaken way of thinking does this passage correct?",
+            "Which promise supports the command given here?",
+            "What picture of faithful living emerges from these verses?",
+            "Which phrase deserves slow attention because it could reshape an ordinary choice?",
+            "How does this teaching connect belief about God with everyday conduct?",
+            "What hope or warning gathers the main ideas of this passage?",
+        ]
+    else:
+        templates = [
+            "Which decision changes the direction of this story, and what does it reveal about trust in God?",
+            "Where is God active even when the people cannot yet see the outcome?",
+            "What tension drives this scene, and how is faith tested?",
+            "Which consequence grows from a faithful or unfaithful choice?",
+            "What does the weakest or most overlooked person contribute to the story?",
+            "How does God's response differ from what the people expect?",
+            "Which detail best displays God's faithfulness from beginning to end?",
+        ]
+    question = templates[(position + day_number) % len(templates)]
+    return f"While reading {scripture}, {question[0].lower()}{question[1:]}"
+
+
+def do_for(title, scripture, truth, position, day_number):
+    category = copy_category(title)
+    trait = response_trait(title, truth)
+    activities = {
+        "resurrection": "Fold a paper 'tomb' closed and open; inside, write one reason Jesus' resurrection gives hope.",
+        "cross": "Form a small cross from paper strips and name one way Jesus' self-giving love changes how you treat others.",
+        "spirit": "Move a paper scrap with your breath, then name one task for which you need the Spirit's help.",
+        "prayer": "Hold a one-minute family prayer circle; let each person offer one honest sentence to God.",
+        "promise": "Make a promise card with a symbol of God's faithfulness and place it where everyone will see it.",
+        "wisdom": "Write one wise sentence in your own words and post it near a common family decision spot.",
+        "courage": f"Name one manageable challenge each person faces, then choose a concrete way to practice {trait}.",
+        "rescue": "Draw a before-and-after scene showing the danger, God's intervention, and the new freedom that follows.",
+        "service": "Choose one unnoticed household need and meet it quietly for someone else today.",
+        "healing": "Create a before-and-after picture of restoration, including changes that cannot be seen from the outside.",
+        "provision": "Share a simple snack and let each person name one daily provision they often overlook.",
+        "worship": "Make a five-line family praise list, with each line naming something true about God.",
+        "repentance": "Use a washable mark and clean water as an object lesson; name the difference between hiding wrong and seeking mercy.",
+        "mission": "Mark one person or place on a simple map and choose a specific way to share God's love there.",
+        "kingdom": "Draw two crowns: label one with worldly power and the other with Jesus' way of serving.",
+        "vision": "Illustrate the passage's central image and add labels explaining what its parts communicate.",
+        "water": "Sketch the water scene in three panels: danger, God's action, and the people's response.",
+        "journey": "Map the route in the passage and place a star where trust changes the direction.",
+        "building": "Build a quick model with blocks or paper and explain what each important part represents.",
+    }
+    if category in activities:
+        activity = activities[category]
+        return f"Make {scripture} memorable: {activity[0].lower()}{activity[1:]}"
+    if is_teaching_passage(scripture):
+        defaults = [
+            "Turn the central instruction into a short family commitment that can be practiced before bedtime.",
+            "List two ordinary situations where this teaching could guide a wiser response.",
+            "Create a simple symbol for the main idea and explain it to the youngest person present.",
+            "Write an encouraging note shaped by this passage and give it to someone who may need it.",
+            "Act out a common family dilemma twice: first unwisely, then in a way that honors God.",
+            "Choose one sentence to paraphrase together, using words a child could understand.",
+            "Add one practical response to the weekly memory page and schedule when you will do it.",
+        ]
+    else:
+        defaults = [
+            f"Draw the story's turning point and add one word that names {trait}.",
+            "Retell the scene in three snapshots: the problem, God's action, and the response.",
+            f"Choose one small family action that practices {trait} before the day ends.",
+            "Make a simple object or gesture that represents the most important change in the story.",
+            "Write one encouraging sentence drawn from the story's hope and share it with someone.",
+            f"Practice {trait} together during one ordinary chore or conversation.",
+            "Place three objects in order to retell the beginning, turning point, and ending.",
+        ]
+    activity = defaults[(position + day_number) % len(defaults)]
+    return f"Respond to {scripture}: {activity[0].lower()}{activity[1:]}"
+
+
+def pray_for(title, scripture, truth, position, day_number):
+    trait = response_trait(title, truth)
+    gift = prayer_gift(truth)
+    category_prayers = {
+        "resurrection": "Risen Jesus, replace our fear with living hope and help us carry Your good news with joy.",
+        "cross": "Jesus, thank You for giving Yourself in love. Teach us to forgive, serve, and surrender our pride.",
+        "spirit": "Holy Spirit, fill our family with courage, wisdom, and power to live as faithful witnesses.",
+        "prayer": "Listening God, receive our honest words and quiet needs; align our desires with Your will.",
+        "promise": "Promise-keeping God, steady us while we wait and help us trust what You have spoken.",
+        "courage": "Mighty God, meet us in our fear and give us courage rooted in Your presence.",
+        "rescue": "Delivering God, thank You for making a way to freedom; teach us to trust and obey You.",
+        "service": "Compassionate Jesus, open our eyes to overlooked people and make our care practical and sincere.",
+        "healing": "Merciful Lord, bring the restoration You know we need and make us gentle with hurting people.",
+        "provision": "Provider God, thank You for daily bread; free us from worry and make us generous.",
+        "worship": "Worthy God, turn our attention from distractions to Your goodness and receive our praise.",
+        "repentance": "Merciful God, show us what we need to confess, and lead us into honest change.",
+        "mission": "Lord Jesus, send us with humility and courage to make Your good news visible.",
+        "kingdom": "King Jesus, rule our choices and teach us to use every strength in service of others.",
+        "vision": "God of hope, keep Your promised future before us and make us faithful in the present.",
+        "water": "Lord over creation, calm our fear and teach us to trust Your authority in every storm.",
+        "journey": "Guiding God, show us the next faithful step and keep us close when the road is uncertain.",
+        "building": "God our foundation, shape our work and our home into places that honor Your presence.",
+    }
+    category = copy_category(title)
+    closings = [
+        "Guide our conversations today.",
+        "Shape the choices we make at home.",
+        "Help us notice one person who needs care.",
+        "Keep us faithful in small responsibilities.",
+        "Give us patience with one another.",
+        "Lead us when plans change.",
+        "Make our words truthful and kind.",
+        "Teach us to listen before we answer.",
+        "Help us repair what we have damaged.",
+        "Give us joy in serving together.",
+        "Keep our attention fixed on You.",
+        "Show us how to act on this truth.",
+        "Let Your peace govern our reactions.",
+    ]
+    if category in category_prayers:
+        return f"{category_prayers[category]} Let {scripture} deepen our trust in You. {closings[day_number % len(closings)]}"
+    templates = [
+        "Faithful God, thank You for {gift}. Form {trait} in our family when choices are difficult.",
+        "Lord, we receive {gift} with gratitude. Teach us to practice {trait} in our words and actions.",
+        "God of every generation, thank You for {gift}. Make our home a place where {trait} grows.",
+        "Merciful God, we praise You for {gift}. Show us one honest step of {trait} to take today.",
+        "Our God, thank You for {gift}. When we feel hurried or unsure, lead us in {trait}.",
+        "Loving Father, we are grateful for {gift}. Help children and adults alike choose {trait}.",
+        "Holy God, thank You for {gift}. Correct what is false in us and strengthen {trait}.",
+        "Gracious God, we depend on {gift}. Give our family the courage to live with {trait}.",
+        "Lord of hope, thank You for {gift}. Let {trait} shape the way we face this day.",
+        "God who is near, thank You for {gift}. Meet our needs and teach us {trait} together.",
+        "Wise God, we praise You for {gift}. Guide our decisions and deepen {trait} in us.",
+        "Steadfast Lord, thank You for {gift}. Keep our family rooted in {trait} through change.",
+        "Compassionate God, we celebrate {gift}. Help us extend {trait} to someone who needs care.",
+        "Mighty God, thank You for {gift}. Replace our fear with trust and active {trait}.",
+    ]
+    prayer = templates[(day_number + position) % len(templates)].format(gift=gift, trait=trait)
+    return f"{prayer} Let {scripture} shape our response. {closings[day_number % len(closings)]}"
+
+
+def family_prompt_for(title, scripture, truth, position, day_number):
+    trait = response_trait(title, truth)
+    category_questions = {
+        "resurrection": "Where does our family need resurrection hope to replace fear or discouragement?",
+        "cross": "What would self-giving love look like in one relationship this week?",
+        "spirit": "Which task feels too difficult without the Holy Spirit's help?",
+        "prayer": "What can we tell God honestly today instead of carrying it alone?",
+        "promise": "Which of God's promises helps us wait when an answer is slow?",
+        "wisdom": "What upcoming choice needs wisdom rather than impulse?",
+        "courage": "Where could trusting God help us take a brave but wise next step?",
+        "rescue": "When have we experienced help we could not have provided for ourselves?",
+        "service": "Who is easy for us to overlook, and how could we offer practical care?",
+        "healing": "What kind of healing or restoration should our family ask God to bring?",
+        "provision": "Which daily gift from God do we tend to notice only when it is missing?",
+        "worship": "What truth about God gives our family a reason to praise Him today?",
+        "repentance": "Is there a wrong we need to admit, repair, and bring to God's mercy?",
+        "mission": "Who in our community could experience God's love through one action from us?",
+        "kingdom": "How can our family use influence to serve rather than control?",
+        "vision": "Which part of God's promised future gives you the most hope, and why?",
+        "water": "What situation feels beyond our control, and how can we trust God's authority within it?",
+        "journey": "What next step is God inviting our family to take faithfully?",
+        "building": "What foundation does a strong family life with God require?",
+    }
+    category = copy_category(title)
+    if category in category_questions:
+        question = category_questions[category]
+        return f"Thinking about {scripture}, {question[0].lower()}{question[1:]}"
+    if is_teaching_passage(scripture):
+        questions = [
+            "Which instruction is easiest to admire but hardest for us to practice?",
+            "How would you explain the main truth here to a younger child?",
+            "What family habit might change if we took this teaching seriously?",
+            "When are we most likely to need this passage's hope or warning?",
+            f"What real situation gives us an opportunity to practice {trait}?",
+            "Which part of this teaching raises a question we want to explore further?",
+            "What is one choice we can make today because this truth is dependable?",
+        ]
+    else:
+        questions = [
+            f"Where does our family most need {trait} right now?",
+            "Which moment would you most want to witness, and what would you ask the people there?",
+            "Whose response in the story helps you understand God more clearly?",
+            "What would change if we trusted God in a similar situation?",
+            "Who might need the same kind of hope found in this passage?",
+            f"How could we practice {trait} in one specific relationship?",
+            "Which choice in the story would have been hardest for you, and why?",
+        ]
+    question = questions[(position + day_number) % len(questions)]
+    return f"As a family considering {scripture}, {question[0].lower()}{question[1:]}"
+
+
+def validate_copy(days):
+    fields = ("discover", "do", "pray", "familyPrompt")
+    banned = (
+        'what does "',
+        'after reading "',
+        "as we remember today's passage",
+        "reveals about this week's truth",
+        "complete this week's picture",
+        "the lesson of \"",
+        "use a lamp or paper star as a reminder of",
+    )
+    seen = {field: set() for field in fields}
+    stems = {field: {} for field in fields}
+    for item in days:
+        for field in fields:
+            value = item[field].strip()
+            if not value:
+                raise ValueError(f"Day {item['day']} has blank {field}")
+            lowered = value.lower()
+            for fragment in banned:
+                if fragment in lowered:
+                    raise ValueError(f"Day {item['day']} {field} uses banned copy: {fragment}")
+            if value in seen[field]:
+                raise ValueError(f"Duplicate {field} copy on day {item['day']}: {value}")
+            seen[field].add(value)
+            words = re.findall(r"[a-z']+", lowered)[:6]
+            stem = " ".join(words)
+            stems[field][stem] = stems[field].get(stem, 0) + 1
+    repeated = []
+    for field, counts in stems.items():
+        repeated.extend((field, stem, count) for stem, count in counts.items() if count > 28)
+    if repeated:
+        raise ValueError(f"Repeated copy stems exceed limit: {repeated}")
 
 
 def make_plan():
@@ -373,16 +719,23 @@ def make_plan():
         if len(readings) != 7:
             raise ValueError(f"Week {week_number} must contain 7 readings")
         for position, (title, scripture) in enumerate(readings):
+            if day_number in WEEK_ONE_COPY:
+                discover, activity, prayer, family_prompt = WEEK_ONE_COPY[day_number]
+            else:
+                discover = discover_for(title, scripture, theme, position, day_number)
+                activity = do_for(title, scripture, theme, position, day_number)
+                prayer = pray_for(title, scripture, theme, position, day_number)
+                family_prompt = family_prompt_for(title, scripture, theme, position, day_number)
             days.append({
                 "day": day_number,
                 "week": week_number,
                 "title": title,
                 "scripture": scripture,
                 "theme": week_title,
-                "discover": DISCOVER[position].format(title=title.lower(), theme=theme.lower()),
-                "do": DO[position],
-                "pray": PRAY[position],
-                "familyPrompt": PROMPTS[position],
+                "discover": discover,
+                "do": activity,
+                "pray": prayer,
+                "familyPrompt": family_prompt,
             })
             day_number += 1
 
@@ -397,6 +750,7 @@ def make_plan():
         "pray": "God, thank You for meeting our family in Your Word; lead us into another year of faithful growth.",
         "familyPrompt": "What truth, habit, and memory from this year do we most want to carry forward?",
     })
+    validate_copy(days)
     return days
 
 
