@@ -1,0 +1,16 @@
+{
+  "name": "365-Day Family Bible Adventure",
+  "short_name": "Bible Adventure",
+  "description": "Read, discover, talk, do and pray together through the whole Bible story.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050f33",
+  "theme_color": "#06143d",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Unit tests · 365-Day Family Bible Adventure</title>
+<style>body{font:14px/1.5 system-ui;margin:20px}.pass{color:#15803d}.fail{color:#b91c1c;font-weight:700}#sum{font-size:18px;font-weight:800}</style></head>
+<body><h1>Unit tests</h1><p id="sum">Running…</p><ol id="out"></ol>
+<script type="module">
+// Serve the repository root (py -m http.server) and open /tests/unit.html. qa/run_qa.py runs this headlessly.
+import { createRepository, validateRecords, testamentOf, loadContent } from "../app/js/content.js?v=1";
+import { markComplete, computeStreaks, completedSet, plannedDay, welcomeMood, daysBetween } from "../app/js/progress.js?v=1";
+import { BADGES, badgeContext, evaluate, nextGoal } from "../app/js/badges.js?v=1";
+import { buildBackup, readBackup, mergeStates, BACKUP_FORMAT } from "../app/js/backup.js?v=1";
+import { emptyState, migrate, createStore, memoryAdapter, fromLegacy, SCHEMA_VERSION } from "../app/js/storage.js?v=1";
+
+const results = []; let current = "";
+const t = async (name, fn) => { current = name; try { await fn(); results.push([name, true]); } catch (e) { results.push([name, false, e.message]); } };
+const eq = (a, b, m = "") => { if (JSON.stringify(a) !== JSON.stringify(b)) throw new Error(`${m} expected ${JSON.stringify(b)}, got ${JSON.stringify(a)}`); };
+const ok = (v, m = "assertion failed") => { if (!v) throw new Error(m); };
+
+const plan = await (await fetch("../data/year-plan.json")).json();
+const weeks = await (await fetch("../data/weeks.json")).json();
+const repo = createRepository(plan, weeks);
+
+// ---- content repository ----
+await t("canonical plan validates", () => eq(validateRecords(plan), []));
+await t("repository has 365 days and 53 weeks", () => { eq(repo.total, 365); eq(repo.weeks().length, 53); });
+await t("weeks 1-52 have 7 days; week 53 is only Day 365", () => {
+  for (let w = 1; w <= 52; w++) eq(repo.getWeek(w).days.length, 7, `week ${w}`);
+  eq(repo.getWeek(53).days, [365]); ok(repo.getWeek(53).finale);
+});
+await t("week boundaries come from data (week 2 = days 8-14)", () => { const w = repo.getWeek(2); eq([w.first, w.last], [8, 14]); });
+await t("getDay returns canonical record unchanged", () => { const d = repo.getDay(147), r = plan[146]; for (const k of Object.keys(r)) eq(d[k], r[k], k); });
+await t("getDay rejects out-of-range", () => { eq(repo.getDay(0), null); eq(repo.getDay(366), null); });
+await t("getNextDay skips completed and wraps", () => {
+  eq(repo.getNextDay(1, new Set([1, 2, 3])), 4);
+  eq(repo.getNextDay(365, new Set([365])), 1);
+  const all = new Set(Array.from({ length: 365 }, (_, i) => i + 1));
+  eq(repo.getNextDay(10, all), null);
+});
+await t("testament classification", () => { eq(testamentOf("Genesis 1:1-5"), "OT"); eq(testamentOf("1 Samuel 17:1-50"), "OT"); eq(testamentOf("Luke 1:5-25"), "NT"); eq(testamentOf("Psalm 23"), "OT"); eq(testamentOf("1 John 4:7-12"), "NT"); });
+await t("progress metadata", () => {
+  const m = repo.getProgressMetadata(new Set([1, 2, 3, 4, 5, 6, 7, 200]));
+  eq(m.completed, 8); eq(m.weeksComplete, [1]); eq(m.otDays + m.ntDays, 8); ok(m.percent > 2 && m.percent < 2.3);
+});
+await t("validateRecords catches problems", () => {
+  const bad = plan.slice(); bad[4] = { ...bad[4], pray: "" }; ok(validateRecords(bad).some(p => p.includes("pray")));
+  ok(validateRecords(plan.slice(0, 300)).length > 0);
+});
+await t("loadContent finds ../data from /tests", async () => { const r = await loadContent(); eq(r.total, 365); });
+await t("loadContent gives a friendly error", async () => {
+  let msg = ""; try { await loadContent({ fetchImpl: async () => ({ ok: false, status: 404 }) }); } catch (e) { msg = e.message; }
+  ok(/couldn't load/.test(msg), msg);
+});
+
+// ---- progress ----
+const P = () => emptyState().progress;
+await t("markComplete adds once; repeat keeps original date", () => {
+  let { progress, isNew } = markComplete(P(), 5, { date: "2027-01-05" }); ok(isNew);
+  const again = markComplete(progress, 5, { date: "2027-02-01", members: ["a"] });
+  ok(!again.isNew); eq(again.progress.completions[5].date, "2027-01-05"); eq(again.progress.completions[5].members, ["a"]);
+  eq(completedSet(again.progress).size, 1);
+});
+const withDates = (...dates) => { let p = P(); dates.forEach((d, i) => { p = markComplete(p, i + 1, { date: d }).progress; }); return p; };
+await t("streak: consecutive dates", () => eq(computeStreaks(withDates("2027-01-01", "2027-01-02", "2027-01-03"), { today: "2027-01-03" }).current, 3));
+await t("streak: two adventures same date count once", () => eq(computeStreaks(withDates("2027-01-01", "2027-01-01", "2027-01-02"), { today: "2027-01-02" }).current, 2));
+await t("streak: gap breaks without grace", () => { const s = computeStreaks(withDates("2027-01-01", "2027-01-02", "2027-01-04"), { today: "2027-01-04" }); eq([s.current, s.longest], [1, 2]); });
+await t("streak: one missed day is forgiven with grace", () => eq(computeStreaks(withDates("2027-01-01", "2027-01-02", "2027-01-04"), { grace: true, today: "2027-01-04" }).current, 3));
+await t("streak: expires after yesterday", () => { eq(computeStreaks(withDates("2027-01-01"), { today: "2027-01-02" }).current, 1); eq(computeStreaks(withDates("2027-01-01"), { today: "2027-01-03" }).current, 0); });
+await t("streak: across a year boundary", () => eq(computeStreaks(withDates("2026-12-31", "2027-01-01"), { today: "2027-01-01" }).current, 2));
+await t("daysBetween across DST/leap", () => { eq(daysBetween("2028-02-28", "2028-03-01"), 2); eq(daysBetween("2027-03-13", "2027-03-15"), 2); });
+await t("plannedDay", () => { eq(plannedDay("2027-01-01", "2027-01-10").day, 10); eq(plannedDay("2027-01-05", "2027-01-01").startsIn, 4); eq(plannedDay("2027-01-01", "2028-06-01").day, 365); eq(plannedDay(""), null); });
+await t("welcomeMood is grace-oriented", () => { eq(welcomeMood(P()), "first"); const p = { ...withDates("2027-01-01"), lastVisit: "2027-01-01" }; eq(welcomeMood(p, "2027-01-20"), "longaway"); });
+
+// ---- badges ----
+const ctxFor = (days, extra = {}) => { const c = new Set(days); return badgeContext({ completed: c, meta: repo.getProgressMetadata(c), ...extra }); };
+await t("no badges at the start", () => eq(evaluate(ctxFor([])).fresh.length, 0));
+await t("First Step on Day 1", () => eq(evaluate(ctxFor([1])).fresh.map(b => b.key), ["first-step"]));
+await t("One Week Together needs all of week 1", () => { ok(!evaluate(ctxFor([1, 2, 3, 4, 5, 6])).earned["one-week"]); ok(evaluate(ctxFor([1, 2, 3, 4, 5, 6, 7])).earned["one-week"]); });
+await t("Halfway = Day 183", () => ok(evaluate(ctxFor([183])).earned["halfway"]));
+await t("Year of Faith = all 365", () => { const all = Array.from({ length: 365 }, (_, i) => i + 1); const r = evaluate(ctxFor(all)); ok(r.earned["year-of-faith"]); ok(r.earned["ot-explorer"] && r.earned["nt-explorer"]); });
+await t("badges are deterministic and never re-awarded", () => {
+  const a = evaluate(ctxFor([1])); const b = evaluate(ctxFor([1]), a.earned); eq(b.fresh.length, 0);
+  const c = evaluate(ctxFor([]), a.earned); ok(c.earned["first-step"], "kept after un-marking");
+});
+await t("activity badges", () => {
+  const r = evaluate(ctxFor([], { prayers: [{ status: "answered" }], journal: [{ observation: "x" }], huddles: { 1: { completedAt: "x" } }, longestStreak: 7 }));
+  for (const k of ["prayer-partner", "answered", "soap-explorer", "huddle-hero", "steady-steps"]) ok(r.earned[k], k);
+});
+await t("empty SOAP entry doesn't count", () => ok(!evaluate(ctxFor([], { journal: [{ observation: "  " }] })).earned["soap-explorer"]));
+await t("nextGoal points at the first unearned goal", () => { eq(nextGoal(ctxFor([]), {}).badge.key, "first-step"); const g = nextGoal(ctxFor([1, 2, 3]), { "first-step": "x" }); eq(g.badge.key, "one-week"); ok(Math.abs(g.progress - 3 / 7) < 1e-9); });
+await t("every badge has a unique key", () => eq(new Set(BADGES.map(b => b.key)).size, BADGES.length));
+
+// ---- storage & backup ----
+await t("store round-trips through an adapter", async () => {
+  const ad = memoryAdapter(); const s = await createStore(ad);
+  s.update("household", h => ({ ...h, familyName: "The Testers" })); await s.flush();
+  const s2 = await createStore(ad); eq(s2.state.household.familyName, "The Testers");
+});
+await t("store reset keeps journals and prayers", async () => {
+  const s = await createStore(memoryAdapter());
+  s.update("progress", p => markComplete(p, 1).progress); s.update("journal", () => [{ id: "j", observation: "hi" }]); s.update("prayers", () => [{ id: "p", title: "x", status: "praying" }]);
+  await s.reset({ keepJournals: true });
+  eq(Object.keys(s.state.progress.completions).length, 0); eq(s.state.journal.length, 1); eq(s.state.prayers.length, 1);
+});
+await t("migrate fills defaults and refuses future schema", () => {
+  const m = migrate({ household: { familyName: "A" } }); eq(m.household.settings.sfx, true); eq(m.meta.schema, SCHEMA_VERSION);
+  let threw = false; try { migrate({ meta: { schema: 99 } }); } catch { threw = true; } ok(threw);
+});
+await t("legacy Codex prototype data converts", () => {
+  const s = fromLegacy({ familyName: "Old", completedDays: [1, 2], prayers: [{ text: "Grandma", answered: true }], soapEntries: [{ reference: "Psalm 23", observation: "Shepherd" }] });
+  eq(s.household.familyName, "Old"); eq(Object.keys(s.progress.completions).length, 2); eq(s.prayers[0].status, "answered"); eq(s.journal[0].scripture, "Psalm 23");
+});
+const sample = () => { const s = emptyState(); s.household.familyName = "Carter"; s.progress = markComplete(s.progress, 3, { date: "2027-01-03" }).progress;
+  s.journal = [{ id: "a", observation: "o", updatedAt: "2027-01-03T00:00:00Z" }]; s.prayers = [{ id: "p1", title: "t", status: "praying", updatedAt: "2027-01-02T00:00:00Z" }]; return s; };
+await t("backup round trip", () => {
+  const b = JSON.parse(JSON.stringify(buildBackup(sample())));
+  eq(b.format, BACKUP_FORMAT); const r = readBackup(b); ok(r.ok, r.error); eq(r.summary.days, 1); eq(r.state.household.familyName, "Carter");
+});
+await t("backup never contains the access code", () => {
+  localStorage.setItem("fba365:access", "secret-fingerprint");
+  const txt = JSON.stringify(buildBackup(sample())); ok(!txt.includes("secret-fingerprint") && !/access/i.test(txt));
+  localStorage.removeItem("fba365:access");
+});
+await t("corrupt backups are rejected", () => {
+  ok(!readBackup(null).ok); ok(!readBackup({ format: "x" }).ok); ok(!readBackup({ format: BACKUP_FORMAT, schema: 1 }).ok);
+  ok(!readBackup({ format: BACKUP_FORMAT, schema: 1, data: { progress: { completions: { 999: {} } } } }).ok);
+  ok(!readBackup({ format: BACKUP_FORMAT, schema: 1, data: { journal: "nope" } }).ok);
+});
+await t("future backup version is refused", () => { const r = readBackup({ ...buildBackup(sample()), schema: SCHEMA_VERSION + 1 }); ok(!r.ok); ok(/newer/.test(r.error)); });
+await t("older backup (schema 0) is upgraded", () => { const b = buildBackup(sample()); b.schema = 0; const r = readBackup(b); ok(r.ok, r.error); eq(r.state.meta.schema, SCHEMA_VERSION); });
+await t("readBackup does not mutate the file contents", () => { const b = buildBackup(sample()); const before = JSON.stringify(b); readBackup(b); eq(JSON.stringify(b), before); });
+await t("merge unions days, keeps earliest date and newest entries", () => {
+  const a = sample(), b = sample();
+  b.progress = markComplete(markComplete(emptyState().progress, 3, { date: "2027-01-01" }).progress, 9, { date: "2027-01-09" }).progress;
+  b.journal = [{ id: "a", observation: "newer", updatedAt: "2027-02-01T00:00:00Z" }, { id: "b", observation: "other", updatedAt: "2027-01-05T00:00:00Z" }];
+  const m = mergeStates(a, b);
+  eq(Object.keys(m.progress.completions).sort(), ["3", "9"]); eq(m.progress.completions[3].date, "2027-01-01");
+  eq(m.journal.length, 2); eq(m.journal.find(j => j.id === "a").observation, "newer"); eq(m.prayers.length, 1);
+});
+
+const pass = results.filter(r => r[1]).length;
+document.getElementById("out").innerHTML = results.map(([n, p, e]) => `<li class="${p ? "pass" : "fail"}">${p ? "PASS" : "FAIL"} ${n}${e ? " — " + e : ""}</li>`).join("");
+document.getElementById("sum").textContent = `${pass}/${results.length} passed`;
+window.__results = { pass, total: results.length, failures: results.filter(r => !r[1]) };
+</script></body></html>

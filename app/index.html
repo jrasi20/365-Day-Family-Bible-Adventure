@@ -2,211 +2,92 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071d50">
-  <meta name="description" content="Interactive 365-Day Family Bible Adventure companion.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06143d">
+  <meta name="description" content="The interactive companion to the 365-Day Family Bible Adventure: read, discover, talk, do and pray together every day.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Bible Adventure">
   <title>365-Day Family Bible Adventure</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Lora:ital,wght@0,500;0,600;1,500&family=Nunito:wght@500;700;800;900&display=swap">
+  <link rel="stylesheet" href="css/app.css?v=1">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="sky" class="sky" aria-hidden="true"><div class="sky-dawn"></div><div class="sky-glow"></div></div>
 
-  <section id="welcome" class="welcome" aria-labelledby="welcome-title">
-    <div class="welcome-card">
-      <p class="eyebrow">Interactive companion</p>
-      <div class="brand-mark" aria-hidden="true">★</div>
-      <h1 id="welcome-title">365-Day Family<br>Bible Adventure</h1>
-      <p class="welcome-copy">Read, discover, do and pray together—one meaningful day at a time.</p>
-      <form id="access-form" class="access-form">
-        <label for="family-name">Your family name</label>
-        <input id="family-name" name="familyName" autocomplete="family-name" maxlength="40" placeholder="The Carter Family" required>
-        <label for="access-code">Adventure access code</label>
-        <input id="access-code" name="accessCode" autocomplete="off" maxlength="24" placeholder="ADVENTURE-365" required>
-        <p id="access-error" class="form-error" role="alert" hidden></p>
-        <button class="button primary full" type="submit">Begin our adventure</button>
-      </form>
-      <p class="fine-print">Demo access code: <strong>ADVENTURE-365</strong></p>
-    </div>
-  </section>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f6c453"/><stop offset="1" stop-color="#b8801c"/></linearGradient>
+      <linearGradient id="g-ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7a3"/><stop offset=".5" stop-color="#f6c453"/><stop offset="1" stop-color="#ff8a65"/></linearGradient>
+    </defs>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.8l2.9 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.3 5.7 21l1.6-7.1L1.9 9.1l7.2-.7z"/></symbol>
+    <symbol id="i-star-o" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2.8l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.6l-5.6 3.3 1.4-6.3L3 9.3l6.4-.6z"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path fill="currentColor" d="M12.6 1.5c.6 3.3-1 5.2-2.6 7-1.5 1.7-3 3.4-3 6.2A5 5 0 0 0 12 20a5 5 0 0 0 5-5.3c0-2.1-1-3.5-1.8-4.6.1 1.6-.5 2.7-1.6 3.2.6-3.8-.2-8.5-1-11.8zM12 22.5c-4.5 0-8-3.4-8-7.8 0-3.9 2.2-6.2 3.8-8C9.4 5 10.4 3.8 10 1c-.1-.6.5-1 1-.7C16.5 3.5 20 8.3 20 14.7c0 4.4-3.5 7.8-8 7.8z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 6.5C10 5 7.3 4.5 3 4.5v14c4.3 0 7 .5 9 2 2-1.5 4.7-2 9-2v-14c-4.3 0-7 .5-9 2zm0 0v14"/></symbol>
+    <symbol id="i-discover" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8 8.5a3.5 3.5 0 0 1 3-1.5"/></g></symbol>
+    <symbol id="i-talk" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M3 5.5h12v8H8l-3.5 3v-3H3z"/><path d="M15 9.5h6v7.5h-1.5v2.5L16.5 17H11v-3.5"/></g></symbol>
+    <symbol id="i-do" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="2.6"/></g></symbol>
+    <symbol id="i-pray" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11.6 2.8c-1 .3-1.6 1.2-1.6 2.3v5.6l-3.4 3.6c-.4.4-.6 1-.6 1.5V21h3.6v-2.6l2-2.2z"/><path d="M12.4 2.8c1 .3 1.6 1.2 1.6 2.3v5.6l3.4 3.6c.4.4.6 1 .6 1.5V21h-3.6v-2.6l-2-2.2z"/><path d="M10 9.6l-1.6 1.6M14 9.6l1.6 1.6"/></g></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M3 11l9-7.5 9 7.5M5.5 9.5V20h4.5v-6h4v6h4.5V9.5"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M3 6l6-2.5 6 2.5 6-2.5v14.5l-6 2.5-6-2.5L3 20.5zM9 3.5v14.5M15 6v14.5"/></symbol>
+    <symbol id="i-journal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h12.5a1.5 1.5 0 0 1 1.5 1.5v15.5H6.5A1.5 1.5 0 0 1 5 19z"/><path d="M5 17.5a1.5 1.5 0 0 1 1.5-1.5H19M9 7.5h6M9 11h4"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M12 20.5s-8-4.7-8-10.6A4.4 4.4 0 0 1 12 7.3a4.4 4.4 0 0 1 8 2.6c0 5.9-8 10.6-8 10.6z"/></symbol>
+    <symbol id="i-medal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M7.5 2.5h3l2 5M16.5 2.5h-3l-1.2 3"/><circle cx="12" cy="14.5" r="6.5"/><path d="M12 11l1.1 2.3 2.4.3-1.8 1.6.5 2.4-2.2-1.2-2.2 1.2.5-2.4-1.8-1.6 2.4-.3z"/></g></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="3.2"/><path stroke-linejoin="round" d="M10.3 2.8h3.4l.5 2.6 1.8 1 2.5-.9 1.7 2.9-2 1.8v2l2 1.8-1.7 2.9-2.5-.9-1.8 1-.5 2.6h-3.4l-.5-2.6-1.8-1-2.5.9-1.7-2.9 2-1.8v-2l-2-1.8 1.7-2.9 2.5.9 1.8-1z"/></g></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 4.5L7.5 12l7.5 7.5"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 4.5l7.5 7.5L9 19.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5L19.5 7"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></g></symbol>
+    <symbol id="i-speaker" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></g></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4 6.5h16M9.5 6.5V4h5v2.5M6.5 6.5l1 14h9l1-14M10 10.5v6M14 10.5v6"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M4 20l1-4.5L15.5 5l3.5 3.5L8.5 19zM13.5 7l3.5 3.5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20h15"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 16V4.5M7 9l5-5 5 5M4.5 20h15"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M7 8.5V3.5h10v5M7 17H4.5v-8.5h15V17H17"/><path d="M7 13.5h10V21H7z"/></g></symbol>
+    <symbol id="i-family" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="7.5" cy="6.5" r="2.5"/><circle cx="16.5" cy="6.5" r="2.5"/><circle cx="12" cy="13" r="2"/><path d="M3 20v-3.5a4 4 0 0 1 6.5-3.2M21 20v-3.5a4 4 0 0 0-6.5-3.2M8.5 21v-1.5a3.5 3.5 0 0 1 7 0V21"/></g></symbol>
+    <symbol id="i-campfire" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 3 4 5 4 7.5a4 4 0 0 1-8 0c0-1.5.7-2.6 1.5-3.5.2 1.3.9 2 1.7 2.2C10.7 7.5 11 5 12 3z"/><path d="M4 21l16-4.5M20 21L4 16.5"/></g></symbol>
+    <symbol id="i-crown" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M3.5 8l4.5 4 4-7 4 7 4.5-4-1.8 10.5H5.3zM5.5 21h13"/></symbol>
+    <symbol id="i-footstep" viewBox="0 0 24 24"><g fill="currentColor"><path d="M7.5 3c2 0 3 2.3 3 5s-.8 4.5-2.7 4.5S5 10.6 5 8 5.6 3 7.5 3zM5.5 14.3l4.8-.6c.4 2.3.2 5.3-2.3 5.6s-3-2.6-2.5-5z"/><path d="M16.5 6.5c1.9 0 2.5 2.3 2.5 5s-1.3 4.5-3.2 4.5-2.8-1.8-2.8-4.5 1.6-5 3.5-5zM13.8 17.3l4.8.6c.5 2.4 0 5.3-2.5 5s-2.7-3.3-2.3-5.6z"/></g></symbol>
+    <symbol id="i-seven" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="16" rx="2.5"/><path stroke-linecap="round" d="M3.5 9h17M8 2.5v4M16 2.5v4M9.5 12.5h5l-3 6"/></g></symbol>
+    <symbol id="i-hands" viewBox="0 0 24 24"><use href="#i-pray"/></symbol>
+    <symbol id="i-scroll" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4.5h12v13a3 3 0 0 1-3 3H6a2.5 2.5 0 0 1 0-5h9"/><path d="M6 4.5a2.5 2.5 0 0 0 0 5M9.5 8.5h5M9.5 12h5"/></g></symbol>
+    <symbol id="i-sunrise" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6.5 17a5.5 5.5 0 0 1 11 0M2.5 17h19M5 20.5h14M12 3.5v4M4.8 9.8l2 2M19.2 9.8l-2 2"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></g></symbol>
+    <symbol id="i-tablets" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M3.5 20.5V8a4 4 0 0 1 8 0v12.5zM12.5 20.5V8a4 4 0 0 1 8 0v12.5z"/><path stroke-linecap="round" d="M6 10.5h3M6 14h3M15 10.5h3M15 14h3"/></g></symbol>
+    <symbol id="i-mountain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M2.5 20.5l7-12 4 6.5 2.5-3.5 5.5 9z"/><path d="M9.5 8.5V3.5l4 1.5-4 1.5"/></g></symbol>
+    <symbol id="i-dove" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M3 13.5c3.5.5 6-.5 8-3 1-4 3-6 6-6 1.5 0 2.5.8 3 2l1.5.5-1.5 1c0 6-4.5 10.5-11 10.5L4.5 21l1.5-3.5C4.2 16.5 3.2 15.2 3 13.5zM11 10.5c-1.5-2-4-3.5-7.5-3.5 1 3 3 5 6 5.5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3.5" y="4.5" width="17" height="16" rx="2.5"/><path d="M3.5 9.5h17M8 2.5v4M16 2.5v4"/></g></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></g></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></g></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 3l18 18M10.6 5.6A10 10 0 0 1 12 5.5c5 0 8.5 4 9.5 6.5a12 12 0 0 1-2.6 3.6M6.4 6.9C4.4 8.2 3 10.2 2.5 12c1 2.5 4.5 6.5 9.5 6.5 1.6 0 3-.4 4.3-1"/><path d="M9.9 10a3 3 0 0 0 4.1 4.1"/></g></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><use href="#i-discover"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M3 7h3.5c4 0 6 10 11 10H21M3 17h3.5c1.6 0 2.8-1.5 3.8-3.4M13.7 10.4C14.7 8.5 16 7 17.5 7H21M18.5 4.5L21 7l-2.5 2.5M18.5 14.5L21 17l-2.5 2.5"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M5 19c0-9 5-14 15-14 0 10-5 15-14 15M5 19l7-7"/></symbol>
+    <symbol id="i-fish" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M2.5 12c3-4 7.5-6 11.5-5 3 .7 5 3 6 5-1 2-3 4.3-6 5-4 1-8.5-1-11.5-5zm0 0l-1 3.5M2.5 12l-1-3.5M16 10.8v.4"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M12 3s6.5 7 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 10 12 3 12 3z"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="14" r="4.5"/><path d="M11.3 10.8L20 2.5M16.5 6l2.5 2.5M14 8.5l2 2"/></g></symbol>
+    <symbol id="i-offline" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 3l18 18M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 4-2.4M19 13a10 10 0 0 0-2.4-1.7M1.5 9.5a15 15 0 0 1 5-3M12 5.5a15 15 0 0 1 10.5 4"/><circle cx="12" cy="20" r=".8" fill="currentColor"/></g></symbol>
+  </svg>
 
-  <div id="app" class="app-shell" hidden>
-    <header class="topbar">
-      <button id="home-button" class="brand-button" type="button" aria-label="Go to dashboard">
-        <span class="brand-star" aria-hidden="true">★</span>
-        <span><strong>Family Bible Adventure</strong><small>365 days together</small></span>
-      </button>
-      <div class="topbar-actions">
-        <span id="streak-pill" class="streak-pill" aria-label="Current streak">🔥 0</span>
-        <button id="menu-button" class="icon-button" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">☰</button>
-      </div>
-    </header>
+  <div id="root" class="root" aria-live="off"></div>
 
-    <nav id="mobile-nav" class="main-nav" aria-label="Main navigation">
-      <button data-view="dashboard" class="nav-button active" type="button">Home</button>
-      <button data-view="journey" class="nav-button" type="button">Journey</button>
-      <button data-view="journal" class="nav-button" type="button">Journal</button>
-      <button data-view="badges" class="nav-button" type="button">Badges</button>
-      <button data-view="settings" class="nav-button" type="button">Settings</button>
-    </nav>
+  <noscript><div class="noscript">The Family Bible Adventure needs JavaScript turned on in your browser.</div></noscript>
+  <div id="announce" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="layer" class="layer"></div>
 
-    <main id="main" tabindex="-1">
-      <section id="dashboard-view" class="view active-view" aria-labelledby="dashboard-title">
-        <div class="hero-panel">
-          <div>
-            <p class="eyebrow">Welcome back</p>
-            <h2 id="dashboard-title"><span id="family-display"></span></h2>
-            <p id="hero-message">A new discovery is waiting in God’s Word.</p>
-          </div>
-          <div id="progress-ring" class="progress-ring" role="img" aria-label="0 of 365 days complete">
-            <div><strong id="progress-number">0</strong><span>of 365</span></div>
-          </div>
-        </div>
-
-        <div class="dashboard-grid">
-          <article class="card today-card">
-            <div class="card-heading">
-              <div><p class="eyebrow">Continue the journey</p><h3 id="today-title">Day 1</h3></div>
-              <span id="today-week" class="week-chip">Week 1</span>
-            </div>
-            <p id="today-scripture" class="scripture-line"></p>
-            <p id="today-theme"></p>
-            <button id="continue-button" class="button primary" type="button">Start today’s adventure</button>
-          </article>
-
-          <article class="card stat-card">
-            <div class="stat-icon" aria-hidden="true">★</div>
-            <div><strong id="star-count">0</strong><span>stars earned</span></div>
-          </article>
-          <article class="card stat-card">
-            <div class="stat-icon" aria-hidden="true">🔥</div>
-            <div><strong id="streak-count">0</strong><span>day streak</span></div>
-          </article>
-
-          <article class="card huddle-card">
-            <p class="eyebrow">Weekly family huddle</p>
-            <h3 id="huddle-title">Week 1: Beginnings</h3>
-            <p>Celebrate what your family discovered, choose one truth to remember, and pray together.</p>
-            <button id="huddle-button" class="button secondary" type="button">Open huddle</button>
-          </article>
-
-          <article class="card prayer-preview">
-            <div class="card-heading"><h3>Prayer & praise</h3><button class="text-button" data-open-journal="prayer" type="button">View journal</button></div>
-            <p id="prayer-summary">Add a prayer request and watch how God answers through the year.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="journey-view" class="view" aria-labelledby="journey-title">
-        <div class="section-heading">
-          <div><p class="eyebrow">Your year in God’s Word</p><h2 id="journey-title">Adventure map</h2></div>
-          <p><span id="journey-complete">0</span> days complete</p>
-        </div>
-        <div id="day-grid" class="day-grid" aria-label="Daily adventure map"></div>
-        <p class="demo-note">All 365 adventures follow the same Read, Discover, Do and Pray rhythm as the printable edition.</p>
-      </section>
-
-      <section id="daily-view" class="view" aria-labelledby="daily-title">
-        <button id="back-to-journey" class="back-button" type="button">← Back to journey</button>
-        <article class="daily-card">
-          <div class="daily-header">
-            <div><p id="daily-week" class="eyebrow"></p><h2 id="daily-title"></h2><p id="daily-reference" class="scripture-line"></p></div>
-            <span id="daily-star" class="daily-star" aria-label="Day not complete">☆</span>
-          </div>
-          <div class="step-tabs" role="tablist" aria-label="Daily adventure steps">
-            <button class="step-tab active" data-step="read" role="tab" aria-selected="true" type="button">Read</button>
-            <button class="step-tab" data-step="discover" role="tab" aria-selected="false" type="button">Discover</button>
-            <button class="step-tab" data-step="do" role="tab" aria-selected="false" type="button">Do</button>
-            <button class="step-tab" data-step="pray" role="tab" aria-selected="false" type="button">Pray</button>
-          </div>
-          <div id="step-content" class="step-content" role="tabpanel"></div>
-          <div class="family-response">
-            <label for="daily-note">What does your family want to remember?</label>
-            <textarea id="daily-note" rows="4" placeholder="Write a short family note…"></textarea>
-          </div>
-          <div class="daily-actions">
-            <button id="previous-step" class="button secondary" type="button">Previous</button>
-            <button id="next-step" class="button primary" type="button">Next step</button>
-            <button id="complete-day" class="button complete" type="button" hidden>Complete day ★</button>
-          </div>
-        </article>
-      </section>
-
-      <section id="huddle-view" class="view" aria-labelledby="huddle-view-title">
-        <button class="back-button" data-view="dashboard" type="button">← Back home</button>
-        <article class="huddle-sheet">
-          <p class="eyebrow">Family huddle</p>
-          <h2 id="huddle-view-title">Week 1: Beginnings and Promise</h2>
-          <p class="lead">Gather everyone, celebrate your week and answer these prompts together.</p>
-          <div class="prompt-list">
-            <label>Our favorite story<textarea data-huddle-field="favorite" rows="3"></textarea></label>
-            <label>What we learned about God<textarea data-huddle-field="learned" rows="3"></textarea></label>
-            <label>One way we saw God at work<textarea data-huddle-field="work" rows="3"></textarea></label>
-            <label>Our family prayer<textarea data-huddle-field="prayer" rows="3"></textarea></label>
-          </div>
-          <button id="save-huddle" class="button primary" type="button">Save family huddle</button>
-        </article>
-      </section>
-
-      <section id="journal-view" class="view" aria-labelledby="journal-title">
-        <div class="section-heading"><div><p class="eyebrow">Remember God’s faithfulness</p><h2 id="journal-title">Family journal</h2></div></div>
-        <div class="journal-tabs" role="tablist">
-          <button class="journal-tab active" data-journal="prayer" type="button">Prayer & praise</button>
-          <button class="journal-tab" data-journal="soap" type="button">SOAP study</button>
-        </div>
-        <div id="prayer-panel" class="journal-panel">
-          <form id="prayer-form" class="card entry-form">
-            <h3>Add a prayer request</h3>
-            <label for="prayer-text">Prayer or praise</label>
-            <textarea id="prayer-text" rows="3" required></textarea>
-            <button class="button primary" type="submit">Save entry</button>
-          </form>
-          <div id="prayer-list" class="entry-list"></div>
-        </div>
-        <div id="soap-panel" class="journal-panel" hidden>
-          <form id="soap-form" class="card entry-form">
-            <h3>SOAP Bible study</h3>
-            <label for="soap-reference">Scripture reference</label><input id="soap-reference" required>
-            <label for="soap-scripture">S — Scripture</label><textarea id="soap-scripture" rows="2"></textarea>
-            <label for="soap-observation">O — Observation</label><textarea id="soap-observation" rows="2"></textarea>
-            <label for="soap-application">A — Application</label><textarea id="soap-application" rows="2"></textarea>
-            <label for="soap-prayer">P — Prayer</label><textarea id="soap-prayer" rows="2"></textarea>
-            <button class="button primary" type="submit">Save SOAP entry</button>
-          </form>
-          <div id="soap-list" class="entry-list"></div>
-        </div>
-      </section>
-
-      <section id="badges-view" class="view" aria-labelledby="badges-title">
-        <div class="section-heading"><div><p class="eyebrow">Milestones worth celebrating</p><h2 id="badges-title">Badges & certificate</h2></div></div>
-        <div id="badge-grid" class="badge-grid"></div>
-        <article class="certificate-preview">
-          <p class="eyebrow">Certificate of completion</p>
-          <h3>365-Day Family Bible Adventure</h3>
-          <p>This celebrates</p><strong id="certificate-family">Your Family</strong>
-          <p>for reading, discovering, creating and praying together through God’s Word.</p>
-          <span>★ Keep walking in God’s Word! ★</span>
-        </article>
-      </section>
-
-      <section id="settings-view" class="view" aria-labelledby="settings-title">
-        <div class="section-heading"><div><p class="eyebrow">Make it yours</p><h2 id="settings-title">Settings</h2></div></div>
-        <form id="settings-form" class="card settings-form">
-          <label for="settings-family">Family name</label>
-          <input id="settings-family" maxlength="40">
-          <label class="toggle-row"><span>Gentle daily reminder</span><input id="reminder-toggle" type="checkbox"></label>
-          <button class="button primary" type="submit">Save settings</button>
-        </form>
-        <article class="card danger-card">
-          <h3>Reset this device</h3>
-          <p>Erase saved progress, journal entries and family details from this browser.</p>
-          <button id="reset-button" class="button danger" type="button">Reset local data</button>
-        </article>
-      </section>
-    </main>
-
-    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-  </div>
-
-  <script src="app.js"></script>
+  <script type="module" src="js/main.js?v=1"></script>
 </body>
 </html>
