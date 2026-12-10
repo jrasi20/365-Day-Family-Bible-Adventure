@@ -469,6 +469,48 @@ CURATED_COPY = {
         "Faithful God, thank You for keeping Your promises. Help us respond with gratitude and faithful living.",
         "Which sign or memory helps you remember God's faithfulness?",
     ),
+    15: (
+        "What does Abram leave behind, and what promise gives him courage to follow God's call?",
+        "Draw a simple path and write one faithful next step your family can take this week.",
+        "Guiding God, give us courage to follow You when the whole path is not visible.",
+        "What next step can our family take with trust and wisdom?",
+    ),
+    16: (
+        "How does God use the stars to help Abram trust a promise that still seems impossible?",
+        "Look at the night sky or draw stars; place one word of hope inside each star.",
+        "Promise-keeping God, steady us while we wait and help us trust Your faithful character.",
+        "Which promise or truth about God helps us wait with hope?",
+    ),
+    17: (
+        "How do Abram's new name and God's covenant give him identity, purpose, and hope?",
+        "Choose three words that describe the kind of faithful family you want to become.",
+        "Faithful God, shape our identity through Your love and lead us into the purposes You give.",
+        "Which family value can we practice more intentionally this week?",
+    ),
+    18: (
+        "What do Abraham's welcome and Sarah's laughter reveal about hospitality, doubt, and God's power?",
+        "Share a simple snack and plan one practical way to make someone feel welcome.",
+        "God of the impossible, make us generous in welcome and honest about our doubts.",
+        "Who could experience God's welcome through our family?",
+    ),
+    19: (
+        "How does Abraham speak to God with both bold concern for others and humble respect?",
+        "Make a prayer map with the names of people, neighborhoods, or situations needing mercy.",
+        "Listening God, teach us to pray persistently for others with humility and compassion.",
+        "Whose needs can our family bring faithfully before God?",
+    ),
+    20: (
+        "How does Isaac's birth turn long waiting into joy and show that God keeps His word?",
+        "Create a family joy list and celebrate one long-awaited answer or unexpected gift.",
+        "Joy-giving God, thank You for remembering Your promises and meeting us in seasons of waiting.",
+        "What past answer helps us trust God during today's waiting?",
+    ),
+    21: (
+        "What does Abraham learn about trusting God's character and receiving God's provision?",
+        "Draw a mountain path; write one fear near the bottom and one sign of God's provision near the top.",
+        "Provider God, help us trust Your goodness, listen wisely, and notice the provision You give.",
+        "What is difficult to surrender, and how can we seek God with trust, safety, and wisdom?",
+    ),
 }
 
 
