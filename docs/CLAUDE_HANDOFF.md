@@ -72,6 +72,16 @@ Do not expand the core printable to 700+ pages. The approved strategy is a modul
 - One printable quiz and prayer/praise sample may be retained to demonstrate the bonus system.
 - The product must be delivered in monthly or quarterly files so buyers can print only what they need.
 
+### Parallel-work rule
+
+Interactive engineering does not need to wait for all print artwork. Claude may build the data loader, storage, progress, quiz engine, journal, prayer tracker, accessibility and offline foundation now. The print team remains the editorial owner of daily and weekly content.
+
+- Weeks marked **curated** in `CONTENT_QA_STATUS.md` are safe for finished interactive copy and quiz authoring.
+- Weeks not yet curated may be used to test data plumbing and layout only; do not treat their generated prompts as release-ready.
+- Claude must not change titles, Scripture references, themes, day numbers or week boundaries without flagging the affected print pages.
+- Print production and interactive development should work in different files and merge through the canonical JSON contract.
+- Run alignment validation after each curated weekly print batch is committed.
+
 ## Product principles
 
 - One canonical content source powers print and interactive outputs.

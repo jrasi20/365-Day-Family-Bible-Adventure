@@ -1,0 +1,33 @@
+# Content QA Status
+
+This document tells print and interactive contributors which canonical weeks have received human editorial review. Generated copy beyond the curated range is scaffolding, not release-ready devotional content.
+
+## Status definitions
+
+- **Curated:** daily Discover, Do, Pray and family prompts have been reviewed and rewritten where needed; safe for print artwork and finished interactive experiences.
+- **Generated draft:** Scripture sequence, titles, themes and week boundaries are established, but daily prompt language still requires editorial and theological review.
+- **Artwork approved:** all three condensed weekly print pages have been generated, normalized, rendered and visually inspected.
+
+## Weekly status
+
+| Week | Theme | Content | Print artwork | Interactive use |
+| ---: | --- | --- | --- | --- |
+| 1 | Creation and Wonder | Curated | Artwork approved | Safe for finished experience and quiz |
+| 2 | Brokenness and Promise | Curated | Artwork approved | Safe for finished experience and quiz |
+| 3–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
+| 53 | Day 365 finale | Generated draft | Not started | Engineering/layout only until curated |
+
+## Editorial gate for each new week
+
+1. Read every assigned Scripture passage.
+2. Verify the title, reference and theme.
+3. Review Discover, Do, Pray and family prompt for passage alignment, age suitability, originality and practical usefulness.
+4. Replace generic or mismatched generated copy in `scripts/generate_year_plan.py`.
+5. Regenerate and validate `data/year-plan.json`.
+6. Produce the three condensed print pages.
+7. Normalize to 300-DPI US Letter with the safe area.
+8. Assemble and render the weekly proof.
+9. Visually inspect spelling, legibility, imagery, page numbers and margins.
+10. Mark the week curated and artwork approved here.
+
+Interactive quiz writing for a week begins only after Step 5. Final buyer-facing quiz copy ships only after Step 10.

@@ -384,7 +384,7 @@ def prayer_gift(truth):
     return "Your faithfulness in every generation"
 
 
-WEEK_ONE_COPY = {
+CURATED_COPY = {
     1: (
         "Why does the Bible begin with God bringing light into darkness, and what does that show about His authority?",
         "Turn off the room lights, switch on one lamp, and name something good God brought into creation.",
@@ -426,6 +426,48 @@ WEEK_ONE_COPY = {
         "Find three signs of creation outdoors or through a window, and offer one sentence of praise for each.",
         "Majestic God, thank You for knowing and caring for us. Fill our family with humble wonder.",
         "What makes you feel small in a good way, and how does that deepen your trust in God?",
+    ),
+    8: (
+        "How do temptation, blame, and hiding break trust with God and one another?",
+        "Use two paper speech bubbles labeled 'excuse' and 'truth.' Practice replacing one excuse with an honest sentence.",
+        "Merciful God, bring our wrong choices into Your light. Give us courage to confess, receive mercy, and repair harm.",
+        "When are we tempted to hide or blame, and what would honest repentance sound like?",
+    ),
+    9: (
+        "Even as God names the consequences of sin, where do you see signs that evil will not have the final word?",
+        "Create a small promise card with a sunrise and the words 'God is still at work.'",
+        "Promise-keeping God, thank You that brokenness is not the end of Your story. Teach us to hope in Your rescue.",
+        "Where does our family need to remember that God is still at work?",
+    ),
+    10: (
+        "What warning does God give Cain about anger, and what happens when Cain refuses to master it?",
+        "Make a family pause plan: stop, name the feeling, ask for help, and choose a safe response.",
+        "God, guard our hearts when jealousy or anger grows. Help us tell the truth, seek help, and choose what is right.",
+        "What early warning tells us anger is growing, and how can we help one another respond wisely?",
+    ),
+    11: (
+        "How does Enoch's brief story describe a life of walking closely and consistently with God?",
+        "Take a short walk together and let each person name one habit that helps them stay close to God.",
+        "Faithful God, teach our family to walk with You in ordinary moments, one trusting step at a time.",
+        "Which small daily habit could help our family pay attention to God?",
+    ),
+    12: (
+        "How does Noah show faithful obedience before he can see the outcome?",
+        "Build a simple paper boat and write one faithful next step on it.",
+        "God, give us courage to obey when Your way takes patience and trust.",
+        "What right action can we take even when we cannot see the result?",
+    ),
+    13: (
+        "How do the flood and the ark show both the seriousness of sin and God's provision to preserve life?",
+        "Draw a storm cloud and an ark. Under the cloud write a fear; inside the ark write a truth about God's care.",
+        "Lord, when life feels overwhelming, help us trust Your presence and follow wise, faithful steps.",
+        "What helps our family remember God's care when we feel afraid?",
+    ),
+    14: (
+        "How do God's covenant and the rainbow reveal His faithful commitment after the flood?",
+        "Create a seven-color praise list with one thank-you for each color of the rainbow.",
+        "Faithful God, thank You for keeping Your promises. Help us respond with gratitude and faithful living.",
+        "Which sign or memory helps you remember God's faithfulness?",
     ),
 }
 
@@ -719,8 +761,8 @@ def make_plan():
         if len(readings) != 7:
             raise ValueError(f"Week {week_number} must contain 7 readings")
         for position, (title, scripture) in enumerate(readings):
-            if day_number in WEEK_ONE_COPY:
-                discover, activity, prayer, family_prompt = WEEK_ONE_COPY[day_number]
+            if day_number in CURATED_COPY:
+                discover, activity, prayer, family_prompt = CURATED_COPY[day_number]
             else:
                 discover = discover_for(title, scripture, theme, position, day_number)
                 activity = do_for(title, scripture, theme, position, day_number)
