@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071d50">
+  <meta name="description" content="Interactive 365-Day Family Bible Adventure companion.">
+  <title>365-Day Family Bible Adventure</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <section id="welcome" class="welcome" aria-labelledby="welcome-title">
+    <div class="welcome-card">
+      <p class="eyebrow">Interactive companion</p>
+      <div class="brand-mark" aria-hidden="true">★</div>
+      <h1 id="welcome-title">365-Day Family<br>Bible Adventure</h1>
+      <p class="welcome-copy">Read, discover, do and pray together—one meaningful day at a time.</p>
+      <form id="access-form" class="access-form">
+        <label for="family-name">Your family name</label>
+        <input id="family-name" name="familyName" autocomplete="family-name" maxlength="40" placeholder="The Carter Family" required>
+        <label for="access-code">Adventure access code</label>
+        <input id="access-code" name="accessCode" autocomplete="off" maxlength="24" placeholder="ADVENTURE-365" required>
+        <p id="access-error" class="form-error" role="alert" hidden></p>
+        <button class="button primary full" type="submit">Begin our adventure</button>
+      </form>
+      <p class="fine-print">Demo access code: <strong>ADVENTURE-365</strong></p>
+    </div>
+  </section>
+
+  <div id="app" class="app-shell" hidden>
+    <header class="topbar">
+      <button id="home-button" class="brand-button" type="button" aria-label="Go to dashboard">
+        <span class="brand-star" aria-hidden="true">★</span>
+        <span><strong>Family Bible Adventure</strong><small>365 days together</small></span>
+      </button>
+      <div class="topbar-actions">
+        <span id="streak-pill" class="streak-pill" aria-label="Current streak">🔥 0</span>
+        <button id="menu-button" class="icon-button" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">☰</button>
+      </div>
+    </header>
+
+    <nav id="mobile-nav" class="main-nav" aria-label="Main navigation">
+      <button data-view="dashboard" class="nav-button active" type="button">Home</button>
+      <button data-view="journey" class="nav-button" type="button">Journey</button>
+      <button data-view="journal" class="nav-button" type="button">Journal</button>
+      <button data-view="badges" class="nav-button" type="button">Badges</button>
+      <button data-view="settings" class="nav-button" type="button">Settings</button>
+    </nav>
+
+    <main id="main" tabindex="-1">
+      <section id="dashboard-view" class="view active-view" aria-labelledby="dashboard-title">
+        <div class="hero-panel">
+          <div>
+            <p class="eyebrow">Welcome back</p>
+            <h2 id="dashboard-title"><span id="family-display"></span></h2>
+            <p id="hero-message">A new discovery is waiting in God’s Word.</p>
+          </div>
+          <div id="progress-ring" class="progress-ring" role="img" aria-label="0 of 365 days complete">
+            <div><strong id="progress-number">0</strong><span>of 365</span></div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="card today-card">
+            <div class="card-heading">
+              <div><p class="eyebrow">Continue the journey</p><h3 id="today-title">Day 1</h3></div>
+              <span id="today-week" class="week-chip">Week 1</span>
+            </div>
+            <p id="today-scripture" class="scripture-line"></p>
+            <p id="today-theme"></p>
+            <button id="continue-button" class="button primary" type="button">Start today’s adventure</button>
+          </article>
+
+          <article class="card stat-card">
+            <div class="stat-icon" aria-hidden="true">★</div>
+            <div><strong id="star-count">0</strong><span>stars earned</span></div>
+          </article>
+          <article class="card stat-card">
+            <div class="stat-icon" aria-hidden="true">🔥</div>
+            <div><strong id="streak-count">0</strong><span>day streak</span></div>
+          </article>
+
+          <article class="card huddle-card">
+            <p class="eyebrow">Weekly family huddle</p>
+            <h3 id="huddle-title">Week 1: Beginnings</h3>
+            <p>Celebrate what your family discovered, choose one truth to remember, and pray together.</p>
+            <button id="huddle-button" class="button secondary" type="button">Open huddle</button>
+          </article>
+
+          <article class="card prayer-preview">
+            <div class="card-heading"><h3>Prayer & praise</h3><button class="text-button" data-open-journal="prayer" type="button">View journal</button></div>
+            <p id="prayer-summary">Add a prayer request and watch how God answers through the year.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="journey-view" class="view" aria-labelledby="journey-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">Your year in God’s Word</p><h2 id="journey-title">Adventure map</h2></div>
+          <p><span id="journey-complete">0</span> days complete</p>
+        </div>
+        <div id="day-grid" class="day-grid" aria-label="Daily adventure map"></div>
+        <p class="demo-note">All 365 adventures follow the same Read, Discover, Do and Pray rhythm as the printable edition.</p>
+      </section>
+
+      <section id="daily-view" class="view" aria-labelledby="daily-title">
+        <button id="back-to-journey" class="back-button" type="button">← Back to journey</button>
+        <article class="daily-card">
+          <div class="daily-header">
+            <div><p id="daily-week" class="eyebrow"></p><h2 id="daily-title"></h2><p id="daily-reference" class="scripture-line"></p></div>
+            <span id="daily-star" class="daily-star" aria-label="Day not complete">☆</span>
+          </div>
+          <div class="step-tabs" role="tablist" aria-label="Daily adventure steps">
+            <button class="step-tab active" data-step="read" role="tab" aria-selected="true" type="button">Read</button>
+            <button class="step-tab" data-step="discover" role="tab" aria-selected="false" type="button">Discover</button>
+            <button class="step-tab" data-step="do" role="tab" aria-selected="false" type="button">Do</button>
+            <button class="step-tab" data-step="pray" role="tab" aria-selected="false" type="button">Pray</button>
+          </div>
+          <div id="step-content" class="step-content" role="tabpanel"></div>
+          <div class="family-response">
+            <label for="daily-note">What does your family want to remember?</label>
+            <textarea id="daily-note" rows="4" placeholder="Write a short family note…"></textarea>
+          </div>
+          <div class="daily-actions">
+            <button id="previous-step" class="button secondary" type="button">Previous</button>
+            <button id="next-step" class="button primary" type="button">Next step</button>
+            <button id="complete-day" class="button complete" type="button" hidden>Complete day ★</button>
+          </div>
+        </article>
+      </section>
+
+      <section id="huddle-view" class="view" aria-labelledby="huddle-view-title">
+        <button class="back-button" data-view="dashboard" type="button">← Back home</button>
+        <article class="huddle-sheet">
+          <p class="eyebrow">Family huddle</p>
+          <h2 id="huddle-view-title">Week 1: Beginnings and Promise</h2>
+          <p class="lead">Gather everyone, celebrate your week and answer these prompts together.</p>
+          <div class="prompt-list">
+            <label>Our favorite story<textarea data-huddle-field="favorite" rows="3"></textarea></label>
+            <label>What we learned about God<textarea data-huddle-field="learned" rows="3"></textarea></label>
+            <label>One way we saw God at work<textarea data-huddle-field="work" rows="3"></textarea></label>
+            <label>Our family prayer<textarea data-huddle-field="prayer" rows="3"></textarea></label>
+          </div>
+          <button id="save-huddle" class="button primary" type="button">Save family huddle</button>
+        </article>
+      </section>
+
+      <section id="journal-view" class="view" aria-labelledby="journal-title">
+        <div class="section-heading"><div><p class="eyebrow">Remember God’s faithfulness</p><h2 id="journal-title">Family journal</h2></div></div>
+        <div class="journal-tabs" role="tablist">
+          <button class="journal-tab active" data-journal="prayer" type="button">Prayer & praise</button>
+          <button class="journal-tab" data-journal="soap" type="button">SOAP study</button>
+        </div>
+        <div id="prayer-panel" class="journal-panel">
+          <form id="prayer-form" class="card entry-form">
+            <h3>Add a prayer request</h3>
+            <label for="prayer-text">Prayer or praise</label>
+            <textarea id="prayer-text" rows="3" required></textarea>
+            <button class="button primary" type="submit">Save entry</button>
+          </form>
+          <div id="prayer-list" class="entry-list"></div>
+        </div>
+        <div id="soap-panel" class="journal-panel" hidden>
+          <form id="soap-form" class="card entry-form">
+            <h3>SOAP Bible study</h3>
+            <label for="soap-reference">Scripture reference</label><input id="soap-reference" required>
+            <label for="soap-scripture">S — Scripture</label><textarea id="soap-scripture" rows="2"></textarea>
+            <label for="soap-observation">O — Observation</label><textarea id="soap-observation" rows="2"></textarea>
+            <label for="soap-application">A — Application</label><textarea id="soap-application" rows="2"></textarea>
+            <label for="soap-prayer">P — Prayer</label><textarea id="soap-prayer" rows="2"></textarea>
+            <button class="button primary" type="submit">Save SOAP entry</button>
+          </form>
+          <div id="soap-list" class="entry-list"></div>
+        </div>
+      </section>
+
+      <section id="badges-view" class="view" aria-labelledby="badges-title">
+        <div class="section-heading"><div><p class="eyebrow">Milestones worth celebrating</p><h2 id="badges-title">Badges & certificate</h2></div></div>
+        <div id="badge-grid" class="badge-grid"></div>
+        <article class="certificate-preview">
+          <p class="eyebrow">Certificate of completion</p>
+          <h3>365-Day Family Bible Adventure</h3>
+          <p>This celebrates</p><strong id="certificate-family">Your Family</strong>
+          <p>for reading, discovering, creating and praying together through God’s Word.</p>
+          <span>★ Keep walking in God’s Word! ★</span>
+        </article>
+      </section>
+
+      <section id="settings-view" class="view" aria-labelledby="settings-title">
+        <div class="section-heading"><div><p class="eyebrow">Make it yours</p><h2 id="settings-title">Settings</h2></div></div>
+        <form id="settings-form" class="card settings-form">
+          <label for="settings-family">Family name</label>
+          <input id="settings-family" maxlength="40">
+          <label class="toggle-row"><span>Gentle daily reminder</span><input id="reminder-toggle" type="checkbox"></label>
+          <button class="button primary" type="submit">Save settings</button>
+        </form>
+        <article class="card danger-card">
+          <h3>Reset this device</h3>
+          <p>Erase saved progress, journal entries and family details from this browser.</p>
+          <button id="reset-button" class="button danger" type="button">Reset local data</button>
+        </article>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+# Claude Handoff - 365-Day Family Bible Adventure
+
+## Purpose of this document
+
+This file gives Claude or another contributor enough context to make useful changes without redefining the product, breaking print/interactive alignment, or duplicating completed work.
+
+Read `INTERACTIVE_PRODUCT_SPEC.md` and `CONTENT_ARCHITECTURE.md` before changing features or content.
+
+## Current vision
+
+The project is a 365-day family Bible mega bundle with two coordinated products:
+
+1. A premium printable yearlong Bible adventure.
+2. A mobile-first interactive companion included with the mega bundle.
+
+The interactive companion is the primary software product. It guides families through the same daily sequence as the print bundle: Read, Discover, Do, Pray, and Mark Complete.
+
+The first release is intentionally not a broad digital planner. A reusable faith planner is a future premium expansion.
+
+## Product principles
+
+- One canonical content source powers print and interactive outputs.
+- A buyer should never encounter a conflicting day number, story, Scripture reference, week boundary, or huddle.
+- The app should make family Bible time easier, not add administrative work.
+- Missed days receive grace-oriented guidance, not punishment.
+- Private prayers and journals stay on the buyer's device unless an adult explicitly exports or enables a future sync feature.
+- Children are participants, not account holders or data sources.
+- Modern family imagery is required for lifestyle presentation.
+- Every feature must work well on a phone.
+
+## Repository map
+
+The expected repository structure is:
+
+```text
+365-day-family-bible-adventure/
+  app/                         Interactive static/PWA application
+    index.html
+    styles.css
+    app.js
+    README.md
+  data/
+    year-plan.json             Canonical Days 1-365 content source
+  docs/
+    CONTENT_ARCHITECTURE.md    Year, quarter, week, and content model
+    INTERACTIVE_PRODUCT_SPEC.md
+    CLAUDE_HANDOFF.md
+  print/                       Print-generation source and outputs
+  README.md                    Project setup and product overview
+```
+
+Do not create a second copy of the 365-day content inside application code. A short embedded sample may exist during initial prototyping, but production must load `data/year-plan.json`.
+
+## Canonical data expectations
+
+Each record in `data/year-plan.json` should include at least:
+
+```json
+{
+  "day": 1,
+  "week": 1,
+  "title": "God Creates",
+  "scripture": "Genesis 1:1-31",
+  "theme": "Creation",
+  "discover": "Original concise insight",
+  "do": "Practical family response",
+  "pray": "Prayer direction",
+  "familyPrompt": "Discussion prompt"
+}
+```
+
+Requirements:
+
+- Exactly 365 records
+- Unique sequential `day` values from 1 through 365
+- Stable IDs once released
+- Scripture references rather than unlicensed translation text
+- Original prompts and summaries
+- Consistent week assignments
+- Age-appropriate activities
+
+## Coding conventions
+
+### General
+
+- Prefer readable, dependency-light code.
+- Use UTF-8 files and consistent formatting.
+- Keep functions focused and name them by behavior.
+- Avoid hidden global state.
+- Write comments for decisions and invariants, not obvious syntax.
+- Do not commit secrets, buyer access keys, generated credentials, or personal test data.
+
+### HTML
+
+- Use semantic landmarks and heading order.
+- Use real buttons for actions and links for navigation.
+- Associate every form control with a visible label.
+- Keep dialog focus management accessible.
+
+### CSS
+
+- Define design tokens for color, spacing, type, radius, and shadow.
+- Use responsive layout rather than device-specific copies.
+- Maintain at least 4.5:1 contrast for ordinary text.
+- Support `prefers-reduced-motion`.
+- Do not use type smaller than 14px for normal interface labels or 16px for body text.
+
+### JavaScript
+
+- Separate content loading, storage, business rules, and rendering.
+- Use stable day IDs rather than array positions.
+- Validate imported content and backups before use.
+- Store journal-scale data in IndexedDB when the prototype graduates beyond the sample.
+- Keep storage schema versioned and migratable.
+- Never log prayer or journal content.
+
+### Content
+
+- Do not quote copyrighted Bible translations without documented permission.
+- Keep wording original, concise, and family-friendly.
+- Flag theological uncertainty instead of inventing certainty.
+- Do not change canonical content solely in a rendered page or UI component.
+
+## Non-negotiables
+
+Changes must preserve all of the following:
+
+1. Print and interactive Day N always describe the same content.
+2. Exactly 365 day records exist in production.
+3. Day 365 is the end of the guided year and unlocks the final certificate.
+4. The app remains usable without a mandatory personal account.
+5. Prayer, SOAP, and family notes remain local/private by default.
+6. No public chat, child accounts, advertising, or behavioral profiling.
+7. No claim that a physical journal ships with the digital Etsy product.
+8. No QR code or access instructions are added to the print listing until the interactive release is ready and verified.
+9. No generated content ships without human editorial and theological review.
+10. No destructive data reset occurs without a clear confirmation and backup warning.
+
+## Prioritized backlog
+
+### P0 - Required foundation
+
+- [ ] Validate `year-plan.json` against a documented schema.
+- [ ] Replace any embedded sample content with the canonical content loader.
+- [ ] Build an accessible household onboarding flow.
+- [ ] Implement deterministic progress storage for completed day IDs.
+- [ ] Implement the five-step daily experience.
+- [ ] Implement start/continue navigation and day revisiting.
+- [ ] Add responsive phone, tablet, and desktop layouts.
+- [ ] Add automated checks for 365 unique sequential days.
+
+### P1 - Core mega-bundle experience
+
+- [ ] Implement 52 weekly huddles from canonical week boundaries.
+- [ ] Build the year journey map and dashboard progress ring.
+- [ ] Implement badges and milestones with unit tests.
+- [ ] Implement SOAP journal CRUD and search.
+- [ ] Implement prayer and praise tracker CRUD and filters.
+- [ ] Implement versioned JSON backup and restore.
+- [ ] Add printable progress and journal views.
+- [ ] Build the Day 365 certificate preview and print export.
+
+### P2 - Production readiness
+
+- [ ] Add application manifest and offline service worker.
+- [ ] Add content caching and explicit offline state.
+- [ ] Run keyboard, contrast, zoom, and reduced-motion audits.
+- [ ] Test storage migration and backup round trips.
+- [ ] Add error boundaries and friendly recovery states.
+- [ ] Add cross-browser and responsive test coverage.
+- [ ] Document buyer access-code validation and threat limits.
+- [ ] Document deployment, rollback, and recovery.
+
+### P3 - Post-launch options
+
+- [ ] Adult-controlled encrypted cloud sync design.
+- [ ] Optional licensed narration.
+- [ ] Seasonal bonus quests.
+- [ ] Separate premium digital faith planner.
+
+## Suggested tasks for Claude
+
+Claude can contribute safely by taking one bounded issue at a time.
+
+### Task A - Canonical data validator
+
+Create a script that fails when:
+
+- Record count is not 365.
+- Day numbers are missing, duplicated, or out of sequence.
+- Required fields are missing or blank.
+- Week values are invalid.
+- Scripture references are empty.
+- Daily text contains obvious placeholders.
+
+Add a documented command and tests. Do not rewrite the content during validation.
+
+### Task B - Content repository module
+
+Replace the prototype's embedded sample array with a module that:
+
+- Loads `data/year-plan.json`.
+- Validates the basic shape.
+- Exposes `getDay`, `getWeek`, `getNextDay`, and `getProgressMetadata`.
+- Produces a friendly error if content cannot load.
+
+Keep storage and rendering outside this module.
+
+### Task C - Storage abstraction
+
+Define versioned interfaces for household, progress, SOAP, and prayer stores. Implement a browser-local adapter and unit tests. Do not add cloud sync yet.
+
+### Task D - Backup round trip
+
+Implement export, validation, preview, and restore for a versioned JSON backup. Ensure export never contains the access code. Add tests for corrupt, older, and future schema versions.
+
+### Task E - Accessibility pass
+
+Audit onboarding, dashboard, daily flow, and dialogs for:
+
+- Heading order
+- Keyboard navigation
+- Focus restoration
+- Screen-reader labels
+- Contrast
+- Reduced motion
+- Touch target size
+
+Make focused fixes and document remaining issues.
+
+### Task F - Weekly huddle engine
+
+Derive huddles from canonical day/week data instead of hard-coded ranges. Add tests around week boundaries and Day 365.
+
+## Work process
+
+Before coding:
+
+1. Read the product spec and content architecture.
+2. Inspect current files and tests.
+3. State the bounded task and files to change.
+4. Confirm whether another contributor is touching the same files.
+
+While coding:
+
+1. Keep the change limited to the selected task.
+2. Preserve existing buyer-facing behavior unless the issue requires a change.
+3. Add or update tests with the implementation.
+4. Do not silently alter canonical daily content.
+
+Before committing:
+
+1. Run the content validator.
+2. Run applicable syntax, unit, and browser checks.
+3. Test one phone-sized and one desktop-sized layout for UI work.
+4. Review the diff for secrets, generated clutter, and unrelated edits.
+5. Update documentation when interfaces or workflows change.
+
+## Definition of done for a contribution
+
+A contribution is done when:
+
+- The requested behavior is implemented, not merely scaffolded.
+- Relevant automated checks pass.
+- The core path was manually exercised.
+- Accessibility is not degraded.
+- Print/interactive alignment is preserved.
+- Storage changes include migration or compatibility handling.
+- No private data, secrets, or unlicensed text were added.
+- Documentation explains any new command, interface, or user-visible behavior.
+- The commit is focused and has a descriptive message.
+
+## Recommended commit style
+
+Use short imperative messages, for example:
+
+- `Add canonical year-plan validator`
+- `Load daily content from shared JSON`
+- `Implement versioned progress storage`
+- `Add accessible weekly huddle flow`
+
+Avoid combining content rewrites, visual redesign, and storage migrations in one commit.
+
+## Questions to raise before changing direction
+
+Ask the product owner before:
+
+- Changing the daily or weekly rhythm
+- Adding accounts or cloud storage
+- Choosing a copyrighted Bible translation
+- Collecting any child-related personal information
+- Adding ads, analytics, social sharing, or public features
+- Merging the product with a general digital planner
+- Changing the access-code or Etsy delivery strategy
+- Publishing interactive access details before release readiness
+
+## Immediate recommended next move
+
+After the initial repository commit, the best next contribution is the canonical data validator plus a content repository module. Together they protect the most important invariant: the printable and interactive products must remain one synchronized 365-day experience.
