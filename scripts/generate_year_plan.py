@@ -1687,6 +1687,48 @@ CURATED_COPY = {
         "Faithful Jesus, guide surrender without coercion, help us honor people affected, build communities that share provision, and sustain hope through real loss.",
         "How should a church support people who sacrifice for mission rather than praising their loss while leaving them isolated, underfunded, or exploited?",
     ),
+    218: (
+        "How do the man's request, Jesus' willingness and touch, cleansing, instructions for priestly confirmation, restored public access, requested privacy, and Jesus' own movement to lonely places connect compassion and community?",
+        "Open a DIGNITY-AND-HEALTH doorway: ask the person, seek consent, follow current medical guidance, offer practical care, reduce stigma, protect privacy, support community return.",
+        "Compassionate Jesus, make us willing to cross stigma without ignoring health guidance, honor each person's consent and privacy, and build safe paths back to community.",
+        "How can we follow Jesus' compassion while respecting infection safety, professional care, consent, privacy, and the difference between biblical skin disease and modern diagnoses?",
+    ),
+    219: (
+        "How do Levi's call, changed direction, a large shared meal, many socially rejected guests, religious criticism, physician imagery, and a call to repentance join hospitality to transformation?",
+        "Set an ACCOUNTABLE-HOSPITALITY table: guest voice, access need, power imbalance, story heard, change invited, repair supported, boundary respected, relationship continued.",
+        "Welcoming Jesus, open tables without making people projects, expose unequal power, support honest change and repair, and keep hospitality respectful beyond one event.",
+        "What makes hospitality genuinely mutual instead of using outsiders as ministry projects, publicity, or proof of the host's goodness?",
+    ),
+    220: (
+        "How do a bereaved widow, her only son's death, a community procession, Jesus' seeing compassion, a specific word of comfort, restored life, returned relationship, and public praise reveal attentive mercy?",
+        "Form a WIDOW-SUPPORT circle: loss named, presence offered, meals and finances, legal or economic advocacy, grief care, no forced timeline, hope without promises.",
+        "Jesus of compassion, see people facing grief and economic vulnerability, surround them with practical support, protect their time to mourn, and sustain hope without guarantees.",
+        "Why must Jesus' words in this unique miracle never become a rule that grieving people should stop crying or expect every loss to be reversed now?",
+    ),
+    221: (
+        "How do a woman's costly welcome, Simon's silent judgment, Jesus' defense, the two-debtors story, acknowledged forgiveness, visible love, restored dignity, faith, and peace expose contempt and mercy?",
+        "Fill a MERCY-WITH-TRUTH jar: story not stereotype, wrong named, forgiveness received, repair begun, dignity defended, comparison refused, peace practiced.",
+        "Merciful Jesus, forgive honestly, defend people from contempt, stop us from inventing degrading stories, lead repentance toward repair, and send people in peace.",
+        "Why should we refuse the common but unsupported assumption that this woman was a prostitute—and how does that protect truthful reading and dignity?",
+    ),
+    222: (
+        "How do caregivers bringing children, disciples blocking access, Jesus' indignation, kingdom welcome, receiving like a child, safe embrace, and blessing reveal children's value?",
+        "Build a CHILD-WELCOME gate: child voice, caregiver consent, two-adult safeguarding, accessible setting, age-appropriate role, no favoritism, clear reporting route.",
+        "Jesus who welcomes children, make communities accessible and joyful, strengthen caregiver partnership, enforce safeguarding, and give children voice without adult manipulation.",
+        "How can a church warmly welcome children while maintaining caregiver consent, visible supervision, reporting procedures, and age-appropriate boundaries?",
+    ),
+    223: (
+        "How do Zacchaeus's powerful tax role and wealth, determined search, Jesus' public invitation, crowd complaint, joyful welcome, large-scale generosity, fourfold repayment, and declared salvation connect belonging to restitution?",
+        "Write a WELCOME-TO-REPAIR receipt: harm or unfair benefit, people affected, restitution owed, generosity beyond minimum, evidence of payment, changed practice, community accountability.",
+        "Seeking Jesus, welcome people toward truth, move unfair gain into restitution, center those harmed, and make changed financial practice visible and accountable.",
+        "Why is welcome not a substitute for restitution—and how can repair prioritize affected people rather than the reputation of the person who caused harm?",
+    ),
+    224: (
+        "How do ten excluded people calling from a distance, Jesus' instruction, their obedient journey, healing along the way, one Samaritan's return, embodied thanks, and restored relationship join access and gratitude?",
+        "Trace a GRATITUDE-AND-ACCESS path: need voiced, safe distance honored, instruction checked, access step taken, care received, thanks expressed, inclusion continued.",
+        "Jesus of mercy, hear excluded people, guide safe access to care, welcome gratitude without shame, and help communities continue inclusion after a crisis passes.",
+        "How can gratitude deepen healing without shaming people who respond differently, replacing medical follow-up, or making care conditional on thanks?",
+    ),
 }
 
 
