@@ -2023,6 +2023,48 @@ CURATED_COPY = {
         "Spirit of courage, give us truthful words before power, wise legal and communal support, nonviolent resolve, protection for vulnerable people, and humility without silence or hatred.",
         "How can believers resist unjust pressure without reckless exposure, contempt for authorities, collective blame against Jewish people, violence, legal isolation, or sacrificing vulnerable companions?",
     ),
+    274: (
+        "How do shared heart and testimony, absence of unmet need, voluntary property sales, accountable distribution, and Barnabas's gift connect resurrection witness with economic care?",
+        "Open an OPEN-HANDS finance board: needs assessed privately, gifts voluntary, dependents protected, legal and tax duties checked, two-person counting, records transparent, distribution criteria fair, no donor privilege.",
+        "Generous Lord, loosen greed without coercion, protect households and recipients, make finances transparent, and turn resurrection faith into dignified provision.",
+        "How can generous sharing remain voluntary, lawful, private, fairly distributed, and free from pressure, donor control, leader enrichment, or neglect of dependents?",
+    ),
+    275: (
+        "How do a voluntary property sale, a secretly withheld portion, a falsely claimed total, Peter's questions, separate testimony, sudden deaths, and communal fear warn against spiritual performance and deception?",
+        "Complete a TRUTH-AND-FINANCE record: gift freely chosen, amount stated accurately, partners speak without pressure, receipts preserved, conflicts disclosed, funds independently reviewed, errors corrected, no threats.",
+        "Spirit of truth, free us from image management and financial deceit, protect people from pressure, make our records honest, and guide correction without terror or manipulation.",
+        "Why must this sobering story never be used to threaten donors, demand all possessions, claim every tragedy is divine punishment, silence questions, or frighten children into giving?",
+    ),
+    276: (
+        "How do the Greek-speaking widows' complaint, daily-distribution inequity, the Twelve's public response, shared role design, community-chosen qualified servants, prayer, and growing witness model structural repair?",
+        "Build an EQUITABLE-CARE board: complaint welcomed, affected group heard, data checked, criteria public, culturally informed servants, workload divided, safeguarding active, decisions reviewed, outcomes measured.",
+        "God of justice, help communities hear overlooked people, repair unequal systems, choose wise and trusted servants, safeguard recipients, and review whether care is truly reaching everyone.",
+        "How can leaders respond to inequity without dismissing complaints, blaming cultural minorities, making token appointments, hiding data, or expecting one group to repair the system alone?",
+    ),
+    277: (
+        "How do Stephen's Spirit-filled service, disputed teaching, false witnesses, Israel-shaped testimony, confrontation, hostile rage, heavenly vision, mob violence, final prayer, and Saul's presence reveal courageous witness amid injustice?",
+        "Prepare a TRUTH-UNDER-PRESSURE protocol: charges verified, legal counsel, testimony concise, nonviolence, safe exit and emergency help, threats documented, companions protected, lament supported, no collective blame.",
+        "Jesus who received Stephen, strengthen truthful witnesses, expose false charges, restrain violence, provide legal and emergency help, comfort mourners, and turn enemies toward repentance.",
+        "Why must this intra-Jewish conflict never justify antisemitism, reckless pursuit of martyrdom, refusing legal protection, glorifying mob violence, or pressuring endangered people to remain exposed?",
+    ),
+    278: (
+        "How do scattered believers, Philip's proclamation in Samaria, signs and joy, Simon's prior influence, belief and baptism, apostolic prayer, his offer of money, sharp correction, and request for prayer expose corrupted motives?",
+        "Apply a GIFT-NOT-FOR-SALE test: grace never priced, donations transparent, claims examined, spectacle refused, leaders accountable, culture treated with dignity, correction specific, repentance and repair open.",
+        "Holy Spirit, keep Your gifts free from purchase and performance, expose exploitation, make correction truthful and safe, honor local people, and lead mixed motives toward real change.",
+        "How can churches confront spiritual profiteering without stereotyping cultures, confusing spectacle with truth, publicly humiliating people, or letting money purchase access and authority?",
+    ),
+    279: (
+        "How do a Spirit-guided road, a powerful Ethiopian court official reading Isaiah, Philip's respectful question, an invitation into the chariot, learner-led inquiry, good news about Jesus, available water, and joyful baptism show responsive teaching?",
+        "Map a LEARNER-LED understanding road: approach respectfully, ask permission, hear the question, honor identity and expertise, explain the text in context, allow response freely, follow church baptism guidance, practice water safety.",
+        "Jesus the good news, make us respectful listeners and careful teachers, honor every learner's dignity, protect free response, and guide baptism with wisdom, community, and safety.",
+        "How can we share Scripture without racial exoticism, assumptions about gender or body, talking down to educated learners, pressured conversion, or unsafe and isolated baptism?",
+    ),
+    280: (
+        "How do Tabitha's identity as a disciple, sustained good works, sudden illness and death, widows' displayed garments, communal grief, Peter's private prayer, restored life, and public witness reveal tangible love and remembered legacy?",
+        "Design a SERVICE-WITH-LEGACY wardrobe: skills offered sustainably, recipient voices lead, materials safe, labor fair, privacy protected, no savior publicity, continuity plan ready, medical and grief support included.",
+        "God of life, thank You for Tabitha's skilled love; strengthen caregivers and artisans, honor mourners, support medical care, and help communities continue good work without exploiting anyone's story.",
+        "Why does Tabitha's restoration never guarantee every death will be reversed now, replace medical care, reduce her to a miracle, or permit charities to display recipients for publicity?",
+    ),
 }
 
 

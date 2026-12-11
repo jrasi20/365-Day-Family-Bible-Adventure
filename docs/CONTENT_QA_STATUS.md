@@ -51,7 +51,8 @@ This document tells print and interactive contributors which canonical weeks hav
 | 37 | The Cross and Sacrificial Love | Curated | Artwork approved | Safe for finished experience and quiz |
 | 38 | Jesus Is Alive | Curated | Artwork approved | Safe for finished experience and quiz |
 | 39 | The Ascended King | Curated | Artwork approved | Safe for finished experience and quiz |
-| 40–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
+| 40 | Life in the Early Church | Curated | Artwork approved | Safe for finished experience and quiz |
+| 41–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
 | 53 | Day 365 finale | Generated draft | Not started | Engineering/layout only until curated |
 
 ## Editorial gate for each new week
