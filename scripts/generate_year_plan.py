@@ -1771,6 +1771,48 @@ CURATED_COPY = {
         "Jesus our Lord, make commitment wholehearted and freely chosen, help us count costs honestly, protect dependents, and reject leaders who weaponize sacrifice or family conflict.",
         "Why must Jesus' deliberate hyperbole never be used to command family neglect, isolation, coerced giving, unsafe loyalty, or hatred as a virtue?",
     ),
+    232: (
+        "How do Jesus' warnings against performance, the quiet address 'Our Father,' God's name and kingdom, daily bread, forgiven debts, and rescue from temptation reshape prayer?",
+        "Build a LORD'S PRAYER lantern: honest presence, God's honor, kingdom hope, daily provision, forgiveness with repair, wise boundaries, rescue from evil.",
+        "Our Father, meet us in honest prayer, provide what is needed, make us eager to repair the harm we cause, and deliver us from temptation and evil.",
+        "How can forgiveness release revenge while still allowing truth, consequences, protective boundaries, and safe distance when harm continues?",
+    ),
+    233: (
+        "How do a midnight request, the demands of hospitality, persistent asking, and Jesus' ask-seek-knock promise point beyond a reluctant neighbor to the Father's generous gift of the Holy Spirit?",
+        "Make an ASK-SEEK-KNOCK signal board: name the need, ask God, seek wise help, knock on a safe door, accept support, review the next step, release control of the outcome.",
+        "Generous Father, receive our persistent prayers, give us Your Spirit, lead us toward wise helpers, and keep persistence from becoming pressure or manipulation.",
+        "Why does persistent prayer invite trust and faithful action rather than guarantee our preferred result or justify badgering another person?",
+    ),
+    234: (
+        "How do the Pharisee's comparison, the tax collector's distance and plea for mercy, and Jesus' verdict expose self-exaltation and welcome humble repentance?",
+        "Use a MERCY-MIRROR prayer card: no comparison, harm named, mercy requested, change chosen, repair begun, dignity protected, gratitude offered.",
+        "Merciful God, free us from contempt and spiritual pride, give us honest repentance, protect every person's dignity, and lead us into changed action.",
+        "How can humility tell the truth about our need without accepting humiliation, abuse, false blame, or another person's contempt?",
+    ),
+    235: (
+        "How do Martha's welcome and anxious distraction, Mary's place as a listening disciple, and Jesus' focus on the one necessary thing honor attention without despising service?",
+        "Arrange a LISTEN-AND-SERVE table: pause for Scripture, name the needed work, share tasks fairly, protect learning time, ask for help, release perfection, receive rest.",
+        "Attentive Jesus, quiet our anxious striving, welcome every learner near You, help us share necessary work fairly, and unite listening with loving service.",
+        "How can a household protect time to learn from Jesus without shaming caregivers, neglecting necessary work, or assigning service by gender?",
+    ),
+    236: (
+        "How do the Samaritan woman's contested worship locations, Jesus' promise of worship in Spirit and truth, and His self-revelation move worship beyond guarded places and inherited exclusion?",
+        "Create a SPIRIT-AND-TRUTH compass: God at the center, truth spoken, Spirit welcomed, culture honored, exclusion challenged, whole life offered, community tested by love.",
+        "God who seeks worshipers, make our worship truthful, Spirit-led, culturally humble, and open to people whom prejudice or religious gatekeeping has pushed aside.",
+        "What would worship look like if location, ethnicity, gender, disability, language, or social history could never be used to deny someone's dignity before God?",
+    ),
+    237: (
+        "How do a child's modest food, Jesus' thanksgiving, organized seating, shared abundance, and gathered leftovers join gratitude with participation, fairness, and care against waste?",
+        "Set a THANKFUL-PROVISION table: ask consent, check allergies, give thanks, share fairly, include overlooked people, protect dignity, gather leftovers safely, reduce waste.",
+        "Providing Jesus, make us grateful for small gifts, careful with people's consent and health, generous without spectacle, fair in distribution, and responsible with what remains.",
+        "How can we share food or resources without exploiting a child's generosity, embarrassing recipients, ignoring dietary safety, or promising that every shortage will disappear?",
+    ),
+    238: (
+        "How do the evening crowd, Jesus' compassionate work, His early-morning solitude, the disciples' search, and His decision to continue the mission hold prayer, limits, and purpose together?",
+        "Design a QUIET-PLACE rhythm: accessible location, realistic time, emergency exception, shared caregiver coverage, notifications paused, honest prayer, next faithful priority.",
+        "Jesus, meet us in quiet places, sustain caregivers and people seeking healing, guide our limits and priorities, and keep prayer joined to compassionate action and appropriate care.",
+        "How can we make room for prayer and rest without abandoning dependents, delaying urgent help, shaming illness, or pretending spiritual practice replaces medical care?",
+    ),
 }
 
 
