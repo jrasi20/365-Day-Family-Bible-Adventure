@@ -1561,6 +1561,48 @@ CURATED_COPY = {
         "Jesus of abundant grace, help us notice ordinary needs, protect dignity, serve without spectacle, and recognize signs that deepen trust in You.",
         "How can we honor Cana's sign without pressuring anyone to consume alcohol, minimizing addiction, or confusing abundance with excess?",
     ),
+    197: (
+        "How do Jesus' call beside working nets, the brothers' response, His teaching and kingdom proclamation, widespread healing, and growing crowds connect discipleship with shared mission and compassionate action?",
+        "Weave a CALL-AND-COST net: invitation heard, gift to offer, current responsibility, people affected, wise transition, partner for support, next faithful step.",
+        "Jesus our caller, guide willing responses without coercion, help us honor responsibilities and affected people, and join proclamation to practical compassion.",
+        "What distinguishes a faithful response to Jesus from impulsive pressure, avoidable harm, or a leader demanding control over someone's life?",
+    ),
+    198: (
+        "How do poverty of spirit, mourning, meekness, hunger for justice, mercy, purity, peacemaking, persecution, and Jesus' promises redefine who is seen and blessed?",
+        "Build a BEATITUDE MOUNTAIN: present reality, kingdom promise, person to honor, support to offer, justice to pursue, hope to practice.",
+        "God of the overlooked, meet people in grief and hardship, grow mercy and peacemaking, satisfy hunger for justice, and keep us from romanticizing suffering.",
+        "How can a community bless and support people who grieve, lack resources, or face persecution without praising the harm itself?",
+    ),
+    199: (
+        "How do useful salt, a visible hill city, an uncovered lamp, good works, public witness, and praise directed to the Father describe influence with purpose?",
+        "Light a PUBLIC-GOOD lantern: useful contribution, neighbor served, work made visible, motive checked, shared credit, praise redirected to God.",
+        "Father of light, make our influence useful, our service visible without self-promotion, our teamwork generous, and our witness honest.",
+        "How can good work be visible enough to help others while resisting performance, personal branding, or taking credit from a team?",
+    ),
+    200: (
+        "How do Jesus' teaching on retaliation, costly generosity, enemy-love, prayer, the Father's common grace, and mature completeness interrupt cycles of hatred?",
+        "Draw an ENEMY-LOVE boundary circle: harm named, distance needed, support contacted, retaliation refused, truth and justice pursued, prayer from safety, safe good considered.",
+        "Jesus of courageous love, free us from revenge, protect people facing abuse, strengthen truthful boundaries, and guide justice, prayer, and safe acts of good.",
+        "Why does loving an enemy never require staying in abuse, removing boundaries, avoiding authorities, or restoring unsafe contact?",
+    ),
+    201: (
+        "How do vulnerable treasure, divided loyalty, birds and lilies, the Father's knowledge, daily needs, kingdom priorities, and today's trouble address both trust and anxiety?",
+        "Open a DAILY-CARE ledger: need named, facts checked, resource available, help requested, action today, rest planned, tomorrow parked.",
+        "Caring Father, meet material needs, calm us without shaming anxiety, provide wise budgeting, treatment and community support, and center today's faithful action.",
+        "How can trust in God's care work alongside budgeting, medical or mental-health treatment, emergency help, rest, and realistic planning?",
+    ),
+    202: (
+        "How do hearing, practicing, rock, sand, rain, floods, wind, survival, collapse, and Jesus' authority reveal the difference between admiration and embodied obedience?",
+        "Run a FOUNDATION INSPECTION: teaching heard, practice observed, pressure test, weak spot, repair needed, skilled support, storm plan.",
+        "God our foundation, move truth from admiration into practice, reveal weak places without shame, and help us repair with wise support before pressure comes.",
+        "Why should this parable prompt preparation and repair rather than blaming people harmed by literal disasters or circumstances beyond their control?",
+    ),
+    203: (
+        "How do a suffering servant, an officer's appeal, Jesus' willingness, the centurion's understanding of authority, remarkable trust, and promised inclusion reveal power used for care?",
+        "Map AUTHORITY-FOR-CARE: person suffering, dignity and voice, power you hold, access to use, expert help, urgent action, follow-up.",
+        "Jesus of compassionate authority, center people who suffer, make leaders humble, mobilize medical and practical help, and use power to serve rather than control.",
+        "How can someone use position, money, knowledge, or access for another person's care while honoring dignity, consent, and expert help?",
+    ),
 }
 
 
