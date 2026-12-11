@@ -108,10 +108,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-30-family-devotional-combined.png`
 - `pages/week-30-days-204-207.png`
 - `pages/week-30-days-208-210.png`
+- `pages/week-31-family-devotional-combined.png`
+- `pages/week-31-days-211-214.png`
+- `pages/week-31-days-215-217.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–30 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–31 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -144,6 +147,8 @@ Week 28 uses a Mediterranean ceramic-tile mural and traveling field-workshop sys
 Week 29 uses a hand-screenprinted topographic kingdom field atlas with layered relief-print landscapes, call nets, terraced blessings, public-good lanterns, protected boundary gardens, daily-care ledgers, foundation cross-sections, and care routes. Its copy rejects coercive calling, refuses to romanticize poverty or persecution, holds enemy-love together with boundaries and legal protection, joins trust to budgeting and mental-health care, avoids disaster-victim blame, and turns authority toward dignified service.
 
 Week 30 uses an antique natural-history observatory and compassionate-care laboratory with cyanotype blueprints, brass gauges, architectural access plans, storm gear, care maps, pantry systems, rescue charts, and evidence lenses. Its copy rejects disability blame and ableism, keeps storm trust joined to emergency safety, separates mental illness from demonic labeling, protects medical care and honest grief from false promises, and frames provision and rescue around dignity rather than spectacle.
+
+Week 31 uses a tactile expedition field-kit system built from waxed canvas, stitched patches, topographic maps, backpacks, compasses, meal kits, service tools, financial inventories, and community shelters. Its copy joins welcome to accountability, protects mission health and safety, keeps spiritual authority answerable, rejects coerced cross-bearing, safeguards children from tokenization, protects vulnerable givers and dependents, and requires communities to support rather than exploit sacrifice.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 

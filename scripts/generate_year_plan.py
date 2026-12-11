@@ -1645,6 +1645,48 @@ CURATED_COPY = {
         "Jesus who sees, reject blame and ableism in us, honor disabled people's testimony, strengthen access and support, and expose pride that refuses truthful evidence.",
         "How can we celebrate this healing without treating disabled lives as inferior or using blindness and disability as careless moral insults?",
     ),
+    211: (
+        "How do Jesus' direct call, Matthew's changed direction, a table shared with excluded people, religious criticism, physician imagery, mercy over performance, and a call for sinners join welcome to transformation?",
+        "Set a MERCY-TABLE reset: unfair role to examine, excluded person to welcome, story to hear, accountability to accept, repair to make, boundary to respect, meal to share.",
+        "Merciful Jesus, call us from harmful patterns, open tables without contempt, make accountability honest, and lead welcome toward repair and changed life.",
+        "How can a community offer real belonging without pretending exploitation never happened or treating welcome as freedom from accountability?",
+    ),
+    212: (
+        "How do shared authority, kingdom proclamation, healing, light packing, dependence on hospitality, household welcome, refusal, and a clear departure shape mission without control?",
+        "Pack a SAFE-MISSION kit: clear purpose, partner or team, host consent, safe lodging, health needs and medication, local accountability, exit plan.",
+        "Sending Jesus, make our mission humble and accountable, protect travelers and hosts, honor consent, provide for health needs, and teach us when to leave peacefully.",
+        "Why should modern mission never use this passage to forbid medicine, identification, safety planning, financial transparency, or freedom to leave?",
+    ),
+    213: (
+        "How do public opinions, Jesus' personal question, Peter's confession, the Father's revelation, rock and keys imagery, entrusted authority, and timing-sensitive silence connect truth to responsibility?",
+        "Make a CONFESSION-AND-POWER compass: who Jesus is, source of truth, community testing, authority entrusted, people affected, accountability, wise timing.",
+        "Messiah Jesus, deepen true confession, keep spiritual authority accountable, protect people affected by decisions, and give wisdom about speech and timing.",
+        "How should confessing Jesus as Messiah change the way leaders use influence, make decisions, share information, and receive accountability?",
+    ),
+    214: (
+        "How do Jesus' willing prediction of rejection, death and resurrection, Peter's resistance, a public call to discipleship, self-denial, cross-bearing, the value of one's life, and lasting hope define costly allegiance?",
+        "Use a COSTLY-LOVE discernment card: Jesus' call, freely chosen response, people protected, healthy boundary, wise counsel, repair rather than harm, resurrection hope.",
+        "Jesus of self-giving love, free us from selfish control, make sacrifice voluntary and wise, protect people from abuse, and anchor costly faithfulness in resurrection hope.",
+        "Why must cross-bearing never be used by a leader or partner to demand abuse, silence boundaries, neglect health, or control another person's choices?",
+    ),
+    215: (
+        "How do the disciples' status argument, Jesus' seated teaching, first becoming last and servant, a child placed at the center, welcome in Jesus' name, and welcome of the Sender overturn greatness?",
+        "Open a STATUS-TO-SERVICE toolbox: status desire named, overlooked voice heard, task identified, safe role, consent, shared credit, follow-through.",
+        "Serving Jesus, expose status competition, center overlooked voices without using them as props, protect children, and make our service practical and accountable.",
+        "How can adults welcome and learn from children while maintaining safeguarding, consent, age-appropriate roles, and freedom from tokenization?",
+    ),
+    216: (
+        "How do the man's sincere question, commandment-keeping, Jesus' loving gaze, invitation to release wealth and give to poor people, grief, warnings about riches, and God's possibility expose attachment?",
+        "Complete a POSSESSIONS-AND-PEOPLE inventory: essentials, excess, attachment, person affected, generous option, systemic fairness, trusted financial counsel.",
+        "Jesus who loves before challenging, loosen wealth's grip, protect dependents and vulnerable givers, guide wise generosity, and make economic choices fairer for poor people.",
+        "How can generosity become just and freeing without giving away essentials, destabilizing dependents, or enriching coercive leaders?",
+    ),
+    217: (
+        "How do Peter's statement of what disciples left, Jesus' promise of kingdom community, provision in the present, acknowledged sacrifice, and life in the age to come frame surrender within belonging?",
+        "Map a SURRENDER-AND-SUPPORT route: what may be released, people affected, responsibility retained, grief honored, community support, provision plan, next faithful step.",
+        "Faithful Jesus, guide surrender without coercion, help us honor people affected, build communities that share provision, and sustain hope through real loss.",
+        "How should a church support people who sacrifice for mission rather than praising their loss while leaving them isolated, underfunded, or exploited?",
+    ),
 }
 
 
