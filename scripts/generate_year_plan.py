@@ -889,6 +889,48 @@ CURATED_COPY = {
         "Truthful God, expose our excuses and form wholehearted obedience, honest confession, and repair.",
         "Where might we be calling partial obedience 'good enough' because full honesty feels uncomfortable?",
     ),
+    85: (
+        "Why does God redirect Samuel from impressive appearance toward the heart when choosing an unexpected young shepherd?",
+        "Make an INSIDE MATTERS card; name one unseen quality you appreciate in each family member.",
+        "Heart-seeing God, free us from shallow judgments and form faithful character when no one is watching.",
+        "Which inner qualities matter more than appearance, popularity, age, or first impressions?",
+    ),
+    86: (
+        "How do David's practiced musical skill, calm presence, and humble service bring Saul moments of relief in a troubling season?",
+        "Create a calm-care playlist or quiet routine, while remembering that serious distress may also need trusted adult or professional help.",
+        "God of comfort, use our skills to serve gently and give us wisdom to seek appropriate help when suffering is serious.",
+        "Which skill can we offer as comfort without pretending we can fix every pain?",
+    ),
+    87: (
+        "How do Goliath's taunts spread fear through the camp, and why does David refuse to treat intimidation as the final word?",
+        "Write one intimidating message on scrap paper, then answer it with a truthful statement, a safe plan, and a request for help.",
+        "God of truth, keep intimidating voices from ruling us and lead us toward brave, wise responses.",
+        "How can we answer intimidation without becoming boastful, reckless, or cruel ourselves?",
+    ),
+    88: (
+        "How do remembered care, practiced skill, and trust in God shape David's courage more than borrowed armor or outward size?",
+        "Name one past preparation and one familiar tool that can help with a current challenge; do not reenact the battle.",
+        "Faithful God, help us remember past care, use practiced gifts wisely, and reject violence as entertainment.",
+        "What preparation has God already used to equip us for a brave but responsible next step?",
+    ),
+    89: (
+        "How do Jonathan's loyal generosity and Saul's jealous comparison create opposite responses to David's success?",
+        "Celebrate one friend's strength with a sincere note, then name one comparison you want to release.",
+        "God of friendship, make us loyal, generous, and able to celebrate another person's good without envy.",
+        "How can friendship protect us from comparison and help another person flourish?",
+    ),
+    90: (
+        "Why does David refuse an opportunity to harm Saul, listen to his conscience, and choose truthful restraint instead of revenge?",
+        "Make a safe conflict plan: pause, step away, tell the truth, involve a trusted adult, and choose repair without unsafe contact.",
+        "God of justice and mercy, restrain revenge, protect vulnerable people, and guide us toward truthful and safe peacemaking.",
+        "How can we refuse revenge while still using boundaries, protection, and appropriate accountability?",
+    ),
+    91: (
+        "How does Psalm 27 hold confidence, fear, longing, worship, seeking, and patient waiting together?",
+        "Make a WAIT WITH COURAGE card with one fear, one truth, one safe action, and one person who can support you.",
+        "God our light, meet us in fear and teach us to seek You, act wisely, and wait with courage.",
+        "What can we do faithfully while an answer, change, or rescue is still taking time?",
+    ),
 }
 
 
