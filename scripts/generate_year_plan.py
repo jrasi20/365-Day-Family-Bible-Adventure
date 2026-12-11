@@ -1057,6 +1057,48 @@ CURATED_COPY = {
         "Guiding God, keep us from self-reliance and lead us in trust, humility, generosity, and teachability.",
         "How can we receive loving correction without assuming that every hardship is punishment?",
     ),
+    113: (
+        "How does Rehoboam reject the elders' call to lighten the people's burden, follow harsher advice, and answer in a way that deepens division?",
+        "Build a COUNSEL CHECK with four boxes: Who is affected? What experience supports the advice? Does it reduce harm? Does it serve rather than control?",
+        "God of wisdom, make us teachable, slow to threaten, willing to listen across generations, and ready to use influence in service.",
+        "What makes advice trustworthy, and how can a harsh answer turn a disagreement into a deeper fracture?",
+    ),
+    114: (
+        "How does Jeroboam's fear of losing power lead him to manufacture rival worship centers, convenient substitutes, and a new religious system?",
+        "Make a SUBSTITUTE TEST: name one good desire, one shortcut that could distort it, and one faithful way to pursue it.",
+        "Faithful God, expose the fears behind our shortcuts and keep our worship centered on You rather than convenience, control, or image.",
+        "When can convenience quietly become a substitute for obedience, truth, or wholehearted worship?",
+    ),
+    115: (
+        "How do the prophet's message, the split altar, Jeroboam's powerless command, and the healing of his hand show both warning and mercy?",
+        "Create a COURAGE SCRIPT: truth to say, respectful tone, boundary to keep, and merciful help to offer.",
+        "God of truth and mercy, give us courage to speak clearly without cruelty, obey our assignment, and respond to need with compassion.",
+        "How can we oppose a harmful action while still seeking the good of the person responsible for it?",
+    ),
+    116: (
+        "How do Asa's reforms, years of rest, preparation, and prayer before an overwhelming army join responsible action with dependence on God?",
+        "Draw a two-part shield labeled PREPARE and PRAY; add one wise action and one honest request for a current challenge.",
+        "Lord our help, teach us to remove what pulls us away, prepare responsibly, and rely on You when our strength feels small.",
+        "Why are preparation and prayer partners rather than opposites?",
+    ),
+    117: (
+        "How do Jehoshaphat and the people respond to a terrifying threat by seeking God together, remembering His character, naming their need, and waiting?",
+        "Make a CRISIS PRAYER with four movements: REMEMBER, NAME, ASK, WATCH.",
+        "God who rules over every power, meet us when we do not know what to do and turn our eyes toward You with honest, shared prayer.",
+        "What changes when a family names both its fear and its dependence instead of pretending to have control?",
+    ),
+    118: (
+        "How do trust, worship, and careful obedience shape Judah's response before God brings an unexpected victory and surrounding rest?",
+        "Create a BRAVE PRAISE playlist or spoken refrain for a hard day, then choose one wise next step that agrees with that trust.",
+        "Mighty God, ground our courage in Your character, help us worship before outcomes are visible, and lead us in wise obedience.",
+        "How can praise strengthen courage without becoming a way to deny danger or avoid responsible action?",
+    ),
+    119: (
+        "Why does Hanani rebuke Asa for relying on a political alliance instead of the Lord, and what does God's searching support reveal about wholehearted trust?",
+        "Make a RELIANCE MAP: list HELPERS, RESOURCES, and GOD; draw healthy connections without treating any human tool as ultimate.",
+        "All-seeing God, make our hearts fully Yours, help us use human support wisely, and keep us from trusting strategies more than You.",
+        "How can we accept practical help while still remembering that no person, plan, or resource is our ultimate security?",
+    ),
 }
 
 
