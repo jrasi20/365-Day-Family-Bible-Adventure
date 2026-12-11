@@ -1813,6 +1813,48 @@ CURATED_COPY = {
         "Jesus, meet us in quiet places, sustain caregivers and people seeking healing, guide our limits and priorities, and keep prayer joined to compassionate action and appropriate care.",
         "How can we make room for prayer and rest without abandoning dependents, delaying urgent help, shaming illness, or pretending spiritual practice replaces medical care?",
     ),
+    239: (
+        "How do Jesus' changed appearance, Moses and Elijah, Peter's shelters, the bright cloud, the Father's command to listen, Jesus' reassuring touch, and the descent reveal His unique glory?",
+        "Build a GLORY-MOUNTAIN viewer: ordinary path, unveiled glory, 'Listen to Him,' fear met by care, vision tested by truth, return downhill, faithful service.",
+        "Glorious Jesus, center our attention on You, meet fear with mercy, give us discernment, and lead us from wonder into grounded, loving obedience.",
+        "Why must a dramatic spiritual experience never create rank, override Scripture and wise counsel, excuse unsafe behavior, or pressure others to accept a private claim?",
+    ),
+    240: (
+        "How do the feast's water imagery, Jesus' invitation to anyone thirsty, the promise of living-water rivers, and John's explanation about the Spirit reveal generous, overflowing life?",
+        "Trace a LIVING-WATER channel: thirst named, invitation open, come freely, receive the Spirit, roots nourished, gifts shared, neighbors served, practical needs honored.",
+        "Jesus, meet our deepest thirst, fill us with Your Spirit, and let Your life overflow in truthful worship, generous service, and care for real human needs.",
+        "How can spiritual thirst point us to Jesus without minimizing dehydration, illness, trauma, or the need for clean water, medical care, and practical support?",
+    ),
+    241: (
+        "How do the true gate, a known voice, thieves and strangers, the hired hand, the shepherd's self-giving protection, other sheep, and one flock reveal Jesus' trustworthy care?",
+        "Post a GOOD-SHEPHERD discernment gate: Jesus' character, truth checked, child safety, leaders accountable, questions welcomed, no secret access, emergency help, freedom from coercion.",
+        "Good Shepherd, teach us to recognize Your character, protect vulnerable people, test every leader's fruit, welcome questions, and build communities of accountable care.",
+        "Why is following Jesus never the same as blind obedience to a human leader who demands secrecy, isolation, unquestioned access, money, or control?",
+    ),
+    242: (
+        "How do the sisters' messages and grief, Jesus' delay and tears, the sealed tomb, the removed stone, His prayer and call, and the community's unbinding hold sorrow beside divine authority?",
+        "Lay out a GRIEF-AND-HOPE pathway: loss named, lament welcomed, presence offered, medical and practical care, no forced timetable, hope remembered, community unbinds, next breath taken.",
+        "Jesus who wept, stay near grieving people, receive honest questions, strengthen caregivers, and let resurrection hope grow without denying pain or forcing a timetable.",
+        "How can we proclaim Jesus' power without blaming grieving people, guaranteeing immediate healing, discouraging treatment, or demanding that sorrow disappear?",
+    ),
+    243: (
+        "How do Martha's disappointment and trust, Jesus' promise of resurrection, His claim to be the Resurrection and the Life, and His personal question invite faith within grief?",
+        "Make a RESURRECTION-HOPE anchor: grief spoken, disappointment allowed, future promise, Jesus present, honest questions, belief invited not forced, supportive companion, hope held gently.",
+        "Resurrection and Life, receive our grief and unfinished questions, anchor us in Your presence and promise, and help us hold hope gently for one another.",
+        "How can a family invite faith without demanding certainty, silencing lament, treating doubt as failure, or using resurrection hope to rush someone's grief?",
+    ),
+    244: (
+        "How do Mary's costly perfume and embodied devotion, Judas's criticism and hidden theft, Jesus' defense of Mary, the coming burial, and continuing responsibility toward the poor expose true and false motives?",
+        "Use a FREE-GIFT discernment tray: giver chooses freely, dependents protected, no public pressure, purpose understood, finances transparent, alternative service honored, vulnerable people remembered.",
+        "Worthy Jesus, receive freely chosen worship, expose exploitation and false concern, protect households from pressure, and keep devotion joined to generous care for people in need.",
+        "Why do Mary's agency and Jesus' words never authorize coerced giving, financial secrecy, neglect of dependents, leader enrichment, or indifference toward poverty?",
+    ),
+    245: (
+        "How do Jesus' urgent call to walk in the light, persistent unbelief, fear of religious leaders, hidden belief, His mission from the Father, and His life-giving word reveal a decisive invitation?",
+        "Mark a BELIEVE-IN-THE-LIGHT path: truth heard, source checked, fear named, safe counsel, risk assessed, private or public next step, vulnerable people protected, action aligned with Jesus.",
+        "Light of the world, expose deception without endangering vulnerable people, strengthen honest faith, guide wise timing, and align our next action with Your life-giving truth.",
+        "How can courage move toward truth while respecting safety, confidentiality, unequal power, and the fact that public disclosure is not always the wisest first step?",
+    ),
 }
 
 

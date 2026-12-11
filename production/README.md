@@ -120,10 +120,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-34-family-devotional-combined.png`
 - `pages/week-34-days-232-235.png`
 - `pages/week-34-days-236-238.png`
+- `pages/week-35-family-devotional-combined.png`
+- `pages/week-35-days-239-242.png`
+- `pages/week-35-days-243-245.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–34 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–35 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -164,6 +167,8 @@ Week 32 uses a vibrant open-door courtyard system with painted-clay architecture
 Week 33 uses a botanical seed-library and miniature parable-theatre system with specimen drawers, soil labs, growth cabinets, value ledgers, safe-neighbor kits, search maps, home-with-truth doorways, and cost-counting blueprints. Its copy protects diverse learners, rejects growth-at-any-cost and reckless finance, joins mercy to emergency safety, keeps searches supervised, makes reconciliation consent-based, and rejects coerced sacrifice or family neglect.
 
 Week 34 uses a luminous stained-glass prayer atelier and sacred-acoustics observatory with prayer lanterns, safe-help signals, a mercy mirror, a listen-and-serve table, Spirit-and-truth compass, thankful-provision table, and dawn quiet-place station. Its copy rejects performative prayer, manipulative persistence, spiritual humiliation, gendered service, religious gatekeeping, exploitative giving, food-safety neglect, and the replacement of medical care or dependent care with spiritual practice.
+
+Week 35 uses a kinetic revelation-museum system with illuminated mountain models, water channels, a shepherd gate, grief-and-hope pathways, an anchor, a transparent gift-discernment tray, and a light path built from enamel, plaster relief, vellum, brass, and moving light. Its copy distinguishes Jesus' authority from spiritual spectacle and coercive leadership, holds resurrection hope beside honest grief and treatment, protects clean-water and medical needs, rejects forced giving, and joins courageous truth to privacy, unequal-power awareness, and wise timing.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
