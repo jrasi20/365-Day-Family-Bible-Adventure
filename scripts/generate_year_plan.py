@@ -1225,6 +1225,48 @@ CURATED_COPY = {
         "Spirit of the Lord, make good news visible through humble listening, freedom, comfort, repair, and long-term partnership.",
         "How can we serve with people rather than treating them as projects or assuming we know what they need?",
     ),
+    141: (
+        "How do God's prior knowledge, Jeremiah's youth and uncertainty, God's promised presence, and the touch on his mouth frame calling as grace and responsibility?",
+        "Make a CALLING PROFILE: gifts growing, limits to admit, trusted mentors, people to serve, one skill to practice next.",
+        "Calling God, free us from pride and self-rejection, give us wise mentors, and equip us to serve faithfully within safe, age-appropriate responsibility.",
+        "How can we take a calling seriously without pretending we are fully ready or using 'God told me' to avoid wise counsel?",
+    ),
+    142: (
+        "How does the contrast between a spring of living water and cracked, self-made cisterns expose misplaced trust that cannot hold what it promises?",
+        "Draw a SOURCE CHECK: what promise attracts me, what it actually supplies, what it costs, and whether it leads toward truth and life.",
+        "Living God, expose substitutes that cannot sustain us and redirect our desires toward truth, healthy community, and Your faithful presence.",
+        "Which habits or promises look satisfying at first but leave us thirstier, more anxious, or less free?",
+    ),
+    143: (
+        "How does the potter reworking spoiled clay illustrate God's responsive dealings with a nation, including warning, repentance, and changed outcomes?",
+        "Shape clay or dough, then make a RESHAPING PLAN: notice what is not working, soften, seek guidance, change one practice, review the result.",
+        "Patient Potter, keep us teachable and responsive; reshape harmful patterns without letting anyone use this image to justify control or abuse.",
+        "Why is being teachable different from letting another person control, demean, or erase us?",
+    ),
+    144: (
+        "How do Jeremiah's anguish, public ridicule, desire to stop speaking, inner fire, and renewed praise show costly faithfulness without hiding emotional pain?",
+        "Create a TRUTH-WITH-SUPPORT plan: message, motive, safe setting, trusted ally, respectful words, and boundary if harm escalates.",
+        "God who hears lament, receive our anger and exhaustion, protect truth-tellers, and give courage joined to wisdom, support, and safe boundaries.",
+        "When does courageous truth-telling need a trusted ally, a safer setting, or professional support?",
+    ),
+    145: (
+        "How does God's letter tell exiles to build, plant, form households, seek the city's welfare, reject false shortcuts, and trust through a long wait?",
+        "Make a CITY GOOD plan: listen locally, choose one shared need, partner with existing helpers, contribute a skill, and keep showing up.",
+        "God of every place, make us faithful during long waits, protect us from false promises, and help us seek our neighbors' good with humility.",
+        "How does Jeremiah 29 challenge the idea that hope always means quick success or escape from difficult circumstances?",
+    ),
+    146: (
+        "What is new about God's covenant promise to write instruction on hearts, form a knowing community, and forgive sin rather than merely demand external compliance?",
+        "Create a HEART-AND-HABIT card: truth to internalize, practice that reinforces it, person who can encourage me, grace when I fail.",
+        "Covenant God, write Your ways deeply in us, forgive our sin, grow genuine knowledge of You, and align our habits with transformed hearts.",
+        "How can outward habits support inner change without becoming a performance that hides the heart?",
+    ),
+    147: (
+        "How does the poet remember bitterness and displacement yet deliberately recall steadfast love, new mercies, patient hope, and God's reluctance to cause grief?",
+        "Make a MORNING MERCIES page: grief I will not minimize, help I need, mercy I noticed, hope I can hold, next gentle step.",
+        "Faithful God, meet people in trauma and grief, renew mercy each morning, connect us to support, and sustain hope without rushing sorrow.",
+        "How can we remember mercy without denying loss, silencing lament, or demanding that healing happen quickly?",
+    ),
 }
 
 
