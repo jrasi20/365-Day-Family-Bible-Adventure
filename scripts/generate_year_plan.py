@@ -204,7 +204,7 @@ WEEKS = [
         ("Four Kinds of Soil", "Matthew 13:1-23"), ("A Tiny Seed Grows", "Matthew 13:31-35"),
         ("Treasure Worth Everything", "Matthew 13:44-46"), ("The Neighbor Who Stopped", "Luke 10:25-37"),
         ("The Lost Sheep", "Luke 15:1-7"), ("The Lost Son Comes Home", "Luke 15:11-32"),
-        ("Two Builders and One Choice", "Luke 14:25-35"),
+        ("Count the Cost of Discipleship", "Luke 14:25-35"),
     ]),
     ("Prayer and Worship", "Jesus teaches closeness with the Father", [
         ("Teach Us to Pray", "Matthew 6:5-15"), ("A Friend Who Keeps Asking", "Luke 11:5-13"),
@@ -1728,6 +1728,48 @@ CURATED_COPY = {
         "Trace a GRATITUDE-AND-ACCESS path: need voiced, safe distance honored, instruction checked, access step taken, care received, thanks expressed, inclusion continued.",
         "Jesus of mercy, hear excluded people, guide safe access to care, welcome gratitude without shame, and help communities continue inclusion after a crisis passes.",
         "How can gratitude deepen healing without shaming people who respond differently, replacing medical follow-up, or making care conditional on thanks?",
+    ),
+    225: (
+        "How do the path, shallow rock, choking thorns, receptive soil, differing fruit, Jesus' call to hear, the disciples' questions, and the need for understanding reveal obstacles and growth?",
+        "Run a LISTENING-SOIL lab: distraction on the path, shallow roots under pressure, worries and wealth among thorns, understanding and fruit in tended soil.",
+        "Patient Teacher, help us listen deeply, adapt teaching accessibly, grow roots through pressure, loosen anxiety and greed, and bear fruit without shaming learners.",
+        "How can families cultivate attention and understanding without blaming trauma, disability, neurodivergence, language difference, or a person's learning pace?",
+    ),
+    226: (
+        "How do a tiny mustard seed becoming shelter and a small amount of yeast quietly permeating dough reveal hidden, expansive kingdom growth?",
+        "Build a SMALL-START growth cabinet: tiny beginning, hidden process, patient time, hospitable result, people sheltered, influence spreading, growth evaluated.",
+        "God of hidden growth, receive small faithful beginnings, work patiently beneath the surface, and make our influence spacious and hospitable for others.",
+        "Why does kingdom growth value patient, life-giving influence rather than hype, forced scale, constant visibility, or growth at any cost?",
+    ),
+    227: (
+        "How do hidden treasure, joyful discovery, a merchant's searching, one pearl of exceptional value, and decisive reordering portray the incomparable worth of God's kingdom?",
+        "Open a VALUE-AND-COST ledger: treasure recognized, reason it matters, cost counted, dependents protected, legal and ethical means, wise counsel, joyful priority.",
+        "God of incomparable worth, reorder our loves, protect us from reckless or dishonest choices, and make kingdom priorities joyful, wise, and responsible.",
+        "Why are these parables about value rather than permission to hide property, gamble family security, break agreements, or obey financial pressure?",
+    ),
+    228: (
+        "How do the lawyer's test, self-justifying question, a wounded traveler, respected passersby, a despised Samaritan's compassion, first aid, transport, payment, and follow-up redefine neighbor-love?",
+        "Post a SAFE-NEIGHBOR response card: check scene safety, call emergency services, seek consent, use trained first aid, protect privacy, offer resources, arrange follow-up, confront bias.",
+        "Compassionate Jesus, interrupt prejudice and indifference, give us courage with safety, connect wounded people to trained help, and sustain care beyond the first moment.",
+        "How can we act like a neighbor without creating more danger, moving an injured person unsafely, ignoring consent, or replacing trained emergency care?",
+    ),
+    229: (
+        "How do excluded listeners, religious complaint, one missing sheep, active searching, careful carrying, communal joy, and heaven's delight in repentance reveal God's pursuing welcome?",
+        "Draft a SEARCH-WITH-SAFETY plan: missing-person details, remaining group supervised, emergency services contacted, team and route, communication, reunification, aftercare.",
+        "Seeking God, pursue people with compassion, protect everyone still in our care, guide safe searches and reunions, and make restored relationship a source of shared joy.",
+        "Why is this shepherd story a picture of God's pursuit—not permission to abandon children, dependents, or a group without supervision?",
+    ),
+    230: (
+        "How do the younger son's demand, waste, famine, hunger, honest return, the father's compassion and feast, the older son's anger, and the father's pursuit of both sons hold welcome beside unresolved relationship?",
+        "Create a HOME-WITH-TRUTH plan: harm named, safe contact, consent, accountability and repair, welcome offered, older sibling heard, no forced closeness, ongoing support.",
+        "Reconciling Father, welcome honest return, protect people harmed, make room for accountability and grief, hear resentful family members, and guide safe relationship over time.",
+        "How can a family celebrate repentance without forcing reconciliation, minimizing harm, silencing the older sibling, or ignoring the need for repair?",
+    ),
+    231: (
+        "How do Jesus' shocking priority language, cross-bearing, a tower budget, a king's strategic calculation, renouncing possessions, and salt's usefulness insist on thoughtful, whole-life allegiance?",
+        "Draw a COST-COUNTING blueprint: Jesus' claim, commitment freely chosen, responsibilities retained, risks understood, dependents protected, wise counsel, support plan.",
+        "Jesus our Lord, make commitment wholehearted and freely chosen, help us count costs honestly, protect dependents, and reject leaders who weaponize sacrifice or family conflict.",
+        "Why must Jesus' deliberate hyperbole never be used to command family neglect, isolation, coerced giving, unsafe loyalty, or hatred as a virtue?",
     ),
 }
 

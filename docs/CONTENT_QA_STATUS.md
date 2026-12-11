@@ -44,7 +44,8 @@ This document tells print and interactive contributors which canonical weeks hav
 | 30 | Signs and Wonders | Curated | Artwork approved | Safe for finished experience and quiz |
 | 31 | Following Jesus | Curated | Artwork approved | Safe for finished experience and quiz |
 | 32 | Jesus Welcomes People | Curated | Artwork approved | Safe for finished experience and quiz |
-| 33–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
+| 33 | Stories of the Kingdom | Curated | Artwork approved | Safe for finished experience and quiz |
+| 34–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
 | 53 | Day 365 finale | Generated draft | Not started | Engineering/layout only until curated |
 
 ## Editorial gate for each new week

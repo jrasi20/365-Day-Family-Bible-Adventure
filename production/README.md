@@ -114,10 +114,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-32-family-devotional-combined.png`
 - `pages/week-32-days-218-221.png`
 - `pages/week-32-days-222-224.png`
+- `pages/week-33-family-devotional-combined.png`
+- `pages/week-33-days-225-228.png`
+- `pages/week-33-days-229-231.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–32 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–33 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -154,6 +157,8 @@ Week 30 uses an antique natural-history observatory and compassionate-care labor
 Week 31 uses a tactile expedition field-kit system built from waxed canvas, stitched patches, topographic maps, backpacks, compasses, meal kits, service tools, financial inventories, and community shelters. Its copy joins welcome to accountability, protects mission health and safety, keeps spiritual authority answerable, rejects coerced cross-bearing, safeguards children from tokenization, protects vulnerable givers and dependents, and requires communities to support rather than exploit sacrifice.
 
 Week 32 uses a vibrant open-door courtyard system with painted-clay architecture, woven textiles, community gardens, welcome gates, support circles, mercy jars, restitution desks, and continuing-inclusion paths. Its copy joins compassion to modern health guidance and consent, rejects ministry-as-publicity, protects grief from forced timelines, corrects an unsupported sexualized label in Luke 7, embeds child safeguarding, and makes restitution and continuing inclusion part of welcome.
+
+Week 33 uses a botanical seed-library and miniature parable-theatre system with specimen drawers, soil labs, growth cabinets, value ledgers, safe-neighbor kits, search maps, home-with-truth doorways, and cost-counting blueprints. Its copy protects diverse learners, rejects growth-at-any-cost and reckless finance, joins mercy to emergency safety, keeps searches supervised, makes reconciliation consent-based, and rejects coerced sacrifice or family neglect.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
