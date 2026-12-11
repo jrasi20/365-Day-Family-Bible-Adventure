@@ -1939,6 +1939,48 @@ CURATED_COPY = {
         "God of the silent Saturday, stay near mourners, honor careful witnesses, protect grieving communities from blame, and sustain quiet hope when no change can yet be seen.",
         "Why must this burial account never become collective blame against Jewish people, when Roman power executed Jesus and Jewish followers cared for His body and kept witness?",
     ),
+    260: (
+        "How do the women's prepared spices, rolled stone, missing body, angelic reminder, remembered words, reported testimony, apostles' dismissal, and Peter's inspection build the first resurrection witness?",
+        "Plant a WITNESS-EVIDENCE garden: grief honored, women credited by name, observations recorded, memory checked, report preserved, fact and interpretation separated, questions welcomed, hope shared truthfully.",
+        "Risen Jesus, honor faithful witnesses, correct our prejudices, help us examine truth carefully, remember Your words, and share resurrection hope without exaggeration.",
+        "Why does the resurrection story require us to credit women's testimony, resist dismissive bias, distinguish observation from inference, and welcome careful investigation?",
+    ),
+    261: (
+        "How do two grieving travelers, Jesus' patient questions, their disappointed hope, Scripture interpreted around the Messiah, offered hospitality, recognition at the table, and immediate return reveal resurrection presence?",
+        "Unfold an EMMAUS listening road: walk alongside, ask before correcting, hear the whole grief, read the larger story, offer hospitality safely, test new insight, rest as needed, share verified hope.",
+        "Companion Jesus, meet us in disappointment, teach us to listen before explaining, open Scripture faithfully, make hospitality wise, and turn recognition into truthful witness.",
+        "How can we accompany confused or grieving people without lecturing too quickly, blaming their understanding, forcing hospitality, or claiming every strong feeling proves God's guidance?",
+    ),
+    262: (
+        "How do locked doors, Jesus' greeting of peace, shown wounds, the disciples' joy, His sending, the gift of the Spirit, and responsibility around forgiveness form a restored community?",
+        "Build a PEACE-AND-SENDING doorway: fear acknowledged, safe boundaries retained, Jesus centered, evidence seen, peace received, Spirit welcomed, mission accountable, forgiveness joined to truth and protection.",
+        "Risen Jesus, enter our fear with peace, respect needed boundaries, give Your Spirit, and send us with truthful mercy, wise safeguarding, and accountable care.",
+        "Why does resurrection peace never require unlocking unsafe doors, contacting an abuser, suppressing trauma responses, or treating forgiveness as freedom from consequences?",
+    ),
+    263: (
+        "How do Thomas's absence, the community's report, his specific questions, eight days of waiting, Jesus' gracious invitation, Thomas's confession, and the Gospel's written signs welcome evidence-seeking faith?",
+        "Focus a FAITH-AND-EVIDENCE lens: question voiced, belonging maintained, claim examined, sources checked, time allowed, ridicule refused, Jesus centered, honest response invited.",
+        "Patient Jesus, meet our honest questions, keep communities hospitable during uncertainty, guide careful examination, and lead us toward a truthful response to You.",
+        "How can families welcome doubt and evidence-seeking without ridicule, panic, pressure, false certainty, or pretending every question has a quick answer?",
+    ),
+    264: (
+        "How do a fruitless night, the stranger's direction, a full net, recognition, Peter's eager response, a charcoal fire, prepared breakfast, and the disciples' contribution reveal patient provision and presence?",
+        "Set a SHORELINE-PROVISION table: effort acknowledged, rest allowed, guidance tested, food handled safely, allergies checked, contributions welcomed, no productivity shame, gratitude shared.",
+        "Risen Jesus, meet tired workers, guide us without shaming failure, provide through shared effort, make our tables safe and grateful, and teach us to rest in Your presence.",
+        "Why is this abundant catch a sign of Jesus' presence rather than a promise that every faithful effort will produce profit, food, health, or visible success?",
+    ),
+    265: (
+        "How do Jesus' three questions, Peter's grief and answers, repeated care for sheep, sober words about future cost, and renewed call connect love, repair, responsibility, and accountable vocation?",
+        "Turn a RESTORATION-AND-CARE wheel: harm named, love tested by care, conversation paced wisely, affected voices heard, safeguards retained, responsibility proportional, oversight active, trust rebuilt slowly.",
+        "Restoring Jesus, lead us into honest repair, protect people harmed, test love through patient care, make leadership accountable, and rebuild trust only at a safe pace.",
+        "Why does Peter's restoration never mean that apology alone restores leadership, removes safeguards, silences harmed people, or requires immediate trust and access?",
+    ),
+    266: (
+        "How do the eleven disciples' obedience, worship mixed with doubt, Jesus' universal authority, making disciples among all nations, baptism, comprehensive teaching, and promised presence define the mission?",
+        "Open an ALL-NATIONS mission atlas: Jesus holds authority, go humbly, listen first, cultures dignified, no coercion, local leaders honored, church guidance for baptism, children safeguarded, whole teaching practiced.",
+        "Lord of every nation, send us humbly, protect people from coercion and cultural erasure, raise local leaders, safeguard children, and keep our teaching joined to Your living presence.",
+        "How can Christians make disciples without colonialism, manipulation, pressured conversion, cultural contempt, unsafe child access, or confusing loyalty to Jesus with loyalty to one culture?",
+    ),
 }
 
 

@@ -49,7 +49,8 @@ This document tells print and interactive contributors which canonical weeks hav
 | 35 | The Son of God Revealed | Curated | Artwork approved | Safe for finished experience and quiz |
 | 36 | The Road to Jerusalem | Curated | Artwork approved | Safe for finished experience and quiz |
 | 37 | The Cross and Sacrificial Love | Curated | Artwork approved | Safe for finished experience and quiz |
-| 38–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
+| 38 | Jesus Is Alive | Curated | Artwork approved | Safe for finished experience and quiz |
+| 39–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
 | 53 | Day 365 finale | Generated draft | Not started | Engineering/layout only until curated |
 
 ## Editorial gate for each new week
