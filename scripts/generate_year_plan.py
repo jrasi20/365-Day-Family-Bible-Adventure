@@ -973,6 +973,48 @@ CURATED_COPY = {
         "Merciful God, create truth within us and lead us into confession, changed behavior, repair, and respect for consequences.",
         "How is repentance more than feeling sorry, and why does forgiveness never erase needed safety boundaries?",
     ),
+    99: (
+        "How do shepherd, path, valley, table, oil, and home images describe God's provision and presence without promising a hardship-free life?",
+        "Draw a path through green pasture, dark valley, prepared table, and home; add one need or hope at each landmark.",
+        "Shepherd God, guide our steps, provide what we need, stay near in dark valleys, and lead us toward faithful rest.",
+        "Which image from this psalm speaks to our present season, and what does it invite us to trust or do?",
+    ),
+    100: (
+        "How does Psalm 46 name collapsing ground, conflict, and fear while locating refuge in God's presence rather than denial?",
+        "Make a REFUGE PLAN with a calm space, emergency contact, grounding practice, and one verse-shaped truth.",
+        "God our refuge, steady us in upheaval and help us combine prayerful trust with wise safety plans.",
+        "How can stillness before God work alongside practical preparation and help from others?",
+    ),
+    101: (
+        "How do thirst, tears, memory, questions, and repeated hope show a faithful person speaking honestly through deep sadness?",
+        "Create an emotion-weather map and add two hope anchors: a trusted person and a healthy next step.",
+        "God of living water, meet us in sadness, receive our questions, and connect us with wise support and renewed hope.",
+        "What helps us treat sadness honestly rather than shame it, hide it, or carry it alone?",
+    ),
+    102: (
+        "How can fear and trust appear in the same prayer, and what comfort comes from believing that tears and suffering matter to God?",
+        "Make a FEAR-TO-SUPPORT card: name the fear, choose a safe action, and identify someone to contact.",
+        "Attentive God, receive our fear, remember our tears, protect us from harm, and guide our next wise step.",
+        "What safe action can we take while we are still afraid rather than waiting to feel fearless?",
+    ),
+    103: (
+        "Why does the psalmist ask not only for forgiveness but also for inward truth, a clean heart, a steady spirit, and restored willingness?",
+        "Wash a reusable heart-shaped stone, then privately write one honest change and one repair step.",
+        "Merciful God, create a clean heart, renew a steady spirit, and make our changed actions match our confession.",
+        "What is the difference between wanting consequences to disappear and wanting our heart and behavior to change?",
+    ),
+    104: (
+        "How does Psalm 103 remember forgiveness, healing, justice, compassion, human frailty, and enduring covenant love together?",
+        "Create a blessing wheel with four sections: mercy received, help noticed, justice sought, and compassion shared.",
+        "Compassionate God, keep us from forgetting Your mercy and move gratitude toward justice and kindness.",
+        "How can gratitude remember real pain while also noticing mercy, help, and reasons for hope?",
+    ),
+    105: (
+        "How do place, mighty acts, instruments, movement, and breath expand praise into a many-sounded response from all creation?",
+        "Build a praise soundscape with claps, taps, hums, instruments, movement, or silent visual rhythm so everyone can participate.",
+        "Worthy God, receive every sincere form of praise and unite our different gifts in joyful worship.",
+        "How can we make shared worship energetic, accessible, and welcoming to different bodies and abilities?",
+    ),
 }
 
 
