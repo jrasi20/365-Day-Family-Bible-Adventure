@@ -805,6 +805,48 @@ CURATED_COPY = {
         "Remembering God, help us preserve stories of Your faithfulness and pass them to the next generation.",
         "Which story of God's help should our family make easier for children to remember and retell?",
     ),
+    71: (
+        "How do the repeated days of marching, silence, worship, and listening require patience before Jericho's wall falls?",
+        "Build a small block wall, label it with a difficult obstacle, and walk around it quietly while praying for a wise next step.",
+        "Patient God, help us listen, wait, and obey without using this story to celebrate harm.",
+        "When might faithful patience matter more than a quick or forceful solution?",
+    ),
+    72: (
+        "Why does Joshua retell God's faithfulness before asking the people to choose whom they will serve?",
+        "Write WE WILL SERVE THE LORD on a family commitment card and add one action that makes the choice visible.",
+        "Faithful God, free us from divided loyalties and make our daily choices match our worship.",
+        "What repeated family habit could show that serving God is more than a sentence on a card?",
+    ),
+    73: (
+        "How do Deborah's wisdom, calling, and courage strengthen Barak to move from hesitation toward faithful action?",
+        "Name one wise person whose encouragement helps others act; write them a thank-you note.",
+        "God of wisdom, raise up courageous leaders and make us willing to receive and give faithful encouragement.",
+        "Who helps our family combine wise counsel with brave action?",
+    ),
+    74: (
+        "Why does God reduce Gideon's army so the people cannot claim that their own numbers produced the rescue?",
+        "Remove extra items from a pretend supply list until only three essentials remain; discuss the difference between preparation and pride.",
+        "God our strength, keep us from boasting and teach us to use simple resources with humble trust.",
+        "When are we tempted to trust impressive numbers, possessions, or popularity more than God?",
+    ),
+    75: (
+        "How do secrecy, manipulation, repeated poor choices, and misused strength lead Samson toward loss and painful consequences?",
+        "Make a paper choice-chain; on each link write one healthy boundary, trusted helper, or honest decision that protects strength.",
+        "Merciful God, forgive harmful choices, teach us self-control, and help us seek trusted help before consequences grow.",
+        "Why is real strength incomplete without honesty, wisdom, boundaries, and self-control?",
+    ),
+    76: (
+        "What does Ruth's promise to Naomi cost her, and how does loyal love give companionship in grief and uncertainty?",
+        "Pack a small comfort bag or write a steadying note for someone facing grief, change, or a lonely transition.",
+        "Steadfast God, make us loyal companions who stay present with people through grief and change.",
+        "Who might need dependable presence rather than quick advice?",
+    ),
+    77: (
+        "How does Boaz notice Ruth's vulnerability as a foreign widow and offer protection, access, food, and dignity?",
+        "Create a generosity margin by setting aside one snack, seat, or portion of time for someone who may be overlooked.",
+        "Kind God, help us notice vulnerable people and offer practical care that protects dignity.",
+        "How can our family make safety, welcome, and provision easier to access for someone new or overlooked?",
+    ),
 }
 
 
