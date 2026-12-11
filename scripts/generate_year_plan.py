@@ -1477,6 +1477,48 @@ CURATED_COPY = {
         "God of truth, make us careful listeners and honest storytellers who investigate, organize, credit sources, and avoid claiming more than evidence supports.",
         "How can careful source-checking strengthen faith and protect us from confidently repeating misinformation?",
     ),
+    183: (
+        "How do Zechariah's priestly service, fear, honest question, temporary silence, Elizabeth's pregnancy, and private gratitude hold long disappointment beside surprising promise?",
+        "Make a WAITING-WITH-CARE timeline: grief to honor, work still possible, question to ask, promise not to force, support to offer, gratitude to notice.",
+        "God who remembers, meet people carrying long disappointment, welcome honest questions, protect them from blame, and surround waiting with patient care.",
+        "How can we support someone who is waiting without blaming them, predicting an outcome, or offering promises God has not given us?",
+    ),
+    184: (
+        "How do Gabriel's greeting, Mary's fear, her thoughtful question, God's call, the sign of Elizabeth, and Mary's willing response show courageous trust?",
+        "Build a COURAGEOUS-YES card: surprise, fear to name, question to ask, truth to hold, safe support, faithful next step.",
+        "God who comes near, welcome our questions, steady us when obedience feels costly, and provide wise people who help us respond freely and faithfully.",
+        "Why can genuine faith include fear, careful questions, trusted support, and a willing—not pressured—response?",
+    ),
+    185: (
+        "How does Mary's song praise God's holiness, mercy, strength, reversal of pride and oppression, care for the hungry, and faithfulness to covenant promise?",
+        "Compose a MAGNIFICAT JUSTICE SONG: praise God, name proud power, lift an overlooked voice, share food or resources, remember mercy, choose one repair.",
+        "Mighty and merciful God, topple pride in us, lift people pushed down, fill the hungry, and make our worship visible through generous justice.",
+        "How does Mary's praise challenge worship that celebrates God while ignoring hunger, unequal power, or people treated as insignificant?",
+    ),
+    186: (
+        "How do Elizabeth's clear answer, Zechariah's written agreement, John's name, restored speech, communal wonder, prophecy, and dawn imagery reveal identity and calling?",
+        "Create a NAME-AND-CALLING lantern: identity received, crowd pressure resisted, truth confirmed, voice restored, mercy proclaimed, path of peace prepared.",
+        "God of tender mercy, free us from crowd pressure, restore truthful voices, and help every generation prepare paths of forgiveness, justice, and peace.",
+        "How can a community honor a person's God-given identity and calling instead of forcing familiar expectations onto them?",
+    ),
+    187: (
+        "How do imperial registration, difficult travel, limited lodging, a feeding trough, angelic good news, and shepherd witnesses reveal a Savior who enters ordinary vulnerability?",
+        "Set a HUMBLE-WELCOME table: space to share, overlooked person to hear, practical need, resource to offer, good news to receive, peace to practice.",
+        "Jesus, born in humility, make room in us for overlooked people, turn good news into practical welcome, and teach us peace that does not depend on status.",
+        "How does God's arrival among ordinary and displaced people challenge the way our world assigns importance, comfort, and attention?",
+    ),
+    188: (
+        "How do faithful practice, Spirit-led waiting, Simeon's blessing and warning, Anna's worship, lifelong witness, and public hope join joy with costly truth?",
+        "Make an INTERGENERATIONAL WITNESS lamp: child to welcome, elder to hear, hope to name, hard truth to hold, grief to respect, story to pass on.",
+        "Faithful God, help children and elders receive one another, hold joy and sorrow honestly, and speak hope without silencing hard truth.",
+        "What can generations learn from one another when elders do not dismiss younger voices and younger people do not overlook faithful elders?",
+    ),
+    189: (
+        "How do the star, long journey, Scripture, Herod's fear and deception, worship, costly gifts, divine warning, and a different road home contrast wise seeking with threatened power?",
+        "Map a WISE-WORSHIP ROUTE: observe carefully, ask questions, consult Scripture, test motives, honor Jesus, protect the vulnerable, change route when warned.",
+        "King Jesus, give us wisdom to seek truth, discern manipulative power, worship with costly love, protect vulnerable people, and choose safer paths when needed.",
+        "What helps us recognize deceptive authority and change course without confusing politeness, loyalty, or tradition with obedience to God?",
+    ),
 }
 
 

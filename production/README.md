@@ -96,10 +96,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-26-family-devotional-combined.png`
 - `pages/week-26-days-176-179.png`
 - `pages/week-26-days-180-182.png`
+- `pages/week-27-family-devotional-combined.png`
+- `pages/week-27-days-183-186.png`
+- `pages/week-27-days-187-189.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–26 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–27 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -124,6 +127,8 @@ Week 24 uses an architectural blueprint and handcrafted construction-kit system 
 Week 25 uses bold hand-carved linocut and layered relief-print artwork with justice rivers, compass imagery, turnaround arrows, mountain paths, and inclusive belonging symbols. The copy joins worship to repair, repentance to changed behavior, compassion to boundaries, and joy to practical help.
 
 Week 26 uses luminous celestial paper-theatre and layered shadow-box artwork with night skies, dimensional arches, watchtowers, constellation timelines, and a source-checking desk. Its copy frames waiting as honest, supported, safety-aware, evidence-grounded hope.
+
+Week 27 combines a celestial star atlas, illuminated manuscript, and miniature architectural dioramas. Temple incense, a starlit doorway, justice scales and grain, a naming tablet, manger, witness lamps, celestial compass, gifts, and a changed-route map carry the story without lifestyle photography. The copy honors disappointment without blame, treats Mary's response as willing rather than pressured, joins praise to justice, values intergenerational witness, and teaches discernment around deceptive power.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
