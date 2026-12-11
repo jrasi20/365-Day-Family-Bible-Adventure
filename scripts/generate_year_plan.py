@@ -1897,6 +1897,48 @@ CURATED_COPY = {
         "God of justice and prayer, expose exploitation in every religious institution, protect worshipers, make finances transparent, welcome correction, and keep teaching faithful and safe.",
         "Why must this internal Jewish prophetic confrontation never fuel antisemitism, collective blame, attacks on Jewish people, or the false claim that all commerce or security is corrupt?",
     ),
+    253: (
+        "How do Jesus' awareness of His hour, love to the end, the basin and towel, Peter's resistance, cleansing language, and command to follow His example redefine authority through humble service?",
+        "Prepare a CONSENT-AND-SERVICE basin: ask before touching, choose a hygienic alternative, identify a real need, rotate roles, keep boundaries, avoid public display, finish the task, receive service too.",
+        "Servant Jesus, make our authority humble, our service consensual and practical, our boundaries wise, and our care faithful after the visible moment ends.",
+        "Why does Jesus' example never require forced foot washing, unwanted touch, degrading tasks, unsafe hygiene, boundaryless access, or service performed for applause?",
+    ),
+    254: (
+        "How do Jesus' words after Judas leaves, His coming glorification, the command to love as He loved, and the community's public witness make self-giving love the mark of discipleship?",
+        "Stitch a LOVE-WITH-TRUTH standard: dignity honored, needs noticed, consent respected, truth spoken, boundaries kept, harm interrupted, repair pursued, costly help shared, no favoritism.",
+        "Jesus of faithful love, form a community whose care is truthful, consent-aware, protective, repairing, generous, and recognizable by the dignity it gives others.",
+        "How can Christlike love remain self-giving without becoming compliance with abuse, secrecy, favoritism, manipulation, or demands to stay close to an unsafe person?",
+    ),
+    255: (
+        "How do Passover preparation, Jesus' desire to eat with His friends, the bread and cup, kingdom promise, covenant meaning, thanksgiving, and betrayal at the table join remembrance with costly love?",
+        "Set a REMEMBRANCE table: read the Passover setting, follow your church's guidance, offer allergy-safe and nonalcoholic choices, give thanks, invite but never force, examine relationships, plan repair.",
+        "Covenant Jesus, keep Your saving love before us, make our table grateful and safe, guide our traditions wisely, and lead us from remembrance into honest repair.",
+        "How can families honor the Last Supper while respecting church traditions, food allergies, addiction recovery, children's participation, consent, and the difference between a lesson and a sacrament?",
+    ),
+    256: (
+        "How do Jesus' honest anguish, prayer about the cup, willing trust, strengthening help, the disciples' exhausted sorrow, Judas's betrayal, attempted violence, and Jesus' healing reveal courageous, nonviolent surrender?",
+        "Create an ANGUISH-TO-SUPPORT plan: name distress, ask trusted people to stay, pray honestly, seek professional or emergency help, protect sleep, refuse violence, reject coercion, take the next safe step.",
+        "Jesus in anguish, meet overwhelmed people, send trustworthy support, guide professional care, turn us from violence, and keep willing trust from being twisted into coerced suffering.",
+        "Why must 'not my will' never be used to keep someone in abuse, deny mental-health care, forbid emergency help, silence distress, or demand dangerous compliance?",
+    ),
+    257: (
+        "How do Peter's distance, the courtyard fire, three recognitions, escalating denials, the rooster, Jesus' look, and Peter's tears expose fear, failure, and the beginning of repentance?",
+        "Draft a PRESSURE-AND-REPAIR plan: notice fear cues, pause, choose truthful safe words, leave danger, seek counsel, name harm privately, apologize without excuses, accept consequences, rebuild trust slowly.",
+        "Merciful Jesus, meet us after fearful failure, give us safe courage, honest repentance, patient repair, and humility to accept consequences without drowning in shame.",
+        "How can we tell truth and repair harm without forcing public disclosure that creates danger, humiliating someone, minimizing betrayal, or demanding instant restored trust?",
+    ),
+    258: (
+        "How do Jesus' crucifixion among criminals, prayer for forgiveness, public mockery, a dying man's appeal, the promise of paradise, darkness, torn curtain, final trust, and the centurion's response reveal suffering love?",
+        "Build a CROSS-AND-CURTAIN memorial: injustice named, Jesus' innocence, forgiveness without denial, repentant hope, access to God, grief honored, power restrained, safe love practiced.",
+        "Crucified Jesus, thank You for Your self-giving love; help us name injustice, receive mercy, protect people from harm, forgive without denying truth, and serve without destroying ourselves.",
+        "Why does Jesus' unique sacrifice never authorize abuse, self-harm, suicidal sacrifice, revenge, erased accountability, or pressure to forgive before a harmed person is safe?",
+    ),
+    259: (
+        "How do Joseph's request, dignified linen burial, the new tomb and stone, the women's watch, leaders' request, Pilate's guard, and an official seal show grief, witness, and human attempts to secure the ending?",
+        "Arrange a WITNESS-AND-WAIT seal: care given with dignity, grief rituals honored, facts recorded, women witnesses remembered, authorities distinguished, uncertainty admitted, support maintained, hope held quietly.",
+        "God of the silent Saturday, stay near mourners, honor careful witnesses, protect grieving communities from blame, and sustain quiet hope when no change can yet be seen.",
+        "Why must this burial account never become collective blame against Jewish people, when Roman power executed Jesus and Jewish followers cared for His body and kept witness?",
+    ),
 }
 
 
