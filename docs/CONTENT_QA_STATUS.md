@@ -39,7 +39,8 @@ This document tells print and interactive contributors which canonical weeks hav
 | 25 | Voices of the Prophets | Curated | Artwork approved | Safe for finished experience and quiz |
 | 26 | Waiting for the Messiah | Curated | Artwork approved | Safe for finished experience and quiz |
 | 27 | Jesus Is Born | Curated | Artwork approved | Safe for finished experience and quiz |
-| 28–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
+| 28 | Preparing the Way | Curated | Artwork approved | Safe for finished experience and quiz |
+| 29–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
 | 53 | Day 365 finale | Generated draft | Not started | Engineering/layout only until curated |
 
 ## Editorial gate for each new week

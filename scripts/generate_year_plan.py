@@ -1519,6 +1519,48 @@ CURATED_COPY = {
         "King Jesus, give us wisdom to seek truth, discern manipulative power, worship with costly love, protect vulnerable people, and choose safer paths when needed.",
         "What helps us recognize deceptive authority and change course without confusing politeness, loyalty, or tradition with obedience to God?",
     ),
+    190: (
+        "How do the festival journey, three-day search, Jesus among teachers, His parents' distress, honest conversation, return home, and continued growth hold curiosity, relationship, and responsibility together?",
+        "Build a WISDOM-GROWTH bench: question to study, adult to consult, responsibility to practice, safety plan, skill to grow, reflection to treasure.",
+        "God of wisdom, protect families in frightening separations and help children grow through curiosity, safe guidance, respectful conversation, and responsible freedom.",
+        "How can children grow in wisdom and independence while families keep clear communication, age-appropriate boundaries, and safety plans?",
+    ),
+    191: (
+        "How do John's wilderness call, repentance, baptism, warning against inherited status, visible fruit, coming judgment, and promise of the stronger One demand more than religious appearance?",
+        "Grow a TURNAROUND-FRUIT tree: harmful pattern, truth to admit, behavior to stop, repair to begin, good fruit to practice, accountability to welcome.",
+        "God of truth, move repentance beyond words, expose borrowed confidence, help us repair harm, and grow visible fruit through the power of Your Messiah.",
+        "What evidence distinguishes genuine repentance from image management, fear of consequences, or an apology with no changed behavior?",
+    ),
+    192: (
+        "How do Jesus' willing baptism, John's hesitation, shared obedience, opened heavens, descending Spirit, and the Father's delight reveal beloved identity before public ministry?",
+        "Arrange BELOVED-BEFORE-BUILDING river stones: beloved, belonging, Spirit, obedience, mission, community support; place achievement after identity.",
+        "Father, ground us in Your love, keep achievement from becoming our identity, and empower obedient service through Your Spirit and supportive community.",
+        "How does receiving love before achievement change the way we face work, failure, competition, and service?",
+    ),
+    193: (
+        "How do hunger, isolation, distorted Scripture, demands for proof, shortcuts to power, Jesus' truthful replies, and faithful endurance expose manipulative temptation?",
+        "Chart a TEST-THE-SHORTCUT trail: real need, attractive offer, truth distorted, hidden cost, Scripture in context, wise support, faithful next step.",
+        "Faithful Jesus, meet real needs, expose manipulative shortcuts, teach us to use Scripture honestly, and lead us toward wise support and faithful choices.",
+        "Why is seeking food, medical care, rest, or trusted help not spiritual failure—and how can support strengthen resistance to temptation?",
+    ),
+    194: (
+        "How do the Spirit's anointing, good news for poor and oppressed people, Jubilee freedom, hometown approval, grace toward outsiders, rising rage, and Jesus' safe departure reveal mission and resistance?",
+        "Map a MISSION-AND-RESISTANCE route: good news, affected people, outsider included, privilege challenged, risk assessed, allies contacted, safe exit planned.",
+        "Spirit of the Lord, make good news practical for oppressed people, confront exclusion, give courage with discernment, and provide allies and safe exits when resistance turns dangerous.",
+        "Why can grace for outsiders provoke anger, and how can faithful courage include risk assessment, community support, and leaving danger?",
+    ),
+    195: (
+        "How do John's witness, the disciples' questions, Jesus' invitation to come and see, Andrew's testimony, Simon's new name, Philip's invitation, Nathanael's doubt, and Jesus' insight form relational witness?",
+        "Make an INVITATION CHAIN: witness honestly, welcome a question, invite exploration, name hope, allow doubt, see the person, leave room for response.",
+        "Jesus, make our witness honest and hospitable, help us listen to doubt without ridicule, see people rather than projects, and invite without pressure.",
+        "What makes an invitation respectful and trustworthy instead of manipulative, argumentative, or focused only on getting a quick response?",
+    ),
+    196: (
+        "How do a wedding shortage, Mary's attention, Jesus' timing, servants' work, purification jars, abundant provision, revealed glory, and growing belief join quiet compassion to a larger sign?",
+        "Build a QUIET-COMPASSION workshop: need noticed, dignity protected, request made, role assigned, resource used, action completed, gratitude offered.",
+        "Jesus of abundant grace, help us notice ordinary needs, protect dignity, serve without spectacle, and recognize signs that deepen trust in You.",
+        "How can we honor Cana's sign without pressuring anyone to consume alcohol, minimizing addiction, or confusing abundance with excess?",
+    ),
 }
 
 
