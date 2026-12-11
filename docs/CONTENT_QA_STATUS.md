@@ -52,7 +52,8 @@ This document tells print and interactive contributors which canonical weeks hav
 | 38 | Jesus Is Alive | Curated | Artwork approved | Safe for finished experience and quiz |
 | 39 | The Ascended King | Curated | Artwork approved | Safe for finished experience and quiz |
 | 40 | Life in the Early Church | Curated | Artwork approved | Safe for finished experience and quiz |
-| 41–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
+| 41 | Paul Meets Jesus | Curated | Artwork approved | Safe for finished experience and quiz |
+| 42–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
 | 53 | Day 365 finale | Generated draft | Not started | Engineering/layout only until curated |
 
 ## Editorial gate for each new week

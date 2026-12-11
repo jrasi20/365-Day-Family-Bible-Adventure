@@ -2065,6 +2065,48 @@ CURATED_COPY = {
         "God of life, thank You for Tabitha's skilled love; strengthen caregivers and artisans, honor mourners, support medical care, and help communities continue good work without exploiting anyone's story.",
         "Why does Tabitha's restoration never guarantee every death will be reversed now, replace medical care, reduce her to a miracle, or permit charities to display recipients for publicity?",
     ),
+    281: (
+        "How do Saul's violent intent and official letters, sudden light, Jesus' identification with persecuted people, interrupted control, dependent guidance into the city, and three silent days begin a perpetrator's transformation?",
+        "Mark a HARM-TO-HALT route: threats named, access to power interrupted, victims protected first, wrongdoing confronted, control surrendered, movement supervised, immediate needs met, evidence preserved, repair still ahead.",
+        "Jesus who confronted Saul, interrupt people causing harm, protect their targets, bring truth without spectacle, provide accountable care, and lead repentance toward long-term repair.",
+        "Why does Saul's conversion never erase victims, prove instant trustworthiness, excuse prior violence, or make temporary blindness a symbol that devalues blind people?",
+    ),
+    282: (
+        "How do Ananias's clear knowledge of Saul's violence, honest objection, God's specific direction, Saul's prayer, a named address, Ananias's visit, restored sight, the Spirit, baptism, food, and strength hold courage beside care?",
+        "Plan a COURAGE-WITH-BOUNDARIES visit: danger assessed, information independently confirmed, safe companion or check-in, location known, exit and emergency plan, consent before touch, practical care, no forced reconciliation.",
+        "God who called Ananias, honor wise fear, provide reliable guidance and support, protect people from pressure, and make courageous care bounded, consensual, and accountable.",
+        "Why is Ananias's unique call not a rule that victims must meet offenders, ignore danger, accept private revelation alone, allow touch, or offer instant reconciliation?",
+    ),
+    283: (
+        "How do Saul's immediate proclamation, public surprise, growing argument, murder plots, basket escape, Jerusalem fear, Barnabas's advocacy, apostolic contact, further danger, relocation, and church peace show testimony tested in community?",
+        "Build a TESTIMONY-AND-TRUST pathway: Jesus centered, facts checked, mentors assigned, affected communities heard, access limited wisely, training continued, risk plan ready, safe relocation, authority earned over time.",
+        "Jesus who changes lives, make testimony truthful, protect communities from rushed access, give wise mentors, preserve safety, and let trustworthy service grow through time and accountability.",
+        "Why should a dramatic conversion story never bypass vetting, survivor concerns, training, limited access, financial controls, child safeguarding, or the slow rebuilding of trust?",
+    ),
+    284: (
+        "How do Cornelius's prayer and generosity, angelic instruction, Peter's repeated food vision, his perplexity, the arriving messengers, the Spirit's direction, offered hospitality, and accountable companions begin the crossing of a deep social boundary?",
+        "Focus a PREJUDICE-TO-HOSPITALITY lens: bias noticed, people never called impure, invitation verified, companions included, guests hosted safely, dietary needs respected, culture not erased, questions asked before conclusions.",
+        "God who shows no partiality, expose prejudice, protect cultural and dietary dignity, guide accountable encounters, and teach us to receive people without labeling them unclean.",
+        "Why is Peter's vision about God's welcome of people—not permission to mock Jewish practice, ignore dietary conscience, erase culture, travel unsafely, or treat a person like an object lesson?",
+    ),
+    285: (
+        "How do Cornelius's gathered household, his attempt to honor Peter, Peter's refusal of human worship, mutual explanation, the declaration that no person is impure, Jesus-centered testimony, the Spirit's arrival, astonished Jewish believers, and baptism reveal impartial grace?",
+        "Set an EQUAL-WELCOME table: human worship refused, power differences named, host heard fully, no person dehumanized, Jesus centered, Spirit's fruit recognized, culture dignified, baptism guided by church, accountability shared.",
+        "Impartial God, remove superiority, help people across unequal power listen to one another, center Jesus, recognize Your work, and form communities of dignified, accountable welcome.",
+        "How can cross-cultural ministry welcome the Spirit's work without paternalism, military or social intimidation, cultural superiority, pressured baptism, or treating one group as the default?",
+    ),
+    286: (
+        "How do James's death, Peter's imprisonment, constant church prayer, angelic rescue, opened barriers, Rhoda's recognized voice and dismissed report, astonished welcome, confidential departure, and guards' danger hold grief beside deliverance?",
+        "Form a PRAYER-AND-PRACTICAL support network: unequal outcomes named, losses grieved, prayer sustained, legal counsel, prisoner and family support, safe contact confirmed, location confidential, trauma care, no rescue guarantee.",
+        "God of grief and rescue, remember prisoners and families, honor witnesses like Rhoda, provide legal and practical help, protect confidential refuge, and sustain faith when outcomes differ.",
+        "Why must Peter's rescue never imply James lacked faith, guarantee release, ignore guards harmed by Herod, replace legal advocacy, expose a safe location, or dismiss a young woman's report?",
+    ),
+    287: (
+        "How do Antioch's diverse prophets and teachers, worship and fasting, the Spirit's call, communal commissioning, team travel, synagogue witness, a leader's invitation, Elymas's opposition, Paul's rebuke, and the proconsul's response launch mission?",
+        "Prepare a MISSION-TEAM commission: diverse leaders discern, call tested communally, roles and funding clear, safeguarding and travel plan, local invitation honored, culture learned, opposition handled proportionally, debrief and oversight scheduled.",
+        "Sending Spirit, form diverse teams, test our plans in community, protect travelers and local people, keep witness free from bribery and spectacle, and make correction proportionate and accountable.",
+        "Why must this conflict never fuel antisemitism or disability stigma, justify coercive miracles, glamorize danger, bypass local invitation, or let a charismatic missionary escape team oversight?",
+    ),
 }
 
 

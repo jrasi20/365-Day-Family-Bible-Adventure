@@ -138,10 +138,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-40-family-devotional-combined.png`
 - `pages/week-40-days-274-277.png`
 - `pages/week-40-days-278-280.png`
+- `pages/week-41-family-devotional-combined.png`
+- `pages/week-41-days-281-284.png`
+- `pages/week-41-days-285-287.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–40 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–41 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -194,6 +197,8 @@ Week 38 uses a luminous resurrection-dawn pop-up atlas built from watercolor pap
 Week 39 uses a kinetic wind-and-witness signal house built from translucent silk ribbons, hammered brass instruments, enamel language tiles, acoustic tubes, a careful letterpress, transparent care systems, an accessible Temple-gate model, and a civic courage desk. Its copy rejects date-setting, unaccountable leadership, cultural caricature, antisemitic collective blame, coerced communal economics, disability spectacle, and reckless confrontation while centering accessible language, voluntary response, safeguarding, legal support, and wise nonviolence.
 
 Week 40 uses a bold handmade screenprint-and-collage community studio with visible ink grain, halftones, pinned records, stitched textiles, finance boards, equity systems, learner-led roads, and legacy tools. Its copy protects voluntary giving and financial controls, centers minority-widow complaints and structural repair, rejects antisemitism and romanticized martyrdom, keeps spiritual gifts unpriced, honors an Ethiopian learner's identity and agency, and treats Tabitha's legacy without miracle promises, medical neglect, or recipient publicity.
+
+Week 41 uses an analog transformation lightbox and photographic-darkroom archive with glass plates, contact sheets, route negatives, evidence files, projection lenses, safelights, and oversight records. Its copy places victim protection before Saul's transformation story, validates Ananias's boundaries, requires trust and authority to develop through vetting and time, respects Jewish and cross-cultural dignity, holds Peter's rescue beside James's death without guarantees, and makes mission communal, locally invited, safeguarded, funded clearly, and accountable.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
