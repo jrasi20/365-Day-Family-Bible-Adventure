@@ -1015,6 +1015,48 @@ CURATED_COPY = {
         "Worthy God, receive every sincere form of praise and unite our different gifts in joyful worship.",
         "How can we make shared worship energetic, accessible, and welcoming to different bodies and abilities?",
     ),
+    106: (
+        "Why does Solomon ask for a listening, discerning heart to govern people well instead of asking for status, wealth, or a long life?",
+        "Make a WISDOM LENS with three questions: Have I listened? Who is affected? What serves the good?",
+        "Generous God, give us listening hearts, moral discernment, humility about our limits, and concern for people affected by our choices.",
+        "Which upcoming decision needs careful listening and concern for others more than a quick answer?",
+    ),
+    107: (
+        "How does Solomon's startling test reveal which claimant is willing to surrender her claim so the vulnerable child can live?",
+        "Do not reenact the threat; instead, review a pretend case by listing facts, needs, risks, and the safest just outcome.",
+        "God of justice, help decision-makers listen carefully, protect vulnerable people, and seek truth without causing new harm.",
+        "Why must wise justice protect people rather than merely prove who can win an argument?",
+    ),
+    108: (
+        "How do careful design, skilled work, long preparation, and God's call to covenant faithfulness shape the temple project?",
+        "Draw a simple blueprint and label four foundations for shared worship: truth, care, beauty, and faithful practice.",
+        "God our foundation, make our work careful and beautiful while keeping faithful relationship more important than impressive buildings.",
+        "How can a beautiful project serve worship without becoming more important than the people or the God it is meant to honor?",
+    ),
+    109: (
+        "How does Solomon admit that even heaven cannot contain God while asking Him to hear prayers directed toward the temple?",
+        "Create a prayer window with four directions: praise, confession, request, and listening.",
+        "Uncontainable God, meet us with covenant mercy and teach us to pray with humility, honesty, and attention.",
+        "How can a special place focus prayer without making us think God is limited to one building?",
+    ),
+    110: (
+        "How does the Queen of Sheba bring hard questions, observe evidence, and test reports before offering praise and exchanging gifts?",
+        "Write three hard-question cards, then name a reliable source or observation that could help investigate each one.",
+        "God of truth, welcome our sincere questions and teach us to test claims, recognize wisdom, and exchange gifts with respect.",
+        "What question deserves patient investigation instead of a shallow or defensive answer?",
+    ),
+    111: (
+        "How do Solomon's repeated compromises and divided worship gradually pull his heart away, despite the wisdom he had received?",
+        "Make an INFLUENCE COMPASS: people, habits, media, and desires; mark what draws you toward or away from faithfulness.",
+        "Faithful God, expose divided loyalties and help us choose relationships and habits that strengthen wholehearted worship.",
+        "Which repeated influence is shaping our heart, and what boundary or better habit might redirect us?",
+    ),
+    112: (
+        "How do loyal teaching, whole-heart trust, humility, generosity, and loving correction describe a path that acknowledges God?",
+        "Draw a path map with TRUST, LISTEN, SHARE, and LEARN markers; star the next faithful step.",
+        "Guiding God, keep us from self-reliance and lead us in trust, humility, generosity, and teachability.",
+        "How can we receive loving correction without assuming that every hardship is punishment?",
+    ),
 }
 
 
