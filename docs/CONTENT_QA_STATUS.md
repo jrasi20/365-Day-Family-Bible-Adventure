@@ -33,7 +33,8 @@ This document tells print and interactive contributors which canonical weeks hav
 | 19 | Elisha and Compassion | Curated | Artwork approved | Safe for finished experience and quiz |
 | 20 | Isaiah's Vision of Hope | Curated | Artwork approved | Safe for finished experience and quiz |
 | 21 | Jeremiah and Faithfulness | Curated | Artwork approved | Safe for finished experience and quiz |
-| 22–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
+| 22 | Daniel in Exile | Curated | Artwork approved | Safe for finished experience and quiz |
+| 23–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
 | 53 | Day 365 finale | Generated draft | Not started | Engineering/layout only until curated |
 
 ## Editorial gate for each new week

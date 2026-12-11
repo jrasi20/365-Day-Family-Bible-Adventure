@@ -1267,6 +1267,48 @@ CURATED_COPY = {
         "Faithful God, meet people in trauma and grief, renew mercy each morning, connect us to support, and sustain hope without rushing sorrow.",
         "How can we remember mercy without denying loss, silencing lament, or demanding that healing happen quickly?",
     ),
+    148: (
+        "How do forced exile, renamed identities, foreign education, a respectfully negotiated food test, and God-given wisdom show faithful adaptation without total assimilation?",
+        "Make an IDENTITY PASSPORT: pressures around me, convictions I will keep, customs I can learn, respectful request, trusted support.",
+        "God with us in unfamiliar places, guard our identity, give us respectful courage, and help us learn wisely without surrendering conviction.",
+        "How can we participate respectfully in a new culture while keeping convictions, and when should a health decision include qualified advice?",
+    ),
+    149: (
+        "How do Daniel's calm request for time, shared prayer with friends, revealed mystery, and public credit to God turn a deadly crisis toward preservation?",
+        "Create a CRISIS RESPONSE constellation: pause, gather facts, ask time, pray together, seek wisdom, give credit, protect people.",
+        "Revealing God, slow our panic, connect us to wise community, and help us use insight humbly for the protection of others.",
+        "Why is Daniel's first response neither panic nor pretending to know what he has not yet received?",
+    ),
+    150: (
+        "How does the fragile multi-metal statue contrast temporary empires with the stone and lasting kingdom established by God?",
+        "Build a POWER SCALE: impressive appearance, hidden weakness, people affected, accountability, what lasts.",
+        "Eternal King, expose fragile pride, hold every power accountable, and teach us to use influence in ways shaped by Your lasting justice.",
+        "What kinds of power look permanent but contain weaknesses that truth, time, or accountability will reveal?",
+    ),
+    151: (
+        "How do coercive worship, the friends' 'even if not' trust, the furnace, God's presence, and rescue display allegiance without promising every faithful person immediate escape?",
+        "Do not recreate fire or danger; make an EVEN-IF shield: conviction, respectful words, safe support, wise boundary, trust beyond outcome.",
+        "God present in trial, protect people under coercion, strengthen faithful boundaries, and sustain trust whether rescue is immediate or delayed.",
+        "Why is 'God can rescue us' different from assuming faithful people will always avoid suffering?",
+    ),
+    152: (
+        "How do Belshazzar's misuse of sacred vessels, proud feast, ignored history, mysterious writing, Daniel's refusal of reward, and sudden judgment expose arrogant power?",
+        "Create a WALL OF ACCOUNTABILITY: privilege received, warning ignored, people dishonored, truth spoken, repair still possible.",
+        "Holy Judge, keep us from treating people or sacred things as props, make us receptive to warning, and give us courage to speak truth without bribery.",
+        "How can celebration become destructive when it humiliates others, ignores history, or treats power as exemption from accountability?",
+    ),
+    153: (
+        "How do Daniel's public integrity, jealous officials, manipulated law, established prayer rhythm, and open window show steady faith rather than sudden performance?",
+        "Design a STEADY PRAYER WINDOW: regular time, honest words, safe practice, wise counsel, courage under pressure.",
+        "Listening God, form quiet integrity before crises arrive and guide believers facing unjust rules with courage, wisdom, and appropriate support.",
+        "How can consistent spiritual practice prepare us for pressure without turning courage into reckless performance?",
+    ),
+    154: (
+        "How do the sealed den, the king's sleepless concern, God's protection, Daniel's innocence, and the final decree testify to deliverance amid an unjust system?",
+        "Make a RESCUE-AND-JUSTICE path: protect the threatened, verify truth, release the innocent, stop abuse of power, reject revenge and collective punishment.",
+        "Rescuing God, protect people trapped by unjust systems, expose false accusations, free the innocent, and lead justice away from revenge.",
+        "Why should Daniel's rescue inspire protection of the innocent without making the story's harsh retaliation a model for us?",
+    ),
 }
 
 
