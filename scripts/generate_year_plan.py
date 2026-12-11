@@ -637,6 +637,48 @@ CURATED_COPY = {
         "Promise-keeping God, speak hope into exhaustion and help us trust Your faithful presence.",
         "Which truth about God can we repeat when discouragement makes hope difficult to hear?",
     ),
+    43: (
+        "How does God confront Pharaoh's oppressive power and show that imitation cannot equal His authority?",
+        "Draw two columns labeled 'Looks powerful' and 'Is trustworthy' and discuss the difference.",
+        "God of justice, expose false power and help us trust Your truth and authority.",
+        "How can our family recognize power that looks impressive but is not trustworthy?",
+    ),
+    44: (
+        "How do repeated signs reveal the consequences of stubborn refusal and the limits of Egypt's magicians?",
+        "Practice changing direction: name one warning, one wise response, and one person who can help.",
+        "Merciful God, soften our hearts so we respond to truth before harm grows.",
+        "Which warning should we take seriously instead of making excuses?",
+    ),
+    45: (
+        "How do God's instructions, the shared meal, and the sign at each home prepare His people for rescue?",
+        "Set a simple remembrance table with one item for protection, one for readiness, and one for hope.",
+        "Delivering God, thank You for making a way of rescue. Teach us to listen and respond faithfully.",
+        "What family practice helps us remember God's care during a serious or uncertain time?",
+    ),
+    46: (
+        "How does Israel's hurried departure mark a real break from oppression and a first step into freedom?",
+        "Pack a paper 'freedom bag' with words for what to leave behind and what to carry forward.",
+        "God of freedom, lead us away from what enslaves and toward wise, faithful new habits.",
+        "What harmful pattern should we leave behind as we practice freedom?",
+    ),
+    47: (
+        "How do fear and blame grow when the people feel trapped, and how does Moses direct attention back to God?",
+        "Practice a fear pause: breathe slowly, name the danger, remember truth, and choose the next safe step.",
+        "God who is near, steady us when we feel trapped and guide us toward wise action.",
+        "What helps our family move from panic toward trust and a safe next step?",
+    ),
+    48: (
+        "How does God create a path where none was visible and bring His people out of danger?",
+        "Draw two walls of water with a path between them; write one hopeful next step on the path.",
+        "Delivering God, make a way through what overwhelms us and help us walk forward with courage.",
+        "Where do we need God-given courage to take the next step?",
+    ),
+    49: (
+        "How does singing help Moses, Miriam, and the people remember God's rescue after fear and danger?",
+        "Write a four-line family freedom song or spoken praise using your own words.",
+        "God our rescuer, turn remembered fear into grateful worship and compassionate courage.",
+        "Which rescue, help, or new beginning gives our family a reason to praise?",
+    ),
 }
 
 
