@@ -1,17 +1,20 @@
 // Views part 1: onboarding, home dashboard, journey map, shared scenery and celebrations.
 // Each view: { title(r), tab?, music?, render(r) -> html, mount(el, r) }.
 
-import { app } from "./context.js?v=1";
-import { REALMS } from "./content.js?v=1";
-import { audio } from "./audio.js?v=1";
-import { confetti, fireworks, sparkle } from "./fx.js?v=1";
-import { $, $$, esc, icon, dialog, optImg, toast } from "./ui.js?v=1";
-import { plannedDay, welcomeMood, weekStatus, localDateKey } from "./progress.js?v=1";
-import { BADGES } from "./badges.js?v=1";
-import { dayViews } from "./views-day.js?v=1";
-import { journalViews } from "./views-journal.js?v=1";
-import { moreViews, medal } from "./views-more.js?v=1";
-import { uid } from "./storage.js?v=1";
+import { app } from "./context.js?v=2";
+import { REALMS } from "./content.js?v=2";
+import { audio } from "./audio.js?v=2";
+import { confetti, fireworks, sparkle } from "./fx.js?v=2";
+import { $, $$, esc, icon, dialog, optImg, toast } from "./ui.js?v=2";
+import { plannedDay, welcomeMood, weekStatus, localDateKey } from "./progress.js?v=2";
+import { BADGES } from "./badges.js?v=2";
+import { dayViews } from "./views-day.js?v=2";
+import { journalViews } from "./views-journal.js?v=2";
+import { moreViews, medal } from "./views-more.js?v=2";
+import { quizViews } from "./views-quiz.js?v=2";
+import { uid } from "./storage.js?v=2";
+import { cardUnlocked, cardsEarned } from "./quiz.js?v=2";
+import { scard } from "./views-quiz.js?v=2";
 
 // ---------------- shared pieces ----------------
 export const AVATARS = ["star", "sun", "heart", "leaf", "fish", "crown", "dove", "drop", "flame", "moon"];
@@ -44,12 +47,23 @@ export function scene(realm, { week = null, cls = "" } = {}) {
     ${optImg(`assets/img/realm-${realm}.webp`, "", "scene-img")}${w}<div class="scene-fade"></div></div>`;
 }
 
-function ring(count, total = 365) {
-  const r = 52, c = 2 * Math.PI * r, f = Math.max(0.004, count / total);
-  return `<svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
-    <circle class="ring-bg" cx="60" cy="60" r="${r}"/>
-    <circle class="ring-fg" cx="60" cy="60" r="${r}" stroke-dasharray="${(c * f).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 60 60)"/>
-  </svg>`;
+/** Year ring split into the four realms; each arc fills with that realm's completed days. */
+function realmRing(completed) {
+  const R = 82, C = 2 * Math.PI * R, gap = 0.012;
+  let start = 0;
+  const arcs = REALMS.map(x => {
+    const days = app.repo.weeksInRealm(x.id).flatMap(w => w.days), share = days.length / 365;
+    const len = (share - gap) * C, fill = len * (days.filter(dd => completed.has(dd)).length / days.length);
+    const off = -(start + gap / 2) * C; start += share;
+    return `<circle class="rr-track r${x.id}" cx="100" cy="100" r="${R}" stroke-dasharray="${len.toFixed(1)} ${C.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"/>
+      ${fill > 0 ? `<circle class="rr-fill" stroke="url(#rr-g${x.id})" cx="100" cy="100" r="${R}" stroke-dasharray="${fill.toFixed(1)} ${C.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"/>` : ""}`;
+  }).join("");
+  return `<svg class="realm-ring" viewBox="0 0 200 200" aria-hidden="true"><defs>
+    <linearGradient id="rr-g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8ffda"/><stop offset="1" stop-color="#22b07a"/></linearGradient>
+    <linearGradient id="rr-g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3c4ff"/><stop offset="1" stop-color="#8a4fe0"/></linearGradient>
+    <linearGradient id="rr-g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bff0ff"/><stop offset="1" stop-color="#2a8fe0"/></linearGradient>
+    <linearGradient id="rr-g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7a3"/><stop offset="1" stop-color="#ff7e9e"/></linearGradient></defs>
+    <circle class="rr-glass" cx="100" cy="100" r="64"/><g transform="rotate(-90 100 100)">${arcs}</g></svg>`;
 }
 
 const MOODS = {
@@ -165,56 +179,86 @@ const home = {
     const status = weekStatus(wk, completed);
     const huddle = app.S.huddles[d.week];
     const allDone = count >= 365;
-    const fam = app.familyName();
+    const fam = app.familyName(), members = app.S.household.members;
+    const q = app.quizzes.get(d.week), qd = huddle?.quiz, cardOpen = cardUnlocked(app.S.huddles, d.week);
+    const cards = cardsEarned(app.S.huddles, app.quizzes).length, badgeCount = Object.keys(app.S.badges).length;
+    const weekDone = status.filter(s => s.done).length;
     const cta = allDone ? `${icon("crown")} See your certificate` : completed.has(day) ? `Revisit Day ${day}` : count ? `${icon("sparkle")} Continue: Day ${day}` : `${icon("sparkle")} Begin Day 1`;
+    const hour = new Date().getHours(), hello = hour < 12 ? "Good morning" : hour < 17 ? "Good afternoon" : "Good evening";
+    const tiles = [
+      ["#/journal", "scroll", "Journal", "emerald"], ["#/prayers", "heart", "Prayers", "ruby"], ["#/cards", "card", "Cards", "sapphire"],
+      ["#/family", "family", "Family", "amber"], ["#/badges", "medal", "Badges", "plum"], ["#/certificate", "crown", "Certificate", "gold"]];
     return `
-    <section class="hello"><p class="eyebrow">${esc(fam)}</p><h1 class="h-display">${doneToday ? "Today's adventure is done!" : "Today's adventure"}</h1><p class="mood">${esc(mood)}</p></section>
-
-    <article class="quest-card" aria-labelledby="q-title">
-      ${scene(realm.id, { week: d.week })}
-      <div class="quest-body">
-        <p class="quest-meta"><span class="chip gold">Day ${day}</span><span class="chip">Week ${d.week <= 52 ? d.week : "53 · Finale"}</span><span class="chip ghost">${esc(d.theme)}</span></p>
-        <h2 id="q-title" class="quest-title">${esc(d.title)}</h2>
-        <p class="ribbon">${icon("book")}<span>${esc(d.scripture)}</span></p>
-        <a class="btn primary big shine cta" href="${allDone ? "#/certificate" : `#/day/${day}`}">${cta}</a>
-        ${plan ? `<p class="plan-note">${icon("calendar")} ${plan.startsIn ? `Your plan starts in ${plan.startsIn} day${plan.startsIn > 1 ? "s" : ""}. You can begin early anytime.` : `Your calendar plan suggests Day ${plan.day} today. Read at your own pace.`}</p>` : ""}
+    <section class="hero r${realm.id}" aria-labelledby="q-title">
+      ${scene(realm.id, { week: d.week, cls: "hero-scene" })}<div class="hero-shade" aria-hidden="true"></div><div class="hero-sheen" aria-hidden="true"></div>
+      <div class="hero-top">
+        <div><p class="eyebrow">${hello}, ${esc(fam)}</p><p class="mood">${esc(mood)}</p></div>
+        ${members.length ? `<div class="avatar-stack" aria-label="${esc(members.map(m => m.name).join(", "))}">${members.slice(0, 5).map(m => avatar(m, "sm")).join("")}</div>` : ""}
       </div>
-    </article>
-
-    <section class="stats-row" aria-label="Your progress">
-      <div class="stat ring-stat">${ring(count)}<div class="ring-label"><b>${count}</b><span>of 365 days</span></div></div>
-      <div class="stat"><span class="stat-ic flame ${st.current ? "lit" : ""}">${icon("flame")}</span><b>${st.current}</b><span>day streak</span><small>Best: ${st.longest}</small></div>
-      <div class="stat"><span class="stat-ic">${icon("star")}</span><b>${count}</b><span>stars earned</span><small>${meta.percent}% of the year</small></div>
+      <div class="hero-main">
+        <div class="day-plate ${completed.has(day) ? "done" : ""}" aria-hidden="true"><span>Day</span><b>${day}</b>${completed.has(day) ? `<i>${icon("check")}</i>` : ""}</div>
+        <div class="hero-copy">
+          <p class="hero-meta"><span class="chip gold">Week ${d.week <= 52 ? d.week : "53 · Finale"}</span><span class="chip glassy">${esc(d.theme)}</span>${doneToday ? `<span class="chip done-chip">${icon("check")} Done today</span>` : ""}</p>
+          <h1 id="q-title" class="quest-title"><span class="visually-hidden">Day ${day}: </span>${esc(d.title)}</h1>
+          <p class="ribbon">${icon("book")}<span>${esc(d.scripture)}</span></p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn primary big shine cta" href="${allDone ? "#/certificate" : `#/day/${day}`}">${cta}</a>
+        ${plan ? `<p class="plan-note">${icon("calendar")} ${plan.startsIn ? `Your plan starts in ${plan.startsIn} day${plan.startsIn > 1 ? "s" : ""}. You can begin early anytime.` : `Your calendar suggests Day ${plan.day} today. Read at your own pace.`}</p>` : ""}
+      </div>
     </section>
 
-    <section class="card week-card" aria-labelledby="wk-h">
-      <div class="card-head"><div><p class="eyebrow">This week · ${esc(d.theme)}</p><h2 id="wk-h" class="h-card">Week ${Math.min(d.week, 53)} trail</h2></div>
-        <a class="link-btn" href="#/journey?week=${d.week}">Map ${icon("next")}</a></div>
-      <ol class="stones">${status.map(s => `<li><a class="stone ${s.done ? "done" : ""} ${s.day === day ? "here" : ""}" href="#/day/${s.day}" aria-label="Day ${s.day}: ${esc(app.repo.getDay(s.day).title)}${s.done ? ", complete" : ""}">
-          ${s.done ? icon("star") : `<span>${s.day}</span>`}</a></li>`).join("")}
-        <li><a class="stone huddle ${huddle?.completedAt ? "done" : ""}" href="#/week/${d.week}" aria-label="${wk.finale ? "Year-end celebration" : "Family huddle"}">${icon(wk.finale ? "crown" : "campfire")}</a></li></ol>
+    <section class="orbit gloss" aria-label="Your year so far">
+      <div class="orbit-ring">${realmRing(completed)}<div class="orbit-center"><b>${count}</b><span>of 365 days</span><small>${meta.percent}%</small></div></div>
+      <ul class="gems">
+        <li class="gem-stat"><span class="gem flame ${st.current ? "lit" : ""}">${icon("flame")}</span><b>${st.current}</b><span>day streak</span><small>Best ${st.longest}</small></li>
+        <li class="gem-stat"><span class="gem gold">${icon("star")}</span><b>${count}</b><span>stars</span><small>${weekDone}/7 this week</small></li>
+        <li class="gem-stat"><span class="gem sapphire">${icon("card")}</span><b>${cards}</b><span>cards</span><small>of 52</small></li>
+        <li class="gem-stat"><span class="gem plum">${icon("medal")}</span><b>${badgeCount}</b><span>badges</span><small>of ${BADGES.length}</small></li>
+      </ul>
+      <ol class="realm-key" aria-hidden="true">${REALMS.map(x => `<li class="rk r${x.id}"><i></i>${esc(x.short)}</li>`).join("")}</ol>
+    </section>
+
+    <section class="trail-panel gloss" aria-labelledby="wk-h">
+      <div class="tp-head"><div><p class="eyebrow">Week ${Math.min(d.week, 53)} trail · ${weekDone} of 7</p><h2 id="wk-h" class="tp-title">${esc(d.theme)}</h2></div>
+        <a class="btn ghost sm-btn" href="#/journey?week=${d.week}">${icon("map")} Map</a></div>
+      <div class="path" style="--p:${weekDone / 7}">
+        <ol class="orbs">${status.map(s => `<li><a class="orb ${s.done ? "done" : ""} ${s.day === day ? "here" : ""}" href="#/day/${s.day}" aria-label="Day ${s.day}: ${esc(app.repo.getDay(s.day).title)}${s.done ? ", complete" : ""}">
+            ${s.done ? icon("star") : `<span>${s.day}</span>`}</a></li>`).join("")}
+          ${wk.finale ? "" : `<li><a class="orb quiz ${qd?.completedAt ? "done" : ""}" href="#/quiz/${d.week}" aria-label="Week ${d.week} quiz${qd?.completedAt ? ", played" : ""}">${icon("quiz")}</a></li>`}
+          <li><a class="orb huddle ${huddle?.completedAt ? "done" : ""}" href="#/week/${d.week}" aria-label="${wk.finale ? "Year-end celebration" : "Family huddle"}${huddle?.completedAt ? ", complete" : ""}">${icon(wk.finale ? "crown" : "campfire")}</a></li></ol>
+      </div>
       ${wk.truth ? `<p class="truth">${icon("sparkle")} <span>${esc(wk.truth)}</span></p>` : ""}
     </section>
 
-    ${goal ? `<a class="card goal-card" href="#/badges">${medal(goal.badge, false, "sm")}<div><p class="eyebrow">Next badge</p><h2 class="h-card">${esc(goal.badge.title)}</h2>
-      <p>${esc(goal.badge.desc)}</p><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(goal.progress * 100)}" aria-label="Progress toward ${esc(goal.badge.title)}"><i style="width:${Math.round(goal.progress * 100)}%"></i></div></div></a>` : ""}
+    <section class="board" aria-label="This week">
+      ${wk.finale ? "" : `<a class="board-tile quiz-tile" href="#/quiz/${d.week}">
+        <div class="bt-copy"><p class="eyebrow">${q ? (qd?.completedAt ? `Best ${qd.best} of ${q.questions.length}` : `${q.questions.length} questions · no timer`) : "Coming soon"}</p>
+          <h2 class="bt-title">Week ${d.week} quiz</h2><p>${q ? (cardOpen ? "Card unlocked! Play again anytime." : "Play together to unlock this week's Scripture card.") : "Arrives when this week's pages are final."}</p>
+          <span class="bt-go">${icon("quiz")} ${q ? (qd?.completedAt ? "Play again" : "Play now") : "Open"}</span></div>
+        <div class="bt-card">${q ? scard(d.week, { locked: !cardOpen }) : scard(d.week, { soon: true })}</div></a>`}
+      <a class="board-tile huddle-tile" href="#/week/${d.week}">
+        <span class="bt-ic">${icon(wk.finale ? "crown" : "campfire")}</span>
+        <div class="bt-copy"><p class="eyebrow">${huddle?.completedAt ? "Huddle complete" : "Family time"}</p><h2 class="bt-title">${wk.finale ? "Year-end celebration" : "Weekly huddle"}</h2>
+        <p>${wk.finale ? "Look back on your whole year together." : "Favorite story, Story Order game and a family prayer."}</p></div></a>
+      ${goal ? `<a class="board-tile goal-tile" href="#/badges">${medal(goal.badge, false, "sm")}
+        <div class="bt-copy"><p class="eyebrow">Next badge</p><h2 class="bt-title">${esc(goal.badge.title)}</h2><p>${esc(goal.badge.desc)}</p>
+        <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(goal.progress * 100)}" aria-label="Progress toward ${esc(goal.badge.title)}"><i style="width:${Math.round(goal.progress * 100)}%"></i></div></div></a>` : ""}
+    </section>
 
-    <nav class="quick" aria-label="Quick links">
-      <a class="quick-tile" href="#/week/${d.week}">${icon("campfire")}<span>Family huddle</span></a>
-      <a class="quick-tile" href="#/journal">${icon("scroll")}<span>SOAP journal</span></a>
-      <a class="quick-tile" href="#/prayers">${icon("heart")}<span>Prayer & praise</span></a>
-      <a class="quick-tile" href="#/family">${icon("family")}<span>Our family</span></a>
-      <a class="quick-tile" href="#/badges">${icon("medal")}<span>Badges</span></a>
-      <a class="quick-tile" href="#/certificate">${icon("crown")}<span>Certificate</span></a>
-    </nav>`;
+    <nav class="app-icons" aria-label="Quick links">${tiles.map(([h, ic, label, jewel]) => `<a class="app-icon" href="${h}"><span class="squircle ${jewel}">${icon(ic)}</span><span>${label}</span></a>`).join("")}</nav>`;
   },
   mount(el) {
     const mood = welcomeMood(app.S.progress);
     if (!greeted && (mood === "back" || mood === "longaway")) greeted = audio.voice("vo-welcome-back");
-    const ring = $(".ring-fg", el);
-    if (ring) { const final = ring.getAttribute("stroke-dasharray"); ring.setAttribute("stroke-dasharray", `0 999`); requestAnimationFrame(() => requestAnimationFrame(() => ring.setAttribute("stroke-dasharray", final))); }
+    $$(".rr-fill", el).forEach((c, i) => {
+      const final = c.getAttribute("stroke-dasharray"); c.setAttribute("stroke-dasharray", `0 999`);
+      setTimeout(() => c.setAttribute("stroke-dasharray", final), 150 + i * 220);
+    });
   }
 };
+
 
 // ---------------- journey map ----------------
 const journey = {
@@ -320,5 +364,5 @@ export function celebrateDay({ day, isNew, next, members }) {
   });
 }
 
-export const views = { onboarding, home, journey, ...dayViews, ...journalViews, ...moreViews };
+export const views = { onboarding, home, journey, ...dayViews, ...journalViews, ...moreViews, ...quizViews };
 export { BADGES, toast, $$ };

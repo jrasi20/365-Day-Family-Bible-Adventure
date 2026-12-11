@@ -1,13 +1,15 @@
 // Views part 2: the daily quest (Read, Discover, Talk, Do, Pray, Complete), the weekly family
 // huddle with its Story Order game, and the Day 365 year-end celebration.
 
-import { app } from "./context.js?v=1";
-import { audio, reader } from "./audio.js?v=1";
-import { confetti, flyStar, sparkle, fireworks } from "./fx.js?v=1";
-import { $, $$, esc, icon, dialog, toast, announce, confirmDialog } from "./ui.js?v=1";
-import { scene, avatar, celebrateDay, celebrateBadges } from "./views.js?v=1";
-import { uid } from "./storage.js?v=1";
-import { localDateKey } from "./progress.js?v=1";
+import { app } from "./context.js?v=2";
+import { audio, reader } from "./audio.js?v=2";
+import { confetti, flyStar, sparkle, fireworks } from "./fx.js?v=2";
+import { $, $$, esc, icon, dialog, toast, announce, confirmDialog } from "./ui.js?v=2";
+import { scene, avatar, celebrateDay, celebrateBadges } from "./views.js?v=2";
+import { uid } from "./storage.js?v=2";
+import { localDateKey } from "./progress.js?v=2";
+import { cardUnlocked } from "./quiz.js?v=2";
+import { scard, cardDialog } from "./views-quiz.js?v=2";
 
 const STEPS = [
   { id: "read", label: "Read", icon: "book", heading: "Read together" },
@@ -276,6 +278,8 @@ const huddle = {
       <p class="chip gold">${done} of 7 adventures complete</p></div></header>
     ${done < 7 ? `<p class="card soft grace">${icon("heart")} Huddle whenever you're ready. You don't need all seven stars first.</p>` : ""}
 
+    ${quizBanner(n)}
+
     <section class="card" aria-labelledby="fav-h">
       <h2 id="fav-h" class="h-card">${icon("star")} Our favorite story this week</h2>
       <div class="story-picks" role="radiogroup" aria-label="Favorite story">${w.days.map(dn => { const d = app.repo.getDay(dn);
@@ -315,6 +319,7 @@ const huddle = {
     });
     el.addEventListener("change", e => { if (e.target.name === "fav") { saveHuddle(n, { favorite: Number(e.target.value) }); audio.tap(); } });
     el.addEventListener("click", async e => {
+      const cb = e.target.closest("[data-card]"); if (cb) { cardDialog(Number(cb.dataset.card)); return; }
       if (!e.target.closest("[data-finish]")) return;
       saveHuddle(n, { completedAt: app.S.huddles[n]?.completedAt || new Date().toISOString() });
       audio.fanfare(); confetti(160); audio.voice("vo-huddle");
@@ -324,6 +329,19 @@ const huddle = {
     });
   }
 };
+/** Quiz + Scripture-card call to action on the huddle page. */
+function quizBanner(n) {
+  const q = app.quizzes.get(n), qd = app.S.huddles[n]?.quiz, open = cardUnlocked(app.S.huddles, n);
+  if (!q) return `<section class="card soft quiz-banner pending">${icon("quiz", "qb-ic")}<div><h2 class="h-card">Weekly quiz</h2>
+    <p>${app.quizzes.isStale(n) ? "This week's readings were just updated, so its quiz is being refreshed." : "This week's quiz and Scripture card arrive once its pages are final."}</p></div></section>`;
+  return `<section class="quiz-banner" aria-labelledby="qb-h">
+    <div class="qb-text"><p class="eyebrow">${qd?.completedAt ? `Best: ${qd.best} of ${q.questions.length}` : `${q.questions.length} questions · no timer`}</p>
+      <h2 id="qb-h" class="qb-title">${qd?.completedAt ? "Play the quiz again" : "Take the family quiz"}</h2>
+      <p>${open ? "Your Scripture card is unlocked." : "Finish it to unlock this week's Scripture card."}</p>
+      <div class="qb-actions"><a class="btn primary shine" href="#/quiz/${n}">${icon("quiz")} ${qd?.completedAt ? "Play again" : "Start quiz"}</a>
+      ${open ? `<button class="btn ghost" type="button" data-card="${n}">${icon("card")} Our card</button>` : ""}</div></div>
+    <div class="qb-card">${scard(n, { locked: !open })}</div></section>`;
+}
 function saveHuddle(n, patch) {
   app.store.update("huddles", hs => ({ ...hs, [n]: { ...(hs[n] || {}), ...patch, updatedAt: new Date().toISOString() } }));
 }

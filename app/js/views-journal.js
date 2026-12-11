@@ -1,13 +1,13 @@
 // Views part 3: SOAP journal (create, autosave, search, filter, export, print) and the
 // prayer & praise tracker. Both are private household data that never leave the device.
 
-import { app } from "./context.js?v=1";
-import { audio } from "./audio.js?v=1";
-import { confetti } from "./fx.js?v=1";
-import { $, $$, esc, icon, dialog, toast, confirmDialog, download, fmtDate } from "./ui.js?v=1";
-import { avatar, celebrateBadges } from "./views.js?v=1";
-import { uid } from "./storage.js?v=1";
-import { localDateKey } from "./progress.js?v=1";
+import { app } from "./context.js?v=2";
+import { audio } from "./audio.js?v=2";
+import { confetti } from "./fx.js?v=2";
+import { $, $$, esc, icon, dialog, toast, confirmDialog, download, fmtDate } from "./ui.js?v=2";
+import { avatar, celebrateBadges } from "./views.js?v=2";
+import { uid } from "./storage.js?v=2";
+import { localDateKey } from "./progress.js?v=2";
 
 // ---------------- SOAP journal ----------------
 const SOAP = [

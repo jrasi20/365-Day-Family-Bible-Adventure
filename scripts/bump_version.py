@@ -13,7 +13,7 @@ def main():
     sw = (APP / "sw.js").read_text(encoding="utf-8")
     current = int(re.search(r'const V = "\?v=(\d+)"', sw).group(1))
     new = current + 1
-    files = [APP / "index.html", APP / "sw.js", *sorted((APP / "js").glob("*.js"))]
+    files = [APP / "index.html", APP / "sw.js", *sorted((APP / "js").glob("*.js")), APP.parent / "tests" / "unit.html"]
     for f in files:
         s = f.read_text(encoding="utf-8")
         s2 = re.sub(r"\?v=\d+", f"?v={new}", s)

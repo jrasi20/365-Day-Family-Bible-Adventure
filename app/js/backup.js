@@ -1,7 +1,7 @@
 // backupService: versioned JSON export, validation, preview and merge/replace restore.
 // The access code (and its fingerprint) is never part of a backup.
 
-import { COLLECTIONS, SCHEMA_VERSION, migrate } from "./storage.js?v=1";
+import { COLLECTIONS, SCHEMA_VERSION, migrate } from "./storage.js?v=2";
 
 export const BACKUP_FORMAT = "family-bible-adventure-365-backup";
 

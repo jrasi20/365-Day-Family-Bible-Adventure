@@ -223,8 +223,8 @@ Changes must preserve all of the following:
 - [x] Implement badges and milestones with unit tests.
 - [x] Complete SOAP journal CRUD, search and IndexedDB migration.
 - [x] Complete prayer and praise CRUD, filters and IndexedDB migration.
-- [ ] Add 52 canonical week-aligned cooperative quizzes with explanations and no perfect-score gate.
-- [ ] Add weekly digital Scripture-card/bookmark rewards with accessible download-on-demand output.
+- [ ] Add 52 canonical week-aligned cooperative quizzes with explanations and no perfect-score gate. *(Engine done; Weeks 1–23 authored. Remaining weeks are written as each week is marked curated.)*
+- [x] Add weekly digital Scripture-card/bookmark rewards with accessible download-on-demand output.
 - [x] Implement versioned JSON backup and restore.
 - [x] Add printable progress and journal views.
 - [x] Build the Day 365 certificate preview and print export.
@@ -310,6 +310,14 @@ Make focused fixes and document remaining issues.
 ### Task F - Weekly huddle engine
 
 Derive huddles from canonical day/week data instead of hard-coded ranges. Add tests around week boundaries and Day 365.
+
+### Quiz alignment workflow (built)
+
+`data/quizzes.json` holds each curated week's quiz and its KJV (public-domain) memory verse. Every week is
+stamped with a fingerprint of its `day|title|scripture` lines. If print work changes a quizzed week, the app
+hides that quiz automatically and `py scripts/quizzes.py check` (run in CI) prints a warning naming the week;
+it never blocks a deploy. Re-review the questions, then `py scripts/quizzes.py stamp <week>`.
+Release gate: `py scripts/quizzes.py check --strict`.
 
 ### Task G - Weekly quiz engine
 

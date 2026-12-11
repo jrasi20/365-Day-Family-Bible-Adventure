@@ -12,12 +12,16 @@ export const BADGES = [
     test: c => c.prayers >= 1 },
   { key: "soap-explorer", title: "SOAP Explorer", desc: "Write your first SOAP journal entry", icon: "scroll", tier: "bronze",
     test: c => c.soap >= 1 },
+  { key: "quiz-explorer", title: "Quiz Explorer", desc: "Play your first weekly family quiz", icon: "quiz", tier: "bronze",
+    test: c => c.quizzesDone >= 1 },
   { key: "steady-steps", title: "Steady Steps", desc: "Reach a seven-day streak", icon: "flame", tier: "silver",
     test: c => c.longestStreak >= 7 },
   { key: "answered", title: "God Answers", desc: "Celebrate an answered prayer", icon: "sunrise", tier: "silver",
     test: c => c.answered >= 1 },
   { key: "faithful-month", title: "Faithful Month", desc: "Complete 30 days", icon: "moon", tier: "silver",
     test: c => c.count >= 30 },
+  { key: "card-collector", title: "Card Collector", desc: "Collect ten weekly Scripture cards", icon: "card", tier: "silver",
+    test: c => c.cards >= 10 },
   { key: "quarter-journey", title: "Quarter Journey", desc: "Complete 90 days", icon: "compass", tier: "gold",
     test: c => c.count >= 90 },
   { key: "ot-explorer", title: "Old Testament Explorer", desc: "Complete 120 Old Testament adventures", icon: "tablets", tier: "gold",
@@ -31,7 +35,7 @@ export const BADGES = [
 ];
 
 /** Build the evaluation context from plain data. */
-export function badgeContext({ completed, meta, huddles = {}, prayers = [], journal = [], longestStreak = 0 }) {
+export function badgeContext({ completed, meta, huddles = {}, prayers = [], journal = [], longestStreak = 0, quizzesDone = 0, cards = 0 }) {
   return {
     completed,
     count: completed.size,
@@ -42,7 +46,9 @@ export function badgeContext({ completed, meta, huddles = {}, prayers = [], jour
     prayers: prayers.length,
     answered: prayers.filter(p => p.status === "answered").length,
     soap: journal.filter(j => (j.observation || j.application || j.prayer || j.scriptureNote || "").trim()).length,
-    longestStreak
+    longestStreak,
+    quizzesDone,
+    cards
   };
 }
 

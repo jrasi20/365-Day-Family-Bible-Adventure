@@ -1,0 +1,1385 @@
+{
+  "about": "Weekly cooperative quizzes and Scripture-card verses. Options list the correct answer FIRST; the app shuffles them. 'source' fingerprints the week's day/title/scripture lines: if the print team changes a week, the quiz is hidden until it is reviewed and re-stamped with scripts/stamp_quizzes.py. Memory verses are King James Version (public domain).",
+  "weeks": [
+    {
+      "week": 1,
+      "source": "405e7ba5",
+      "memory": {
+        "ref": "Genesis 1:1",
+        "text": "In the beginning God created the heaven and the earth."
+      },
+      "questions": [
+        {
+          "day": 1,
+          "q": "What did God create on the very first day?",
+          "options": [
+            "Light",
+            "Fish and birds",
+            "The moon and stars"
+          ],
+          "explain": "God spoke, light appeared, and He separated the light from the darkness."
+        },
+        {
+          "day": 3,
+          "q": "In whose image did God make people?",
+          "options": [
+            "His own image",
+            "The angels' image",
+            "The animals' image"
+          ],
+          "explain": "Every person is made in God's image. That is why every person matters."
+        },
+        {
+          "day": 4,
+          "q": "What did God do on the seventh day?",
+          "options": [
+            "He rested and blessed the day",
+            "He made the oceans",
+            "He planted a garden"
+          ],
+          "explain": "God finished His work, rested, and made the seventh day special."
+        },
+        {
+          "day": 5,
+          "q": "What was the name of the garden God planted for the first people?",
+          "options": [
+            "Eden",
+            "Gethsemane",
+            "Babylon"
+          ],
+          "explain": "God placed Adam in the garden of Eden to work it and take care of it."
+        },
+        {
+          "day": 6,
+          "q": "Why did God make Eve?",
+          "options": [
+            "It was not good for Adam to be alone",
+            "Adam needed help naming the animals",
+            "Someone had to guard the gate"
+          ],
+          "explain": "God made people for relationship, with Him and with each other."
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "source": "d8c9be66",
+      "memory": {
+        "ref": "Genesis 9:13",
+        "text": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth."
+      },
+      "questions": [
+        {
+          "day": 8,
+          "q": "Who tempted Eve to disobey God?",
+          "options": [
+            "The serpent",
+            "A lion",
+            "An angel"
+          ],
+          "explain": "The serpent twisted God's words. Eve and Adam chose to disobey."
+        },
+        {
+          "day": 9,
+          "q": "Even after the first sin, what did God promise?",
+          "options": [
+            "A child of the woman would crush the serpent's head",
+            "People would never feel sad",
+            "Adam could stay in the garden"
+          ],
+          "explain": "Genesis 3 holds the first promise of a Rescuer who would defeat evil."
+        },
+        {
+          "day": 11,
+          "q": "Which man walked with God, and then God took him?",
+          "options": [
+            "Enoch",
+            "Lamech",
+            "Cain"
+          ],
+          "explain": "Enoch walked closely with God, and God took him away."
+        },
+        {
+          "day": 12,
+          "q": "What did God tell Noah to build?",
+          "options": [
+            "An ark",
+            "A tower",
+            "A temple"
+          ],
+          "explain": "Noah listened and built the ark just as God commanded."
+        },
+        {
+          "day": 14,
+          "q": "What sign did God give of His promise never to flood the whole earth again?",
+          "options": [
+            "A rainbow",
+            "A shooting star",
+            "A white dove"
+          ],
+          "explain": "The rainbow reminds us that God keeps His promises."
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "source": "3b1318a4",
+      "memory": {
+        "ref": "Genesis 15:6",
+        "text": "And he believed in the LORD; and he counted it to him for righteousness."
+      },
+      "questions": [
+        {
+          "day": 15,
+          "q": "Where did God tell Abram to go?",
+          "options": [
+            "To a land God would show him",
+            "Back to Egypt",
+            "Across the sea"
+          ],
+          "explain": "Abram did not know the way, but he trusted God and went."
+        },
+        {
+          "day": 16,
+          "q": "What did God tell Abram to count to picture his family's future?",
+          "options": [
+            "The stars",
+            "The sheep",
+            "The trees"
+          ],
+          "explain": "God promised descendants as many as the stars, and Abram believed."
+        },
+        {
+          "day": 17,
+          "q": "What new name did God give Abram?",
+          "options": [
+            "Abraham",
+            "Israel",
+            "Isaac"
+          ],
+          "explain": "Abraham means 'father of many.' God's promise was in his new name."
+        },
+        {
+          "day": 20,
+          "q": "Who was the long-awaited son born to Abraham and Sarah?",
+          "options": [
+            "Isaac",
+            "Ishmael",
+            "Jacob"
+          ],
+          "explain": "Isaac's name is linked to laughter. Sarah laughed for joy."
+        },
+        {
+          "day": 21,
+          "q": "On the mountain, what did God provide in Isaac's place?",
+          "options": [
+            "A ram caught in a bush",
+            "A golden calf",
+            "A white dove"
+          ],
+          "explain": "God provided. Abraham called the place 'The LORD Will Provide.'"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "source": "5c499876",
+      "memory": {
+        "ref": "Genesis 28:15",
+        "text": "And, behold, I am with thee, and will keep thee in all places whither thou goest."
+      },
+      "questions": [
+        {
+          "day": 22,
+          "q": "How did Abraham's servant know Rebekah was God's choice for Isaac?",
+          "options": [
+            "She offered water to him and his camels",
+            "She was the tallest",
+            "She sang him a song"
+          ],
+          "explain": "The servant prayed for a kind sign, and Rebekah answered his prayer."
+        },
+        {
+          "day": 23,
+          "q": "What did Esau trade away for a bowl of stew?",
+          "options": [
+            "His birthright",
+            "His coat",
+            "His bow and arrows"
+          ],
+          "explain": "Esau traded something precious for a quick meal."
+        },
+        {
+          "day": 25,
+          "q": "What did Jacob see in his dream at Bethel?",
+          "options": [
+            "A stairway reaching to heaven",
+            "A burning bush",
+            "Seven fat cows"
+          ],
+          "explain": "Angels went up and down, and God promised to be with Jacob."
+        },
+        {
+          "day": 26,
+          "q": "What new name did God give Jacob after he wrestled all night?",
+          "options": [
+            "Israel",
+            "Abraham",
+            "Joseph"
+          ],
+          "explain": "God named him Israel. The whole nation would carry that name."
+        },
+        {
+          "day": 27,
+          "q": "When Jacob and Esau met again, what did Esau do?",
+          "options": [
+            "He ran and hugged him",
+            "He chased him away",
+            "He took his sheep"
+          ],
+          "explain": "The brothers who had been angry were reunited with tears and a hug."
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "source": "de563485",
+      "memory": {
+        "ref": "Genesis 50:20",
+        "text": "But as for you, ye thought evil against me; but God meant it unto good."
+      },
+      "questions": [
+        {
+          "day": 29,
+          "q": "What special gift did Jacob give Joseph?",
+          "options": [
+            "A richly decorated robe",
+            "A golden ring",
+            "A shepherd's staff"
+          ],
+          "explain": "The robe showed Jacob's favoritism, and his brothers grew jealous."
+        },
+        {
+          "day": 30,
+          "q": "What did Joseph's jealous brothers do to him?",
+          "options": [
+            "Sold him to traders",
+            "Made him their leader",
+            "Sent him to school"
+          ],
+          "explain": "Joseph was taken to Egypt, but God had not forgotten him."
+        },
+        {
+          "day": 31,
+          "q": "In whose house did Joseph first serve in Egypt?",
+          "options": [
+            "Potiphar's",
+            "Pharaoh's",
+            "Laban's"
+          ],
+          "explain": "The Lord was with Joseph, even as a servant and later in prison."
+        },
+        {
+          "day": 33,
+          "q": "What did Pharaoh's dream about fat and thin cows mean?",
+          "options": [
+            "Seven years of plenty, then seven years of famine",
+            "A war was coming",
+            "The river would dry up forever"
+          ],
+          "explain": "God gave Joseph the meaning, and Egypt stored food to save many lives."
+        },
+        {
+          "day": 35,
+          "q": "When Joseph told his brothers who he was, what did he say?",
+          "options": [
+            "God sent me ahead of you to save lives",
+            "Now I will get revenge",
+            "You must all be my servants"
+          ],
+          "explain": "Joseph forgave and saw God's good plan through the hard years."
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "source": "2ce3ea57",
+      "memory": {
+        "ref": "Exodus 4:12",
+        "text": "Now therefore go, and I will be with thy mouth, and teach thee what thou shalt say."
+      },
+      "questions": [
+        {
+          "day": 36,
+          "q": "Who found baby Moses in the basket by the river?",
+          "options": [
+            "Pharaoh's daughter",
+            "A fisherman",
+            "Moses' brother Aaron"
+          ],
+          "explain": "She felt sorry for the baby, and Moses' own mother was able to nurse him."
+        },
+        {
+          "day": 37,
+          "q": "Where did Moses flee after leaving Egypt?",
+          "options": [
+            "Midian",
+            "Canaan",
+            "Babylon"
+          ],
+          "explain": "In Midian Moses became a shepherd for many years."
+        },
+        {
+          "day": 38,
+          "q": "What did Moses see on the mountain?",
+          "options": [
+            "A bush on fire that did not burn up",
+            "A golden calf",
+            "A pillar of salt"
+          ],
+          "explain": "God called to Moses from the burning bush and told him His name."
+        },
+        {
+          "day": 39,
+          "q": "What happened when Moses threw his staff on the ground?",
+          "options": [
+            "It became a snake",
+            "It grew leaves",
+            "It turned to gold"
+          ],
+          "explain": "God showed Moses that He would give power to what was in his hand."
+        },
+        {
+          "day": 39,
+          "q": "Who did God send to speak alongside Moses?",
+          "options": [
+            "His brother Aaron",
+            "Joshua",
+            "Jethro"
+          ],
+          "explain": "God gave Moses help for the job He called him to do."
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "source": "065ddc5c",
+      "memory": {
+        "ref": "Exodus 14:14",
+        "text": "The LORD shall fight for you, and ye shall hold your peace."
+      },
+      "questions": [
+        {
+          "day": 43,
+          "q": "What did Aaron's staff do in front of Pharaoh?",
+          "options": [
+            "It became a snake and swallowed the magicians' staffs",
+            "It caught fire",
+            "It broke in two"
+          ],
+          "explain": "God showed that His power is greater than anything in Egypt."
+        },
+        {
+          "day": 44,
+          "q": "Which of these was one of the plagues on Egypt?",
+          "options": [
+            "Frogs",
+            "Snow",
+            "Volcanoes"
+          ],
+          "explain": "Frogs covered the land, but Pharaoh's heart stayed hard."
+        },
+        {
+          "day": 45,
+          "q": "On the night of the first Passover, what went on the doorframes?",
+          "options": [
+            "The blood of a lamb",
+            "Olive oil",
+            "Flowers"
+          ],
+          "explain": "Homes marked by the lamb's blood were passed over and kept safe."
+        },
+        {
+          "day": 48,
+          "q": "What did Moses do before the sea parted?",
+          "options": [
+            "He stretched out his hand over the sea",
+            "He shouted at the water",
+            "He threw a rock in"
+          ],
+          "explain": "God sent a strong wind, and Israel walked through on dry ground."
+        },
+        {
+          "day": 49,
+          "q": "Who led the women with a tambourine in a song of praise?",
+          "options": [
+            "Miriam",
+            "Rebekah",
+            "Rahab"
+          ],
+          "explain": "Miriam sang, 'Sing to the LORD,' celebrating God's rescue."
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "source": "367aa4c1",
+      "memory": {
+        "ref": "Deuteronomy 8:3",
+        "text": "Man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live."
+      },
+      "questions": [
+        {
+          "day": 50,
+          "q": "How did the bitter water at Marah become sweet?",
+          "options": [
+            "Moses threw a piece of wood into it",
+            "They added honey",
+            "It rained all night"
+          ],
+          "explain": "God showed Moses the wood, and the water became good to drink."
+        },
+        {
+          "day": 51,
+          "q": "What was the bread from heaven called?",
+          "options": [
+            "Manna",
+            "Matzah",
+            "Quail"
+          ],
+          "explain": "Every morning God gave enough manna for that day."
+        },
+        {
+          "day": 52,
+          "q": "How did God give the people water at Horeb?",
+          "options": [
+            "Moses struck a rock",
+            "They dug a deep well",
+            "A river appeared overnight"
+          ],
+          "explain": "Even when the people complained, God provided."
+        },
+        {
+          "day": 53,
+          "q": "Who held up Moses' hands during the battle?",
+          "options": [
+            "Aaron and Hur",
+            "Joshua and Caleb",
+            "Miriam and Jethro"
+          ],
+          "explain": "Friends helped Moses keep going when he grew tired."
+        },
+        {
+          "day": 54,
+          "q": "What wise advice did Jethro give Moses?",
+          "options": [
+            "Share the work with trustworthy leaders",
+            "Go back to Egypt",
+            "Judge people only once a year"
+          ],
+          "explain": "Good leaders let others help carry the load."
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "source": "e2923978",
+      "memory": {
+        "ref": "Numbers 6:24-26",
+        "text": "The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace."
+      },
+      "questions": [
+        {
+          "day": 57,
+          "q": "What is the first of the Ten Commandments about?",
+          "options": [
+            "Having no other gods before the Lord",
+            "Honoring your parents",
+            "Not stealing"
+          ],
+          "explain": "Loving God first is the starting point for everything else."
+        },
+        {
+          "day": 58,
+          "q": "Which commandment comes with a promise of long life in the land?",
+          "options": [
+            "Honor your father and mother",
+            "Do not steal",
+            "Do not lie"
+          ],
+          "explain": "God cares about how families treat each other."
+        },
+        {
+          "day": 59,
+          "q": "What did God ask the people to build so He could live among them?",
+          "options": [
+            "A tabernacle",
+            "A palace",
+            "A city wall"
+          ],
+          "explain": "The tabernacle was a special tent where God's presence would dwell."
+        },
+        {
+          "day": 61,
+          "q": "Why did Moses tell the people to stop bringing gifts?",
+          "options": [
+            "They had brought more than enough",
+            "The gifts were the wrong color",
+            "The workers went home"
+          ],
+          "explain": "The people gave so generously that there was too much!"
+        },
+        {
+          "day": 62,
+          "q": "What filled the tabernacle when it was finished?",
+          "options": [
+            "The glory of the Lord",
+            "Smoke from a fire",
+            "Rain water"
+          ],
+          "explain": "A cloud covered the tent, and God's glory filled it."
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "source": "2bf435b5",
+      "memory": {
+        "ref": "Joshua 1:9",
+        "text": "Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest."
+      },
+      "questions": [
+        {
+          "day": 64,
+          "q": "How many spies did Moses send into Canaan?",
+          "options": [
+            "Twelve",
+            "Two",
+            "Seven"
+          ],
+          "explain": "One leader from each of the twelve tribes went to explore the land."
+        },
+        {
+          "day": 65,
+          "q": "Which two spies trusted that God would give them the land?",
+          "options": [
+            "Joshua and Caleb",
+            "Moses and Aaron",
+            "Gideon and Samson"
+          ],
+          "explain": "They said, 'Do not be afraid. The LORD is with us.'"
+        },
+        {
+          "day": 67,
+          "q": "What did God tell Joshua more than once?",
+          "options": [
+            "Be strong and courageous",
+            "Be quick and quiet",
+            "Build a big wall"
+          ],
+          "explain": "Joshua could be brave because God promised to be with him."
+        },
+        {
+          "day": 68,
+          "q": "How did Rahab mark her house so her family would be saved?",
+          "options": [
+            "A scarlet cord in the window",
+            "A lamp on the roof",
+            "A flag on the door"
+          ],
+          "explain": "Rahab chose to trust Israel's God, and her family was kept safe."
+        },
+        {
+          "day": 70,
+          "q": "What did Israel take from the Jordan River to remember God's help?",
+          "options": [
+            "Twelve stones",
+            "Twelve fish",
+            "A golden cup"
+          ],
+          "explain": "The stones helped children ask, 'What do these mean?'"
+        }
+      ]
+    },
+    {
+      "week": 11,
+      "source": "069b3835",
+      "memory": {
+        "ref": "Joshua 24:15",
+        "text": "But as for me and my house, we will serve the LORD."
+      },
+      "questions": [
+        {
+          "day": 71,
+          "q": "For how many days did Israel march around Jericho?",
+          "options": [
+            "Seven",
+            "Three",
+            "Forty"
+          ],
+          "explain": "On the seventh day they marched seven times, shouted, and the walls fell."
+        },
+        {
+          "day": 72,
+          "q": "What did Joshua say he and his household would do?",
+          "options": [
+            "Serve the Lord",
+            "Move back to Egypt",
+            "Build a tower"
+          ],
+          "explain": "Joshua invited every family to choose to follow God."
+        },
+        {
+          "day": 73,
+          "q": "Which prophet and judge led Israel with courage alongside Barak?",
+          "options": [
+            "Deborah",
+            "Ruth",
+            "Hannah"
+          ],
+          "explain": "Deborah trusted God's word and led bravely."
+        },
+        {
+          "day": 74,
+          "q": "How many men were in Gideon's small army?",
+          "options": [
+            "Three hundred",
+            "Three thousand",
+            "Thirty"
+          ],
+          "explain": "God used a small army so everyone would know the victory was His."
+        },
+        {
+          "day": 76,
+          "q": "What did Ruth promise Naomi?",
+          "options": [
+            "Where you go, I will go",
+            "I will go back to Moab",
+            "I will find you a new home"
+          ],
+          "explain": "Ruth showed loyal love and chose Naomi's God as her God."
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "source": "45653656",
+      "memory": {
+        "ref": "1 Samuel 3:10",
+        "text": "Speak; for thy servant heareth."
+      },
+      "questions": [
+        {
+          "day": 78,
+          "q": "What did Hannah pray for at the tabernacle?",
+          "options": [
+            "A son",
+            "Rain",
+            "Riches"
+          ],
+          "explain": "God answered Hannah's honest prayer, and Samuel was born."
+        },
+        {
+          "day": 79,
+          "q": "Who did young Samuel think was calling him at night?",
+          "options": [
+            "Eli",
+            "His mother",
+            "King Saul"
+          ],
+          "explain": "Eli helped Samuel learn to answer, 'Speak, for your servant is listening.'"
+        },
+        {
+          "day": 80,
+          "q": "What did the people of Israel ask Samuel for?",
+          "options": [
+            "A king",
+            "A new temple",
+            "More food"
+          ],
+          "explain": "They wanted to be like other nations, even though God was their King."
+        },
+        {
+          "day": 81,
+          "q": "Where was Saul hiding when he was chosen king?",
+          "options": [
+            "Among the baggage",
+            "In a cave",
+            "Up a tree"
+          ],
+          "explain": "Saul was tall but shy. They found him hiding among the supplies."
+        },
+        {
+          "day": 84,
+          "q": "What did Samuel say is better than sacrifice?",
+          "options": [
+            "Obeying God",
+            "Singing loudly",
+            "Giving gold"
+          ],
+          "explain": "God wants hearts that listen and obey."
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "source": "11ed5f43",
+      "memory": {
+        "ref": "1 Samuel 16:7",
+        "text": "For man looketh on the outward appearance, but the LORD looketh on the heart."
+      },
+      "questions": [
+        {
+          "day": 85,
+          "q": "When Samuel chose a new king, what did God say He looks at?",
+          "options": [
+            "The heart",
+            "How tall someone is",
+            "How strong someone is"
+          ],
+          "explain": "God chose David, the youngest shepherd, because He sees the heart."
+        },
+        {
+          "day": 87,
+          "q": "Who was the giant champion of the Philistines?",
+          "options": [
+            "Goliath",
+            "Pharaoh",
+            "Haman"
+          ],
+          "explain": "Goliath mocked God's people, and everyone was afraid of him."
+        },
+        {
+          "day": 88,
+          "q": "What did David take to face Goliath?",
+          "options": [
+            "His sling and five smooth stones",
+            "Saul's armor and sword",
+            "A bow and arrows"
+          ],
+          "explain": "David trusted that the battle belonged to the Lord."
+        },
+        {
+          "day": 89,
+          "q": "Who became David's loyal friend?",
+          "options": [
+            "Jonathan",
+            "Absalom",
+            "Samson"
+          ],
+          "explain": "Jonathan, King Saul's son, loved David as himself."
+        },
+        {
+          "day": 90,
+          "q": "What did David do when he found Saul in the cave?",
+          "options": [
+            "He spared Saul's life",
+            "He took Saul's crown",
+            "He ran to tell the army"
+          ],
+          "explain": "David chose to trust God's timing instead of taking revenge."
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "source": "5d1f491d",
+      "memory": {
+        "ref": "Psalm 51:10",
+        "text": "Create in me a clean heart, O God; and renew a right spirit within me."
+      },
+      "questions": [
+        {
+          "day": 92,
+          "q": "Which city did David capture and make his home?",
+          "options": [
+            "Jerusalem",
+            "Bethlehem",
+            "Jericho"
+          ],
+          "explain": "Jerusalem became known as the City of David."
+        },
+        {
+          "day": 93,
+          "q": "How did David celebrate when the ark came to Jerusalem?",
+          "options": [
+            "He danced before the Lord with all his might",
+            "He stayed silent",
+            "He hid inside"
+          ],
+          "explain": "David's joy in God was bigger than worrying what people thought."
+        },
+        {
+          "day": 94,
+          "q": "What did God promise David?",
+          "options": [
+            "His kingdom would last forever",
+            "He would never have trouble",
+            "He would live 900 years"
+          ],
+          "explain": "This promise points to Jesus, the forever King from David's family."
+        },
+        {
+          "day": 95,
+          "q": "Who was the son of Jonathan that David showed kindness to?",
+          "options": [
+            "Mephibosheth",
+            "Absalom",
+            "Solomon"
+          ],
+          "explain": "David kept his promise to Jonathan and welcomed his son to his table."
+        },
+        {
+          "day": 97,
+          "q": "Which prophet told David a story about a poor man's lamb?",
+          "options": [
+            "Nathan",
+            "Elijah",
+            "Samuel"
+          ],
+          "explain": "Nathan's story helped David see his sin, and David repented."
+        }
+      ]
+    },
+    {
+      "week": 15,
+      "source": "deff2d18",
+      "memory": {
+        "ref": "Psalm 23:1",
+        "text": "The LORD is my shepherd; I shall not want."
+      },
+      "questions": [
+        {
+          "day": 99,
+          "q": "In Psalm 23, what is the Lord called?",
+          "options": [
+            "My shepherd",
+            "My builder",
+            "My soldier"
+          ],
+          "explain": "A good shepherd leads, feeds and protects his sheep."
+        },
+        {
+          "day": 100,
+          "q": "Psalm 46 says God is our refuge and our what?",
+          "options": [
+            "Strength",
+            "Storm",
+            "Secret"
+          ],
+          "explain": "God is a safe place and a very present help in trouble."
+        },
+        {
+          "day": 101,
+          "q": "Psalm 42 compares longing for God to which thirsty animal?",
+          "options": [
+            "A deer",
+            "A camel",
+            "A lion"
+          ],
+          "explain": "As a deer longs for streams of water, our souls long for God."
+        },
+        {
+          "day": 102,
+          "q": "In Psalm 56, what does David do when he is afraid?",
+          "options": [
+            "He trusts in God",
+            "He runs away",
+            "He hides in silence"
+          ],
+          "explain": "Fear is real, and trust in God is stronger."
+        },
+        {
+          "day": 105,
+          "q": "Psalm 150 says who should praise the Lord?",
+          "options": [
+            "Everything that has breath",
+            "Only the priests",
+            "Only kings"
+          ],
+          "explain": "Everyone, with every instrument, can praise God!"
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "source": "4ebbf1ce",
+      "memory": {
+        "ref": "Proverbs 3:5-6",
+        "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths."
+      },
+      "questions": [
+        {
+          "day": 106,
+          "q": "What did Solomon ask God for?",
+          "options": [
+            "Wisdom to lead well",
+            "Great riches",
+            "A very long life"
+          ],
+          "explain": "God was pleased and gave Solomon wisdom, plus riches and honor too."
+        },
+        {
+          "day": 107,
+          "q": "How did Solomon discover the baby's real mother?",
+          "options": [
+            "The true mother wanted the baby to live",
+            "He asked the baby",
+            "He flipped a coin"
+          ],
+          "explain": "Her loving choice showed the truth, and everyone saw God's wisdom in Solomon."
+        },
+        {
+          "day": 108,
+          "q": "What did Solomon build for the Lord?",
+          "options": [
+            "The temple",
+            "The ark",
+            "The tabernacle"
+          ],
+          "explain": "The temple in Jerusalem was a house for worshiping God."
+        },
+        {
+          "day": 110,
+          "q": "Who traveled far to test Solomon with hard questions?",
+          "options": [
+            "The Queen of Sheba",
+            "Queen Esther",
+            "Pharaoh's daughter"
+          ],
+          "explain": "She was amazed by Solomon's wisdom and praised the Lord."
+        },
+        {
+          "day": 112,
+          "q": "Proverbs 3 says to trust in the Lord with all your what?",
+          "options": [
+            "Heart",
+            "Money",
+            "Muscles"
+          ],
+          "explain": "When we trust Him fully, God makes our paths straight."
+        }
+      ]
+    },
+    {
+      "week": 17,
+      "source": "1f88c779",
+      "memory": {
+        "ref": "2 Chronicles 20:15",
+        "text": "Be not afraid nor dismayed by reason of this great multitude; for the battle is not yours, but God's."
+      },
+      "questions": [
+        {
+          "day": 113,
+          "q": "Whose harsh answer caused the kingdom to split in two?",
+          "options": [
+            "Rehoboam's",
+            "Solomon's",
+            "David's"
+          ],
+          "explain": "Rehoboam ignored wise advice, and ten tribes left."
+        },
+        {
+          "day": 114,
+          "q": "What did Jeroboam set up so people would not go to Jerusalem to worship?",
+          "options": [
+            "Two golden calves",
+            "A statue of himself",
+            "A bronze snake"
+          ],
+          "explain": "False worship pulled the northern kingdom away from God."
+        },
+        {
+          "day": 116,
+          "q": "Which king of Judah sought the Lord and removed idols?",
+          "options": [
+            "Asa",
+            "Ahab",
+            "Jeroboam"
+          ],
+          "explain": "Asa called on God in trouble, and God gave him victory."
+        },
+        {
+          "day": 117,
+          "q": "When a huge army came, what did King Jehoshaphat do first?",
+          "options": [
+            "He sought the Lord and called a fast",
+            "He ran away",
+            "He paid the enemy"
+          ],
+          "explain": "He prayed, 'We do not know what to do, but our eyes are on You.'"
+        },
+        {
+          "day": 118,
+          "q": "Who did Jehoshaphat send out ahead of the army?",
+          "options": [
+            "Singers praising God",
+            "Archers",
+            "Horsemen"
+          ],
+          "explain": "As they sang praise, God won the battle."
+        }
+      ]
+    },
+    {
+      "week": 18,
+      "source": "cea0561b",
+      "memory": {
+        "ref": "1 Kings 19:12",
+        "text": "And after the fire a still small voice."
+      },
+      "questions": [
+        {
+          "day": 120,
+          "q": "What brought food to Elijah by the brook?",
+          "options": [
+            "Ravens",
+            "Doves",
+            "Eagles"
+          ],
+          "explain": "God fed Elijah bread and meat each morning and evening."
+        },
+        {
+          "day": 121,
+          "q": "What never ran out for the widow of Zarephath?",
+          "options": [
+            "Flour and oil",
+            "Milk and honey",
+            "Bread and fish"
+          ],
+          "explain": "She shared her last meal, and God kept providing."
+        },
+        {
+          "day": 123,
+          "q": "On Mount Carmel, how did God answer Elijah's prayer?",
+          "options": [
+            "Fire fell from heaven",
+            "A great wind blew",
+            "The ground shook"
+          ],
+          "explain": "The people cried, 'The LORD, He is God!'"
+        },
+        {
+          "day": 125,
+          "q": "How did God speak to Elijah on the mountain?",
+          "options": [
+            "In a gentle whisper",
+            "In the earthquake",
+            "In the fire"
+          ],
+          "explain": "God came close to tired Elijah with a quiet voice."
+        },
+        {
+          "day": 126,
+          "q": "What did Elijah throw over Elisha to call him?",
+          "options": [
+            "His cloak",
+            "A rope",
+            "A crown"
+          ],
+          "explain": "Elisha left his plowing and followed Elijah."
+        }
+      ]
+    },
+    {
+      "week": 19,
+      "source": "b78d3091",
+      "memory": {
+        "ref": "2 Kings 6:16",
+        "text": "Fear not: for they that be with us are more than they that be with them."
+      },
+      "questions": [
+        {
+          "day": 127,
+          "q": "What did Elisha strike the Jordan River with to part it?",
+          "options": [
+            "Elijah's cloak",
+            "A staff",
+            "A sword"
+          ],
+          "explain": "God was with Elisha just as He had been with Elijah."
+        },
+        {
+          "day": 128,
+          "q": "What kept flowing until every borrowed jar was full?",
+          "options": [
+            "Oil",
+            "Water",
+            "Honey"
+          ],
+          "explain": "God provided enough for the widow to pay her debts and live."
+        },
+        {
+          "day": 129,
+          "q": "What did a kind woman and her husband make for Elisha?",
+          "options": [
+            "A small room on the roof",
+            "A new coat",
+            "A boat"
+          ],
+          "explain": "Her hospitality was a gift, and God blessed her with a son."
+        },
+        {
+          "day": 131,
+          "q": "How many times did Naaman wash in the Jordan River?",
+          "options": [
+            "Seven",
+            "Three",
+            "Twelve"
+          ],
+          "explain": "When Naaman humbly obeyed, he was healed."
+        },
+        {
+          "day": 133,
+          "q": "When God opened the servant's eyes, what did he see?",
+          "options": [
+            "Horses and chariots of fire",
+            "A rainbow",
+            "A city of gold"
+          ],
+          "explain": "God's army was all around them. They were not alone."
+        }
+      ]
+    },
+    {
+      "week": 20,
+      "source": "d726c5ca",
+      "memory": {
+        "ref": "Isaiah 40:31",
+        "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
+      },
+      "questions": [
+        {
+          "day": 134,
+          "q": "In Isaiah's vision, what did the seraphim call out?",
+          "options": [
+            "Holy, holy, holy",
+            "Glory to the king",
+            "Peace on earth"
+          ],
+          "explain": "Isaiah saw how holy and great God is."
+        },
+        {
+          "day": 134,
+          "q": "When God asked, 'Whom shall I send?' what did Isaiah answer?",
+          "options": [
+            "Here am I; send me",
+            "Please send someone else",
+            "I am too young"
+          ],
+          "explain": "God cleansed Isaiah and he was ready to go."
+        },
+        {
+          "day": 135,
+          "q": "What name in Isaiah 7 means 'God with us'?",
+          "options": [
+            "Immanuel",
+            "Elijah",
+            "Emmaus"
+          ],
+          "explain": "Matthew later shows this promise came true in Jesus."
+        },
+        {
+          "day": 136,
+          "q": "Isaiah 9 says the promised child will be called Wonderful Counselor and what?",
+          "options": [
+            "Prince of Peace",
+            "King of Egypt",
+            "Captain of the Guard"
+          ],
+          "explain": "This child would bring light to people walking in darkness."
+        },
+        {
+          "day": 138,
+          "q": "Isaiah 40 says those who hope in the Lord will soar like what?",
+          "options": [
+            "Eagles",
+            "Sparrows",
+            "Kites"
+          ],
+          "explain": "God gives strength to the tired and weak."
+        }
+      ]
+    },
+    {
+      "week": 21,
+      "source": "b5f15a03",
+      "memory": {
+        "ref": "Lamentations 3:22-23",
+        "text": "It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness."
+      },
+      "questions": [
+        {
+          "day": 141,
+          "q": "What did Jeremiah say when God first called him?",
+          "options": [
+            "I am too young",
+            "I am too old",
+            "I am too busy"
+          ],
+          "explain": "God said, 'Do not be afraid, for I am with you.'"
+        },
+        {
+          "day": 143,
+          "q": "What did God show Jeremiah at the potter's house?",
+          "options": [
+            "A potter reshaping clay",
+            "A broken lamp",
+            "A burning bush"
+          ],
+          "explain": "Like clay in a potter's hands, God's people are in His hands."
+        },
+        {
+          "day": 145,
+          "q": "What did God tell the exiles to seek and pray for?",
+          "options": [
+            "The good of the city where they lived",
+            "Only for themselves",
+            "A quick way home"
+          ],
+          "explain": "Even far from home, they could be a blessing."
+        },
+        {
+          "day": 146,
+          "q": "In the new covenant, where will God write His law?",
+          "options": [
+            "On His people's hearts",
+            "On stone tablets",
+            "On the city gates"
+          ],
+          "explain": "God promised to change hearts from the inside."
+        },
+        {
+          "day": 147,
+          "q": "Lamentations 3 says God's mercies are new when?",
+          "options": [
+            "Every morning",
+            "Once a year",
+            "Only on holidays"
+          ],
+          "explain": "Great is God's faithfulness, every single day."
+        }
+      ]
+    },
+    {
+      "week": 22,
+      "source": "38ed0b8d",
+      "memory": {
+        "ref": "Daniel 6:22",
+        "text": "My God hath sent his angel, and hath shut the lions' mouths."
+      },
+      "questions": [
+        {
+          "day": 148,
+          "q": "What did Daniel and his friends ask to eat instead of the king's food?",
+          "options": [
+            "Vegetables and water",
+            "Only bread",
+            "Nothing at all"
+          ],
+          "explain": "After ten days they looked healthier than everyone else."
+        },
+        {
+          "day": 149,
+          "q": "Who revealed the king's mysterious dream to Daniel?",
+          "options": [
+            "God",
+            "The king's magicians",
+            "A traveling stranger"
+          ],
+          "explain": "Daniel said there is a God in heaven who reveals mysteries."
+        },
+        {
+          "day": 151,
+          "q": "How many men did the king see walking in the fiery furnace?",
+          "options": [
+            "Four",
+            "Three",
+            "Seven"
+          ],
+          "explain": "God was with Shadrach, Meshach and Abednego in the fire."
+        },
+        {
+          "day": 152,
+          "q": "For which king did Daniel read the writing on the wall?",
+          "options": [
+            "Belshazzar",
+            "Darius",
+            "David"
+          ],
+          "explain": "The message warned that his kingdom was coming to an end."
+        },
+        {
+          "day": 154,
+          "q": "Why did the lions not hurt Daniel?",
+          "options": [
+            "God sent His angel and shut their mouths",
+            "The lions were asleep",
+            "Daniel fed them first"
+          ],
+          "explain": "Daniel trusted God, and God kept him safe."
+        }
+      ]
+    },
+    {
+      "week": 23,
+      "source": "2d7ec652",
+      "memory": {
+        "ref": "Esther 4:14",
+        "text": "And who knoweth whether thou art come to the kingdom for such a time as this?"
+      },
+      "questions": [
+        {
+          "day": 155,
+          "q": "Who raised Esther?",
+          "options": [
+            "Her cousin Mordecai",
+            "Naomi",
+            "King Xerxes"
+          ],
+          "explain": "Mordecai cared for Esther like a daughter."
+        },
+        {
+          "day": 156,
+          "q": "What plot did Mordecai uncover?",
+          "options": [
+            "Two officials planning to harm the king",
+            "A plan to steal treasure",
+            "A fire in the palace"
+          ],
+          "explain": "Mordecai's good deed was written down and remembered later."
+        },
+        {
+          "day": 157,
+          "q": "Who planned to destroy the Jewish people?",
+          "options": [
+            "Haman",
+            "Mordecai",
+            "Nehemiah"
+          ],
+          "explain": "Haman was proud and angry, but God was at work."
+        },
+        {
+          "day": 158,
+          "q": "Before going to the king, what did Esther ask her people to do?",
+          "options": [
+            "Fast for her",
+            "Bring her gifts",
+            "Leave the city"
+          ],
+          "explain": "Esther prepared with fasting, then bravely went to the king."
+        },
+        {
+          "day": 161,
+          "q": "Which celebration remembers the rescue in the book of Esther?",
+          "options": [
+            "Purim",
+            "Passover",
+            "Pentecost"
+          ],
+          "explain": "Purim is a joyful feast remembering how God's people were saved."
+        }
+      ]
+    }
+  ]
+}

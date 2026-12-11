@@ -28,13 +28,14 @@ jobs:
       - name: Validate the canonical 365-day plan
         run: |
           python scripts/validate_year_plan.py
+          python scripts/quizzes.py check
           python -m unittest discover tests
       - name: Build static artifact
         shell: bash
         run: |
           mkdir -p dist/data
           cp -R app/. dist/
-          cp data/year-plan.json data/weeks.json dist/data/
+          cp data/year-plan.json data/weeks.json data/quizzes.json dist/data/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

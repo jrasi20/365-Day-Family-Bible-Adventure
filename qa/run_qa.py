@@ -136,6 +136,36 @@ def journey_test(browser, base):
     page.click("[data-complete]"); page.wait_for_timeout(1500); dismiss_dialogs(page)
     check(page.inner_text("#star-pill b") == "1", "re-completing a day never adds a second star")
 
+    # weekly quiz -> Scripture card
+    page.evaluate("location.hash = '#/quiz/1'"); page.wait_for_selector("[data-start]")
+    page.click("[data-start]")
+    for i in range(5):
+        page.wait_for_selector(".q-opt")
+        check("turn" in page.inner_text(".quiz-top"), f"quiz question {i + 1} shows whose turn it is") if i == 0 else None
+        page.locator(".q-opt").first.click()
+        page.wait_for_selector(".fb")
+        page.click("[data-next]")
+    page.wait_for_selector(".score-orb")
+    check(page.locator(".card-reveal .scard").count() == 1, "finishing the quiz reveals the Week 1 Scripture card")
+    page.wait_for_selector(".badge-reveal", timeout=5000)
+    check("Quiz Explorer" in page.inner_text(".badge-reveal"), "Quiz Explorer badge is awarded")
+    dismiss_dialogs(page)
+    page.click("[data-card]"); page.wait_for_selector(".card-img", timeout=8000)
+    check("In the beginning God created" in (page.get_attribute(".card-img", "alt") or ""), "card preview has the verse as alt text")
+    with page.expect_download() as dl:
+        page.click('[data-save="card"]')
+    cpath = OUT / "card-week-01.png"; dl.value.save_as(cpath)
+    check(cpath.stat().st_size > 50_000 and cpath.read_bytes()[:4] == b"\x89PNG", "Scripture card downloads as a PNG")
+    with page.expect_download() as dl:
+        page.click('[data-save="bookmark"]')
+    dl.value.save_as(OUT / "bookmark-week-01.png")
+    page.screenshot(path=str(OUT / "card-dialog.png"))
+    dismiss_dialogs(page)
+    page.evaluate("location.hash = '#/cards'"); page.wait_for_selector(".card-grid")
+    check(page.locator('a.card-slot[data-w="1"]').count() == 1, "Week 1 card is in the collection")
+    page.evaluate("location.hash = '#/quiz/40'"); page.wait_for_selector(".quiz-soon")
+    check(page.locator("[data-start]").count() == 0, "uncurated week shows 'quiz on its way' instead of questions")
+
     # huddle + story order game
     page.evaluate("location.hash = '#/week/1'"); page.wait_for_selector("#order-game")
     titles = [d["title"] for d in plan[:7]]
@@ -216,7 +246,7 @@ def journey_test(browser, base):
 
 SIZES = [("phone-se", 360, 640, True), ("phone", 390, 844, True), ("phone-land", 844, 390, True), ("tablet", 768, 1024, True),
          ("tablet-land", 1024, 768, True), ("laptop", 1280, 800, False), ("desktop", 1920, 1080, False)]
-ROUTES = ["#/", "#/journey", "#/day/1", "#/day/1@2", "#/day/1@5", "#/week/1", "#/journal", "#/prayers", "#/badges", "#/certificate", "#/settings", "#/family", "#/week/53"]
+ROUTES = ["#/", "#/journey", "#/quiz/1", "#/cards", "#/day/1", "#/day/1@2", "#/day/1@5", "#/week/1", "#/journal", "#/prayers", "#/badges", "#/certificate", "#/settings", "#/family", "#/week/53"]
 
 
 def layout_sweep(browser, base):

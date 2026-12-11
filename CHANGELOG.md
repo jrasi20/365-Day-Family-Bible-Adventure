@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-11 · Weekly quizzes, Scripture cards, glossy dashboard (Claude)
+
+- **Weekly family quiz** (`#/quiz/N`): cooperative, no timer, pass-the-device turns, instant gentle
+  explanations, saved best score, never gates progress. 115 questions for curated Weeks 1–23 in `data/quizzes.json`.
+- **Alignment guard**: each quiz is fingerprinted to its canonical week (`scripts/quizzes.py`, same FNV-1a hash in
+  `app/js/quiz.js`). A changed week hides its quiz until re-reviewed; CI warns, `--strict` is the release gate.
+- **Scripture cards** (`#/cards`): one KJV memory-verse card per week, unlocked by finishing that week's quiz or
+  huddle. Cards and bookmarks are drawn on demand as PNGs (1080×1350 card, 600×1800 bookmark) with alt text.
+- **New badges**: Quiz Explorer, Card Collector (15 total).
+- **Dashboard redesign**: cinematic hero portal with Day plate and light sheen, year ring split into the four
+  realms, jewel stat gems, glowing week trail (days + quiz + huddle), glossy "this week" board, app-icon tiles.
+- Quiz and card checks added to unit tests, Python tests and the Playwright journey; `qa/showcase.py` renders
+  full-page review screenshots with realistic progress.
+
 ## 2026-12-10 · Interactive companion v1 (Claude)
 
 Continued from Codex's foundation (commits bac3083–6bc49e7). The single-file prototype (`app/app.js`,

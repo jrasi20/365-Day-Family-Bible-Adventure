@@ -1,15 +1,15 @@
 // Views part 4: badges, certificate, family profiles and settings (backup/restore, install, reset).
 
-import { app } from "./context.js?v=1";
-import { audio } from "./audio.js?v=1";
-import { confetti, fireworks } from "./fx.js?v=1";
-import { $, $$, esc, icon, dialog, toast, confirmDialog, download, fmtDate } from "./ui.js?v=1";
-import { avatar, AVATARS, COLORS, AGES } from "./views.js?v=1";
-import { BADGES } from "./badges.js?v=1";
-import { buildBackup, backupFileName, readBackup, mergeStates, summarize } from "./backup.js?v=1";
-import { printView } from "./views-journal.js?v=1";
-import { uid } from "./storage.js?v=1";
-import { localDateKey } from "./progress.js?v=1";
+import { app } from "./context.js?v=2";
+import { audio } from "./audio.js?v=2";
+import { confetti, fireworks } from "./fx.js?v=2";
+import { $, $$, esc, icon, dialog, toast, confirmDialog, download, fmtDate } from "./ui.js?v=2";
+import { avatar, AVATARS, COLORS, AGES } from "./views.js?v=2";
+import { BADGES } from "./badges.js?v=2";
+import { buildBackup, backupFileName, readBackup, mergeStates, summarize } from "./backup.js?v=2";
+import { printView } from "./views-journal.js?v=2";
+import { uid } from "./storage.js?v=2";
+import { localDateKey } from "./progress.js?v=2";
 
 /** A badge medallion: Jane's badge art if present, otherwise the painted CSS medal. */
 export function medal(b, earned = true, size = "") {

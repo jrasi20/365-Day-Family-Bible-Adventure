@@ -1,11 +1,14 @@
 // Shared application context: one place that joins content (repo), saved data (store) and the rules.
 // Views read through these helpers instead of poking at storage directly.
 
-import { completedSet, computeStreaks, localDateKey, markComplete } from "./progress.js?v=1";
-import { badgeContext, evaluate, nextGoal } from "./badges.js?v=1";
+import { completedSet, computeStreaks, localDateKey, markComplete } from "./progress.js?v=2";
+import { badgeContext, evaluate, nextGoal } from "./badges.js?v=2";
+
+import { emptyQuizRepo, cardsEarned } from "./quiz.js?v=2";
 
 export const app = {
   repo: null,
+  quizzes: emptyQuizRepo,
   store: null,
   get S() { return this.store.state; },
   get settings() { return this.store.state.household.settings; },
@@ -14,7 +17,8 @@ export const app = {
   streaks() { return computeStreaks(this.S.progress, { grace: this.settings.streakGrace }); },
   badgeCtx() {
     return badgeContext({ completed: this.completed(), meta: this.meta(), huddles: this.S.huddles, prayers: this.S.prayers,
-      journal: this.S.journal, longestStreak: this.streaks().longest });
+      journal: this.S.journal, longestStreak: this.streaks().longest,
+      quizzesDone: Object.values(this.S.huddles).filter(h => h?.quiz?.completedAt).length, cards: cardsEarned(this.S.huddles, this.quizzes).length });
   },
   nextGoal() { return nextGoal(this.badgeCtx(), this.S.badges); },
   /** award any newly earned badges; returns them so the caller can celebrate */
