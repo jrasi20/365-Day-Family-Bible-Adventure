@@ -1393,6 +1393,48 @@ CURATED_COPY = {
         "God of truth and joy, make Your word understandable, welcome questions and emotion, and lead us toward generous, shared celebration.",
         "Why is explanation essential, and how does sharing with people who lack food complete the community's response?",
     ),
+    169: (
+        "Why does Amos warn that the day people expect, reject worship music, and demand justice and righteousness like an ever-flowing stream?",
+        "Make a WORSHIP-AND-JUSTICE audit: song we sing, value we claim, person affected, unfair pattern, repair step, accountability partner.",
+        "God of justice, align our worship with fair treatment, expose comfortable hypocrisy, and guide repair led by the needs and voices of affected people.",
+        "How can worship become noise when our daily choices protect unfairness or ignore people who are harmed?",
+    ),
+    170: (
+        "How does Micah move from escalating religious offerings to God's clear call to do justice, love mercy, and walk humbly?",
+        "Build a THREE-STEP PATH: JUSTICE—make something fair; MERCY—offer loyal kindness; HUMILITY—listen, learn, and share power.",
+        "God of covenant love, make our faith practical through fair action, durable mercy, teachability, and humility about our own power.",
+        "Why are impressive religious gestures never a substitute for just, merciful, humble relationships?",
+    ),
+    171: (
+        "How do Jonah's flight, the violent storm, the sailors' questions and prayers, Jonah's admission, and the great fish reveal resistance, consequence, and mercy?",
+        "Do not imitate danger; make a RESPONSIBILITY COMPASS: call avoided, people affected, truth to admit, safe repair, help to receive, next obedience.",
+        "Pursuing God, meet us when we run, protect people affected by our choices, and lead confession toward safe responsibility and repair.",
+        "How can admitting responsibility help others without turning self-punishment or reckless danger into a solution?",
+    ),
+    172: (
+        "How do God's renewed call, Jonah's warning, citywide response, changed behavior, and God's relenting show that judgment is meant to awaken repentance?",
+        "Create a TURNAROUND MAP: hear truth, name harm, stop the pattern, repair what can be repaired, accept accountability, practice change.",
+        "Merciful God, give people and communities courage to face harm honestly, change direction, repair damage, and receive mercy without entitlement.",
+        "What evidence shows that repentance is more than feeling afraid or saying sorry?",
+    ),
+    173: (
+        "How do Jonah's anger at mercy, God's questions, the plant, worm, scorching wind, and concern for Nineveh's people and animals expose narrow compassion?",
+        "Make a COMPASSION EXPANDER: person I avoid, harm that must be named, shared humanity, safe boundary, good I can seek, justice I can support.",
+        "Compassionate God, confront our prejudice, keep mercy joined to truth and accountability, and enlarge our concern for people and creation.",
+        "How can we seek an opponent's good without excusing wrongdoing, abandoning boundaries, or denying the need for justice?",
+    ),
+    174: (
+        "How does Habakkuk name agricultural collapse without denial, yet choose joy in God and describe strength for difficult terrain?",
+        "Design a RESILIENT JOY pack: loss to name, practical need, person to contact, truth about God, small gratitude, next sure-footed step.",
+        "God our strength, receive honest lament, provide practical help, and grow resilient joy that faces scarcity without pretending it away.",
+        "Why is faithful joy compatible with grief, economic hardship, practical help, and urgent action?",
+    ),
+    175: (
+        "How do God's presence, removal of judgment, rejoicing love, quieting care, gathering of the vulnerable, and restoration of shame form communal hope?",
+        "Compose a BELONGING SONG with lines for presence, safety, quiet care, gathered outsiders, restored dignity, and shared celebration.",
+        "Rejoicing God, draw near to fearful people, gather those pushed aside, restore dignity, and make our communities places of safe belonging.",
+        "What would change if celebration centered people who are often excluded rather than treating them as an afterthought?",
+    ),
 }
 
 

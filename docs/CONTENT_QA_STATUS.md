@@ -36,7 +36,8 @@ This document tells print and interactive contributors which canonical weeks hav
 | 22 | Daniel in Exile | Curated | Artwork approved | Safe for finished experience and quiz |
 | 23 | Esther for Such a Time | Curated | Artwork approved | Safe for finished experience and quiz |
 | 24 | Returning and Rebuilding | Curated | Artwork approved | Safe for finished experience and quiz |
-| 25–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
+| 25 | Voices of the Prophets | Curated | Artwork approved | Safe for finished experience and quiz |
+| 26–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
 | 53 | Day 365 finale | Generated draft | Not started | Engineering/layout only until curated |
 
 ## Editorial gate for each new week
