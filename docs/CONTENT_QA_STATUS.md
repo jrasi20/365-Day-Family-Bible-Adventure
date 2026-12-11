@@ -23,7 +23,8 @@ This document tells print and interactive contributors which canonical weeks hav
 | 9 | Covenant and Worship | Curated | Artwork approved | Safe for finished experience and quiz |
 | 10 | Courage to Enter | Curated | Artwork approved | Safe for finished experience and quiz |
 | 11 | Courage, Choices, and Kindness | Curated | Artwork approved | Safe for finished experience and quiz |
-| 12–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
+| 12 | Listening, Leadership, and Obedience | Curated | Artwork approved | Safe for finished experience and quiz |
+| 13–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
 | 53 | Day 365 finale | Generated draft | Not started | Engineering/layout only until curated |
 
 ## Editorial gate for each new week

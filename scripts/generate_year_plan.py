@@ -847,6 +847,48 @@ CURATED_COPY = {
         "Kind God, help us notice vulnerable people and offer practical care that protects dignity.",
         "How can our family make safety, welcome, and provision easier to access for someone new or overlooked?",
     ),
+    78: (
+        "How does Hannah bring deep grief honestly to God, remain dignified when misunderstood, and leave with renewed hope before circumstances change?",
+        "Hold a one-minute prayer circle; each person may speak one honest sentence, sit silently, or pass without pressure.",
+        "Listening God, receive our honest grief, protect our dignity, and give hope while we wait.",
+        "How can our family make room for honest prayer without rushing, judging, or promising easy answers?",
+    ),
+    79: (
+        "How do Samuel's attentive response and Eli's guidance help him recognize God's call and speak a difficult message faithfully?",
+        "Practice three rounds of quiet listening, then thank a trusted mentor who helps you recognize wisdom and truth.",
+        "Speaking God, make us attentive, teachable, and faithful with both comforting and difficult truth.",
+        "Who helps us listen wisely, test what we hear, and respond with integrity?",
+    ),
+    80: (
+        "Why does Israel demand a king like other nations even after Samuel explains the costs and dangers of concentrated power?",
+        "Make a WANT, WARNING, and WISE RESPONSE chart for one choice your family is considering.",
+        "True King, free us from copying others without wisdom and teach us to consider consequences before deciding.",
+        "When can wanting what everyone else has keep us from hearing wise warnings?",
+    ),
+    81: (
+        "What do Saul hiding among the supplies, the public selection, and the people's mixed reactions reveal about insecurity and leadership?",
+        "Hide a paper crown in a bag, find it, and name one quiet strength that can grow through faithful practice.",
+        "God who sees us, meet insecurity with humility, courage, and willingness to grow in responsibility.",
+        "How can we support a hesitant leader without pretending that calling removes the need for character and growth?",
+    ),
+    82: (
+        "How do pressure, fear, scattering people, and impatience lead Saul to seize control instead of waiting for Samuel?",
+        "Use a two-minute timer before a low-stakes decision; name what patient waiting protects.",
+        "Patient God, slow our fear-driven choices and help us obey when waiting feels costly.",
+        "Which pressures tempt our family to rush, control, or ignore wise instructions?",
+    ),
+    83: (
+        "How do Jonathan and his armor-bearer combine trust, companionship, observation, and a careful signal before acting?",
+        "Choose a safe challenge, invite a trusted partner, and make a simple plan with a stop signal before beginning.",
+        "Courageous God, keep bravery from becoming recklessness and give us faithful partners and wise plans.",
+        "What is the difference between courageous faith and taking an unsafe risk?",
+    ),
+    84: (
+        "How do Saul's partial obedience, excuses, blame, and concern for appearance reveal a heart resisting honest accountability?",
+        "Finish one instruction completely, then practice saying, 'I was responsible; I will repair what I can.'",
+        "Truthful God, expose our excuses and form wholehearted obedience, honest confession, and repair.",
+        "Where might we be calling partial obedience 'good enough' because full honesty feels uncomfortable?",
+    ),
 }
 
 
