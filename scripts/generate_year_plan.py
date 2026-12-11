@@ -1183,6 +1183,48 @@ CURATED_COPY = {
         "God of peace, open our eyes beyond fear, restrain revenge, protect people in danger, and guide courageous de-escalation with wise boundaries.",
         "How can mercy interrupt hostility without pretending danger is harmless or abandoning appropriate protection?",
     ),
+    134: (
+        "How do the radiant throne, repeated 'holy,' Isaiah's confession, cleansing, and God's call move him from awe to honest readiness?",
+        "Create an AWE-TO-ACTION window with four panes: SEE God's greatness, TELL the truth, RECEIVE grace, RESPOND faithfully.",
+        "Holy God, awaken wonder without terror, lead us into honest confession, assure us of grace, and make us ready to serve.",
+        "Why should a vision of God's holiness produce humility and willing service rather than pride or shame?",
+    ),
+    135: (
+        "How does God offer frightened King Ahaz a sign of His presence while Ahaz hides resistance behind religious-sounding words?",
+        "Make an IMMANUEL reminder card: FEAR I can name, PRESENCE I can remember, WISE HELP I can receive, NEXT STEP I can take.",
+        "God with us, uncover false excuses, meet us in fear, and help us receive trustworthy guidance and take faithful action.",
+        "How can humble-sounding words sometimes hide our refusal to trust, ask for help, or face a decision?",
+    ),
+    136: (
+        "How do deep darkness, dawning light, broken oppression, a promised child, and a kingdom of justice and peace create durable hope?",
+        "Build a LIGHT-IN-DARKNESS lantern from paper; write one burden to name, one just action to take, and one promise to remember.",
+        "Prince of Peace, shine in places of fear and oppression, guide just action, and make our hope active, patient, and truthful.",
+        "What is the difference between hope that ignores darkness and hope that brings light into it?",
+    ),
+    137: (
+        "How do the shoot from Jesse, Spirit-given wisdom, justice for people with little power, and reconciled creation redefine strong leadership?",
+        "Design a PEACEABLE KINGDOM mosaic with tiles labeled wisdom, understanding, counsel, courage, knowledge, justice, and peace.",
+        "Righteous King, give leaders wisdom, defend people with little power, restrain harm, and grow peace rooted in justice.",
+        "Why is peace more than quiet, and how does fair protection help genuine peace grow?",
+    ),
+    138: (
+        "How does the everlasting Creator's unfailing strength answer people who feel unseen, exhausted, or unable to continue?",
+        "Make an ENERGY AND HOPE gauge: what drains me, what restores me, who can help, what can wait, and today's next step.",
+        "Everlasting God, see the weary, renew strength in Your timing, and guide us toward rest, support, patience, and faithful movement.",
+        "How can waiting on God include rest, medical care, shared burdens, and patient action rather than passive denial?",
+    ),
+    139: (
+        "How do the Servant's rejection, undeserved suffering, sin-bearing, vindication, and promised fruit reveal costly rescue in Christian reading?",
+        "Create a RESCUE-NOT-ABUSE card: Jesus bears sin; victims may seek safety; suffering is never permission for abuse; love confronts harm.",
+        "Suffering Servant, thank You for costly love; protect people from harm, bring truth and justice, and help us receive grace without glorifying abuse.",
+        "Why must Jesus' willing sacrifice never be used to pressure someone to remain in abuse or accept preventable harm?",
+    ),
+    140: (
+        "How do the Spirit's anointing, good news for the poor, binding of broken hearts, liberty, comfort, and rebuilding join proclamation with restoration?",
+        "Make a GOOD-NEWS MAP: listen to a community need, ask permission, partner with local helpers, choose one useful action, follow up.",
+        "Spirit of the Lord, make good news visible through humble listening, freedom, comfort, repair, and long-term partnership.",
+        "How can we serve with people rather than treating them as projects or assuming we know what they need?",
+    ),
 }
 
 

@@ -75,10 +75,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-19-family-devotional-combined.png`
 - `pages/week-19-days-127-130.png`
 - `pages/week-19-days-131-133.png`
+- `pages/week-20-family-devotional-combined.png`
+- `pages/week-20-days-134-137.png`
+- `pages/week-20-days-138-140.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–19 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–20 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -89,6 +92,8 @@ Week 17 rotates again into narrative maps, forked roads, civic architecture, wat
 Week 18 uses nature-led storytelling: running water, ravens, food vessels, restorative-care objects, storm and fire at a safe distance, sheltered rest, a quiet cave, farmland, and a calling bridge. The emotional-care content explicitly permits professional support and avoids shaming exhaustion or grief.
 
 Week 19 blends limited biblical narrative figures with object-led teaching: parted water, a legacy mantle, support jars, room architecture, lantern care plan, humility steps, responsible tools, and a peace table. It avoids graphic suffering and frames healing, grief, debt, hospitality, and conflict with dignity and practical safeguards.
+
+Week 20 uses a prophetic stained-glass and mosaic system rather than lifestyle scenes. Its treatment of Isaiah 53 explicitly distinguishes Jesus' costly rescue from permission for abuse, while the weekly activities integrate rest, medical care, justice, community partnership, and safe support.
 
 The earlier one-day-per-page Week 1 images, separate devotional, separate huddle and existing Etsy gallery images are retained only as legacy prototypes. They must not be assembled into the 190-page production PDF or used to advertise the new page count. The Etsy gallery will be regenerated after the condensed print system is approved.
 
