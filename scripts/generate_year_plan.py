@@ -679,6 +679,48 @@ CURATED_COPY = {
         "God our rescuer, turn remembered fear into grateful worship and compassionate courage.",
         "Which rescue, help, or new beginning gives our family a reason to praise?",
     ),
+    50: (
+        "How do thirst, disappointment, God's provision, and the oasis reveal both human limits and patient care?",
+        "Taste plain water, name one disappointment honestly, and then name one provision you can still see.",
+        "Patient God, hear our real needs and teach us to notice the help and refreshment You provide.",
+        "How can we express disappointment honestly without forgetting gratitude?",
+    ),
+    51: (
+        "How does daily manna teach the people to gather enough, avoid fearful hoarding, and trust tomorrow to God?",
+        "Share a simple snack and list five ordinary provisions your family received today.",
+        "Provider God, give us daily trust, contentment, and generosity with what we receive.",
+        "What is enough for today, and what worry about tomorrow can we release?",
+    ),
+    52: (
+        "How does the people's quarrel reveal real thirst but also a struggle to ask for help without accusation?",
+        "Practice a clear request: 'We need ____. Can you help us find a wise solution?'",
+        "God who provides, help us name needs honestly and seek solutions without blame.",
+        "How can our family turn complaining into a respectful request?",
+    ),
+    53: (
+        "How do Aaron and Hur show that faithful leaders need practical support from others?",
+        "Choose one tiring task and share it so no one has to carry the whole load alone.",
+        "Strength-giving God, teach us to notice tired people and support them faithfully.",
+        "Who is carrying too much, and what practical support could we offer?",
+    ),
+    54: (
+        "How does Jethro's honest advice help Moses replace overload with shared, trustworthy leadership?",
+        "Make a family teamwork chart that gives each person one realistic responsibility.",
+        "Wise God, help us receive advice, share responsibility, and choose trustworthy helpers.",
+        "Which responsibility could be shared more wisely in our home?",
+    ),
+    55: (
+        "How do preparation and boundaries at Sinai teach the people to approach God's holiness with respect?",
+        "Prepare a quiet space, silence distractions for two minutes, and practice attentive listening.",
+        "Holy God, fill us with reverence and help us respect wise boundaries.",
+        "What helps our family become quiet, attentive, and ready to listen to God?",
+    ),
+    56: (
+        "Why does Moses tell the people to remember wilderness lessons when comfort and success arrive?",
+        "Create a provision timeline with three moments when help, strength, or guidance arrived.",
+        "Faithful God, keep success from making us proud or forgetful; teach us grateful remembrance.",
+        "Which past provision should our family remember before taking credit for success?",
+    ),
 }
 
 
