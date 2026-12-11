@@ -2107,6 +2107,48 @@ CURATED_COPY = {
         "Sending Spirit, form diverse teams, test our plans in community, protect travelers and local people, keep witness free from bribery and spectacle, and make correction proportionate and accountable.",
         "Why must this conflict never fuel antisemitism or disability stigma, justify coercive miracles, glamorize danger, bypass local invitation, or let a charismatic missionary escape team oversight?",
     ),
+    288: (
+        "How do Paul's changed route, the riverside prayer gathering, Lydia's attentive listening, opened heart, household baptism, and freely offered hospitality show mission beginning through God's guidance and a local woman's agency?",
+        "Open a LYDIA WELCOME TABLE: listen before speaking, learn a guest's needs, offer food or practical help without pressure, protect privacy, share responsibility, and let the person receiving care freely accept or decline.",
+        "God who opened Lydia's heart, guide our listening, honor women's leadership, make our hospitality generous and unforced, and help our homes become places of wise and dignified welcome.",
+        "Why should Lydia's story never be used to pressure conversion, assume an entire household lacked agency, demand access to a home, romanticize wealth, or treat hospitality as unpaid obligation?",
+    ),
+    289: (
+        "How do exploitation of a vulnerable girl, loss of profit, public violence, unlawful imprisonment, midnight prayer and song, an earthquake, Paul's prevention of suicide, the jailer's care, and public accountability hold worship beside justice?",
+        "Build a CRISIS-CARE card: immediate danger checked, emergency help contacted, person not left alone, harmful means reduced when safe, injuries treated, trusted adults involved, rights documented, and follow-up support arranged.",
+        "God present in the prison, protect exploited and despairing people, interrupt violence, give helpers calm wisdom, bring practical care, and lead authorities toward truth and repair.",
+        "Why must this story never glorify abuse, promise miraculous escape, turn suicide risk into a conversion prop, replace emergency care with prayer alone, or excuse authorities from public accountability?",
+    ),
+    290: (
+        "How do the Bereans receive Paul's message eagerly, examine the Scriptures daily, and reach conclusions through sustained attention rather than personality, rumor, or crowd pressure?",
+        "Try a BEREAN CHECK: read the whole passage, note speaker and setting, compare nearby verses, ask what is observation versus interpretation, consult trustworthy help, and remain willing to revise.",
+        "God of truth, make us eager and careful readers, protect us from manipulation, give us humble teachers, and help our convictions grow through Scripture, community, and honest examination.",
+        "Why does testing teaching require more than a search snippet, isolated verse, confident influencer, family tradition, private impression, or assumption that every disagreement is rebellion?",
+    ),
+    291: (
+        "How does Paul observe Athens carefully, grieve its idols, reason in public, quote familiar poets, proclaim the Creator and resurrection, and allow hearers to respond differently without coercion?",
+        "Map a RESPECTFUL CONVERSATION: observe before judging, ask a sincere question, find shared language, explain your belief plainly, avoid mockery, welcome questions, and leave the other person free to respond.",
+        "Creator of every nation, free us from contempt, teach us to listen across difference, keep our witness centered on Jesus, and make our speech truthful, respectful, and unforced.",
+        "How can Christians speak about another worldview without caricature, cultural superiority, argument for sport, plagiarism, harassment, pressure, or confusing respectful dialogue with agreement?",
+    ),
+    292: (
+        "How do shared work with Priscilla and Aquila, repeated teaching, opposition, a clear change of venue, God's night vision, Gallio's legal boundary, and a long season of presence show courage supported by community and prudent limits?",
+        "Create a SUSTAINABLE-MISSION plan: work and rest rhythm, co-laborers named, finances transparent, conflict boundary clear, legal advice available, children and vulnerable people safeguarded, encouragement scheduled, exit plan ready.",
+        "Jesus who encouraged Paul, give workers faithful companions, honest provision, wise limits, lawful protection, and courage that lasts because it rests in Your presence rather than constant crisis.",
+        "Why must 'do not be afraid' never shame anxiety, demand solo ministry, ignore burnout, bypass labor law, trap someone in abuse, or promise that faithful workers will never be harmed?",
+    ),
+    293: (
+        "How do threatened profits, religious identity, civic pride, rumor, a swelling crowd, confused participants, protective friends, a measured city clerk, and lawful channels reveal how quickly public fear can become a dangerous mob?",
+        "Draft a CROWD-SAFETY response: verify facts, move away from crush points, keep children close, do not amplify rumors, follow safe exits, contact emergency help, document later from safety, and use lawful complaint channels.",
+        "God of peace and truth, restrain greed and mob violence, protect bystanders, give civic leaders wisdom, expose rumor, and help communities pursue justice without dehumanizing opponents.",
+        "Why should this scene never fuel contempt for ancient worshipers, justify disrupting safe gatherings, glorify confrontation, encourage filming instead of helping, or treat crowd confusion as consent?",
+    ),
+    294: (
+        "How do ignored warnings, a violent storm, lost control and cargo, exhausted passengers, Paul's received promise, practical food, sailors' expertise, prevented escape, a hard swim, island hospitality, and healing show hope working through ordinary action?",
+        "Pack a STORM-READY plan: alerts checked, route changed when advised, emergency contacts, medicines and water, flotation or shelter needs, children assigned to adults, official instructions followed, neighbors checked, recovery care planned.",
+        "God with us in the storm, give leaders humility, rescuers skill, frightened people courage, displaced families shelter, and communities generous care before, during, and long after disaster.",
+        "Why must Paul's survival never excuse reckless travel, ignoring forecasts, refusing evacuation, spiritualizing trauma, attempting untrained rescue, or claiming that faith guarantees everyone the same outcome?",
+    ),
 }
 
 
