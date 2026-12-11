@@ -1855,6 +1855,48 @@ CURATED_COPY = {
         "Light of the world, expose deception without endangering vulnerable people, strengthen honest faith, guide wise timing, and align our next action with Your life-giving truth.",
         "How can courage move toward truth while respecting safety, confidentiality, unequal power, and the fact that public disclosure is not always the wisest first step?",
     ),
+    246: (
+        "How do Jesus' determined journey, Samaritan rejection, His rebuke of retaliation, and three difficult conversations about following reveal purposeful, non-coercive discipleship?",
+        "Set a STEADFAST-ROAD compass: purpose clear, rejection without revenge, hospitality never forced, commitment freely chosen, dependents considered, grief honored, wise counsel, next faithful step.",
+        "Resolute Jesus, turn us from retaliation, teach us to respect refusal, count responsibilities honestly, honor grief, and follow You without coercion or neglect.",
+        "Why must Jesus' urgent sayings never be used to rush bereavement, abandon dependents, deny housing needs, or pressure someone into an unsafe commitment?",
+    ),
+    247: (
+        "How do Jesus' call to enter, the closed door, claims of familiarity, accountability for wrongdoing, people arriving from every direction, and the great reversal challenge insider confidence?",
+        "Build a NARROW-DOOR response: receive Jesus now, practice justice, release status, reject entitlement, welcome every nation, ask honest questions, refuse fear manipulation, walk humbly.",
+        "Lord of the open table, free us from entitlement, turn us toward justice and humble trust, welcome people from every direction, and keep urgency from becoming fear-based control.",
+        "How can we take Jesus' warning seriously without using it to terrorize children, rank cultures, exclude outsiders, or claim that religious familiarity guarantees faithfulness?",
+    ),
+    248: (
+        "How do Jesus' shocking family language, cross-bearing, tower budget, king's calculation, possessions, and salt press hearers toward deliberate rather than impulsive allegiance?",
+        "Plan a WHOLE-LIFE itinerary: Jesus' claim, choice freely made, costs named, responsibilities retained, dependents protected, resources reviewed, wise counsel, support and exit safety.",
+        "Jesus our Lord, make our commitment thoughtful and free, protect those who depend on us, expose manipulative demands, and give us wise support for the road ahead.",
+        "What distinguishes costly discipleship from coercive control that isolates people, seizes money, breaks families, hides risk, or punishes anyone who leaves?",
+    ),
+    249: (
+        "How do a vulnerable widow, an unjust judge, repeated appeals, reluctant action, Jesus' contrast with God's justice, apparent delay, and the question about faith shape persistent prayer?",
+        "Open a JUSTICE-PERSISTENCE file: survivor directs, harm documented safely, trusted advocate, legal or professional help, no forced confrontation, deadlines tracked, rest protected, prayer sustained.",
+        "God of justice, hear people ignored by power, strengthen safe advocates, guide courts and professionals, protect survivors' choices, and sustain prayer without exhausting the vulnerable.",
+        "How can persistence seek justice without blaming survivors, demanding repeated disclosure, forcing direct confrontation, encouraging vigilantism, or replacing qualified legal help?",
+    ),
+    250: (
+        "How do the blind man's questions, informed recognition, repeated call despite silencing, Jesus' pause and direct question, his stated desire, restored sight, and public praise center voice and agency?",
+        "Make a LISTEN-AND-ASK access card: person speaks first, ask what helps, believe reported needs, offer accessible choices, gain consent, remove barriers, include medical care, honor every outcome.",
+        "Jesus who stopped and listened, teach us to honor disabled people's voices, ask rather than assume, remove barriers, support appropriate care, and reject shame or spectacle.",
+        "Why must this healing never imply that disability reduces human worth, results from weak faith, or will always change if someone prays hard enough?",
+    ),
+    251: (
+        "How do the borrowed colt, humble entry, disciples' praise, Pharisees' protest, stones ready to cry out, Jesus' tears, and warning over Jerusalem reveal a peaceful King who tells the truth?",
+        "Trace a PEACEFUL-KING route: property used with consent, humility over display, praise tested by truth, nonviolence, grief for harm, peace pursued, civic neighbors protected, power used to serve.",
+        "Humble King, make our praise truthful, our use of resources consensual, our influence peaceful, our grief compassionate, and our public choices protective of neighbors.",
+        "How does Jesus' humble kingship challenge triumphalism, commandeering property, political domination, mob excitement, and indifference to a city's suffering?",
+    ),
+    252: (
+        "How do Jesus' disruption of Temple commerce, the house-of-prayer vocation, the charge of robbery, His daily teaching, leaders' deadly opposition, and people's attention expose corrupted worship?",
+        "Run a HOUSE-OF-PRAYER integrity audit: access protected, finances transparent, no price exploitation, leaders accountable, complaints safe, prayer central, teaching truthful, security non-retaliatory.",
+        "God of justice and prayer, expose exploitation in every religious institution, protect worshipers, make finances transparent, welcome correction, and keep teaching faithful and safe.",
+        "Why must this internal Jewish prophetic confrontation never fuel antisemitism, collective blame, attacks on Jewish people, or the false claim that all commerce or security is corrupt?",
+    ),
 }
 
 

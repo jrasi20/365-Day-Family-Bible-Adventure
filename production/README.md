@@ -123,10 +123,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-35-family-devotional-combined.png`
 - `pages/week-35-days-239-242.png`
 - `pages/week-35-days-243-245.png`
+- `pages/week-36-family-devotional-combined.png`
+- `pages/week-36-days-246-249.png`
+- `pages/week-36-days-250-252.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–35 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–36 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -169,6 +172,8 @@ Week 33 uses a botanical seed-library and miniature parable-theatre system with 
 Week 34 uses a luminous stained-glass prayer atelier and sacred-acoustics observatory with prayer lanterns, safe-help signals, a mercy mirror, a listen-and-serve table, Spirit-and-truth compass, thankful-provision table, and dawn quiet-place station. Its copy rejects performative prayer, manipulative persistence, spiritual humiliation, gendered service, religious gatekeeping, exploitative giving, food-safety neglect, and the replacement of medical care or dependent care with spiritual practice.
 
 Week 35 uses a kinetic revelation-museum system with illuminated mountain models, water channels, a shepherd gate, grief-and-hope pathways, an anchor, a transparent gift-discernment tray, and a light path built from enamel, plaster relief, vellum, brass, and moving light. Its copy distinguishes Jesus' authority from spiritual spectacle and coercive leadership, holds resurrection hope beside honest grief and treatment, protects clean-water and medical needs, rejects forced giving, and joins courageous truth to privacy, unequal-power awareness, and wise timing.
+
+Week 36 uses a carved olive-wood automaton pilgrimage board with a winding mechanical road, compass, narrow door, costed itinerary tower, justice file, accessibility station, peaceful donkey route, and institutional integrity audit. Its copy rejects revenge, fear-based exclusion, coercive discipleship, survivor pressure, disability stigma, domination, and financial exploitation, while explicitly framing the Temple action as an internal Jewish prophetic confrontation that cannot justify antisemitism or collective blame.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
