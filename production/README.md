@@ -87,10 +87,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-23-family-devotional-combined.png`
 - `pages/week-23-days-155-158.png`
 - `pages/week-23-days-159-161.png`
+- `pages/week-24-family-devotional-combined.png`
+- `pages/week-24-days-162-165.png`
+- `pages/week-24-days-166-168.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–23 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–24 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -109,6 +112,8 @@ Week 21 adopts a tactile prophetic field-journal system with watercolor, torn pa
 Week 22 uses a lapis-and-bronze ancient-history museum system built from artifacts, exhibit labels, legal seals, star charts, and carved stone rather than lifestyle imagery. The copy rejects coercion, reckless performance, health neglect, guaranteed rescue, bribery, revenge, and collective punishment.
 
 Week 23 uses Persian textile, embroidery, and layered paper-cut storytelling. It treats Esther's constrained agency, organized prejudice, communal courage, advocacy, accountability, and rescue without romanticizing unequal power or celebrating death.
+
+Week 24 uses an architectural blueprint and handcrafted construction-kit system with isometric models, drafting tools, cut-paper charts, and scale-city pieces. The copy validates joy and grief together, centers affected voices, supports accessible roles, and rejects displacement heroism or exploitative teamwork.
 
 The earlier one-day-per-page Week 1 images, separate devotional, separate huddle and existing Etsy gallery images are retained only as legacy prototypes. They must not be assembled into the 190-page production PDF or used to advertise the new page count. The Etsy gallery will be regenerated after the condensed print system is approved.
 

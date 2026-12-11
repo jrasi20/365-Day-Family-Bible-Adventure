@@ -1351,6 +1351,48 @@ CURATED_COPY = {
         "Delivering God, help communities remember rescue truthfully, celebrate without exclusion, share resources, and protect future generations.",
         "Why should a rescue celebration include generosity and memory rather than only entertainment?",
     ),
+    162: (
+        "How do Cyrus's decree, returned temple vessels, voluntary travelers, and neighbors' contributions open a path home through both public policy and personal participation?",
+        "Make a RETURN ROUTE: door opened, resources restored, choice to discern, companions, contribution, first faithful step.",
+        "God who opens paths, guide displaced people toward safety and belonging, move leaders toward justice, and make communities generous partners.",
+        "Why might faithful people make different decisions about returning, remaining, or supporting others who go?",
+    ),
+    163: (
+        "Why does the returned community rebuild the altar before the temple, gather in unity, follow the teaching, and worship even while fear remains?",
+        "Build a FIRST-THINGS foundation with cards labeled safety, worship, truth, community, daily faithfulness; place them in thoughtful order.",
+        "God our center, meet communities rebuilding after loss, steady them amid fear, and help them begin with faithful, life-giving foundations.",
+        "How can worship accompany fear honestly rather than pretending danger or trauma has disappeared?",
+    ),
+    164: (
+        "How do music, shouting, older people's weeping, younger people's joy, and the blended sound at the foundation honor different memories of the same moment?",
+        "Create a JOY-AND-TEARS soundboard: what feels hopeful, what has been lost, what each generation remembers, how we can listen without correction.",
+        "God of every generation, receive celebration and grief together, help us listen across memories, and keep hope from silencing sorrow.",
+        "Why can the same change feel like joyful progress to one person and painful loss to another?",
+    ),
+    165: (
+        "How do Nehemiah's careful questions, grief over real conditions, fasting, confession, covenant memory, and specific request turn news into responsible concern?",
+        "Use a NEWS-TO-CARE filter: verify, listen to affected people, lament, confess shared failures, learn, plan, ask what help is wanted.",
+        "God who hears, keep us from consuming suffering as spectacle; turn verified news into humility, prayer, learning, and responsible partnership.",
+        "What helps concern become informed care rather than panic, gossip, or a desire to be the hero?",
+    ),
+    166: (
+        "How do months of prayer, the king's question, Nehemiah's brief prayer, concrete timeline, letters, resources, and awareness of opposition form a wise request?",
+        "Draft a PERMISSION-AND-PLAN page: need, decision-maker, clear request, timing, resources, safety, accountability, follow-up.",
+        "Wise God, help advocates prepare thoroughly, speak clearly, use authority responsibly, and anticipate both support and resistance.",
+        "Why does careful planning strengthen prayerful courage rather than compete with trust in God?",
+    ),
+    167: (
+        "What do priests, craftspeople, officials, families, daughters, nearby residents, and reluctant nobles reveal about shared work and unequal participation?",
+        "Build a SIDE-BY-SIDE wall chart: task, skill needed, accessible role, owner, support, handoff, appreciation; leave room for different abilities.",
+        "Builder God, honor every useful skill, make work accessible, confront status-based refusal, and help teams share responsibility without exploitation.",
+        "How can a project value different abilities without overloading the willing or shaming people who need accommodation?",
+    ),
+    168: (
+        "How do public reading, careful explanation, understanding, tears, reassurance, celebration, and sharing food show that God's word forms an accessible community?",
+        "Create a READ-UNDERSTAND-RESPOND card: hear, ask questions, explain plainly, name emotion, choose action, share with someone unprepared.",
+        "God of truth and joy, make Your word understandable, welcome questions and emotion, and lead us toward generous, shared celebration.",
+        "Why is explanation essential, and how does sharing with people who lack food complete the community's response?",
+    ),
 }
 
 
