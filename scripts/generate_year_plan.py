@@ -721,6 +721,48 @@ CURATED_COPY = {
         "Faithful God, keep success from making us proud or forgetful; teach us grateful remembrance.",
         "Which past provision should our family remember before taking credit for success?",
     ),
+    57: (
+        "How does God begin His commands by reminding the people of rescue, then call them to worship Him alone and receive holy rest?",
+        "Turn off one distraction, name what competes for your attention, and share ten quiet minutes of worship and rest.",
+        "Rescuing God, be first in our love, words, time, and worship; teach our family to receive Your gift of rest.",
+        "What competes for first place in our family, and how can we make room for God and restorative rest?",
+    ),
+    58: (
+        "How do these commands protect family honor, life, faithfulness, property, truth, and contentment in a community?",
+        "Choose one neighbor-honoring action: speak truth, return something, encourage a parent, or celebrate another person's good.",
+        "Holy God, shape our relationships with honor, truth, faithfulness, contentment, and practical love.",
+        "Which command helps our family see that loving a neighbor includes both actions and desires?",
+    ),
+    59: (
+        "Why does God invite willing gifts for a sanctuary where He will dwell among His people?",
+        "Set aside a small gift of time, material, or money for a place or project that helps people worship and serve.",
+        "God who dwells with Your people, make our giving willing and our shared spaces welcoming to Your presence.",
+        "What can we willingly offer so a community space becomes more useful, beautiful, or welcoming?",
+    ),
+    60: (
+        "What do the many willing gifts from women and men reveal about worship as a whole-community response?",
+        "Make a family offering inventory: one possession, skill, and hour you could gladly share for good.",
+        "Generous God, give us willing hearts and show us how every family member can contribute.",
+        "Which gift, skill, or resource can each person bring without comparison or pressure?",
+    ),
+    61: (
+        "How do Spirit-given skill and overflowing generosity work together until the builders have more than enough?",
+        "Use one skill to make or repair something helpful, then decide what 'enough' looks like before gathering more.",
+        "Creator God, develop our skills for service and make our generosity joyful, wise, and free from excess.",
+        "How can we offer excellent work and also recognize when a project has enough?",
+    ),
+    62: (
+        "How does God's glory fill the completed tabernacle, and how does the cloud guide Israel's stopping and traveling?",
+        "Use a lamp and a paper cloud as stop-and-go signals; name one time to wait and one next step to take.",
+        "Glorious God, dwell among us and guide our family in both patient waiting and faithful movement.",
+        "Where might God be asking us to pause, and where are we ready to move faithfully?",
+    ),
+    63: (
+        "What do God's words of blessing reveal about His desire to keep, favor, attend to, and give peace to His people?",
+        "Take turns speaking a short blessing over each family member, using their name and one prayer for peace.",
+        "Blessing God, keep us, show us grace, turn Your attention toward us, and give us peace.",
+        "Who needs to hear a sincere blessing today, and how can our words carry God's peace rather than pressure?",
+    ),
 }
 
 
