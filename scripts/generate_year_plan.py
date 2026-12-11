@@ -1603,6 +1603,48 @@ CURATED_COPY = {
         "Jesus of compassionate authority, center people who suffer, make leaders humble, mobilize medical and practical help, and use power to serve rather than control.",
         "How can someone use position, money, knowledge, or access for another person's care while honoring dignity, consent, and expert help?",
     ),
+    204: (
+        "How do an inaccessible crowd, determined friends, an opened roof, Jesus' forgiveness, skeptical teachers, visible healing, a carried mat, and communal amazement reveal authority and barrier-breaking care?",
+        "Draft an ACCESS-AND-CARE roof plan: person's voice and goal, barrier identified, safe alternative, team roles, owner consent and repair, professional care, follow-up.",
+        "Jesus of forgiveness and healing, teach communities to remove barriers, honor disabled people's voice, seek skilled care, repair disruption, and never assign blame.",
+        "How can we pursue access and care without assuming every disabled person wants cure, equating disability with personal sin, or speaking over the person?",
+    ),
+    205: (
+        "How do Jesus' invitation to cross, His exhausted sleep, sudden storm, frightened disciples, urgent cry, commanding word, great calm, and searching questions hold vulnerability beside authority?",
+        "Set a STORM-RESPONSE station: hazard alert, life jacket, skilled help, fear named, grounding practice, prayer, aftercare and debrief.",
+        "Lord of wind and sea, meet us in panic, protect rescuers and travelers, provide skilled help, calm what You will, and steady us through what continues.",
+        "Why does trust in Jesus strengthen—not replace—life jackets, weather warnings, emergency plans, trained help, and honest fear?",
+    ),
+    206: (
+        "How do isolation among tombs, self-harm, failed restraint, Jesus' restoring authority, community fear, the man's clothed calm, his request, and his own testimony trace dignity and reintegration?",
+        "Build a DIGNITY-AND-FREEDOM care map: immediate safety, person not label, medical and mental-health care, spiritual support, protective boundaries, community return, story owned by person.",
+        "Liberating Jesus, protect people in crisis, restore dignity, provide medical, mental-health and spiritual support, and make communities safer for return and belonging.",
+        "Why must this passage never become a shortcut for labeling mental illness as demonic or replacing qualified care with fear, force, or shame?",
+    ),
+    207: (
+        "How do Jairus's urgent plea, a woman's long-hidden suffering, courageous touch, Jesus' attentive pause, public dignity, devastating news, protected privacy, and restored life hold two needs together?",
+        "Make a TWO-STORY CARE CLOCK: urgent need, hidden need, each person's voice, consent and privacy, medical help, grief support, hope without guarantees.",
+        "Jesus of attentive compassion, see urgent and hidden suffering, protect privacy and dignity, provide medical care and grief support, and sustain hope without false promises.",
+        "How can faith communities pray boldly while refusing to blame people, delay medical care, or promise a particular healing outcome?",
+    ),
+    208: (
+        "How do a hungry crowd, Jesus' testing question, a child's small meal, organized seating, thanksgiving, shared distribution, abundance, leftovers, and rejected celebrity power shape provision?",
+        "Plan a SHARE-WITH-DIGNITY pantry: need counted, gift received, fair distribution, dietary and access needs, no shame, leftovers stewarded, spotlight avoided.",
+        "Provider Jesus, receive small gifts, organize us for fair sharing, honor dietary and access needs, remove shame, and keep generosity from becoming self-promotion.",
+        "What turns food sharing from a charity performance into dignified, well-organized provision shaped by the people receiving it?",
+    ),
+    209: (
+        "How do Jesus' prayerful solitude, difficult wind, frightened disciples, His reassuring identity, Peter's request, risky steps, rising panic, urgent cry, immediate rescue, and worship form a fear-to-rescue story?",
+        "Chart a FEAR-TO-RESCUE sequence: danger assessed, safety gear used, presence recognized, fear named, help requested, rescue accepted, incident debriefed.",
+        "Jesus who comes near, keep us from reckless tests, hear frightened cries, strengthen rescue and safety, and turn honest debriefing toward deeper trust.",
+        "Why does faith never require copying a dangerous stunt, refusing safety equipment, hiding panic, or feeling ashamed for needing rescue?",
+    ),
+    210: (
+        "How do the disciples' blame question, Jesus' rejection of that frame, the man's own testimony, repeated investigation, parental fear, exclusion by leaders, Jesus' search, and exposed arrogance reveal healing and harmful power?",
+        "Use a SEE-WITH-DIGNITY lens: reject blame, ask the person, improve access, examine evidence, notice power pressure, support after exclusion, confront your own bias.",
+        "Jesus who sees, reject blame and ableism in us, honor disabled people's testimony, strengthen access and support, and expose pride that refuses truthful evidence.",
+        "How can we celebrate this healing without treating disabled lives as inferior or using blindness and disability as careless moral insults?",
+    ),
 }
 
 
