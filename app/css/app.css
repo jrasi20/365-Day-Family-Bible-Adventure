@@ -88,7 +88,7 @@ p { margin: 0 0 var(--s3); }
 @keyframes shine { 0%, 70% { left: -60%; } 100% { left: 130%; } }
 .link-btn { background: none; border: 0; color: var(--gold-l); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; padding: 6px 4px; min-height: 44px; display: inline-flex; align-items: center; gap: 4px; }
 .parchment .link-btn { color: #7a4c0d; }
-.icon-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--line); background: rgba(255, 255, 255, .06);
+.icon-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; min-width: 44px; min-height: 44px; flex: none; border-radius: 50%; border: 1.5px solid var(--line); background: rgba(255, 255, 255, .06);
   color: var(--text); text-decoration: none; flex: none; }
 .icon-btn:hover { border-color: var(--gold); }
 .icon-btn.sm { width: 44px; height: 44px; }
