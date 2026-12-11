@@ -1099,6 +1099,48 @@ CURATED_COPY = {
         "All-seeing God, make our hearts fully Yours, help us use human support wisely, and keep us from trusting strategies more than You.",
         "How can we accept practical help while still remembering that no person, plan, or resource is our ultimate security?",
     ),
+    120: (
+        "How do the hidden brook, daily food brought by ravens, and the brook eventually drying up show both God's provision and Elijah's need to follow changing instructions?",
+        "Make a DAILY BREAD inventory: water, food, shelter, people, skills; circle one gift to notice and one to share.",
+        "Provider God, thank You for ordinary gifts; help us receive today's provision, adapt when circumstances change, and share without fear.",
+        "How can gratitude for today's provision coexist with honest concern and wise planning for tomorrow?",
+    ),
+    121: (
+        "How do the widow's scarcity, Elijah's difficult request, her courageous hospitality, and the continuing flour and oil reveal dependence without promising an easy life?",
+        "Use three small containers labeled HAVE, NEED, and SHARE; name one realistic act of generosity that does not ignore safety or responsibility.",
+        "God of enough, see people facing scarcity, guide generous choices, protect the vulnerable, and teach communities to share burdens together.",
+        "What makes generosity courageous, and why should people in need never be pressured or shamed into giving?",
+    ),
+    122: (
+        "How do the widow's grief, Elijah's honest cry, persistent prayer, and the child's restored life show that Scripture makes room for anguish and compassion?",
+        "Create a CARE CARD with four options: listen, bring practical help, pray with permission, and connect to trusted support.",
+        "Compassionate God, receive honest grief, surround hurting families with wise care, and bring the restoration You know is needed.",
+        "How can we stay present with grief without offering shallow explanations or treating prayer like a formula?",
+    ),
+    123: (
+        "How do Elijah's call to choose, the repaired twelve-stone altar, abundant water, simple prayer, and God's answer expose divided loyalty?",
+        "Do not imitate the fire scene; build a paper LOYALTY ALTAR with twelve stones naming truths, practices, and people that support faithful worship.",
+        "Living God, turn divided hearts toward You, expose false loyalties, and make our worship sincere rather than performative.",
+        "Which competing loyalty most often asks for the attention, identity, or trust that belongs to God?",
+    ),
+    124: (
+        "How does God meet an exhausted, frightened Elijah with sleep, food, water, and gentle care before sending him onward?",
+        "Make a REST-AND-HELP plan: sleep, nourishment, safe person, honest words, and professional help when needed.",
+        "Tender God, meet exhausted and fearful people with practical care, safe support, and courage for the next manageable step.",
+        "Why is receiving rest and help an act of wisdom rather than a failure of faith?",
+    ),
+    125: (
+        "How do wind, earthquake, fire, a quiet voice, God's repeated question, a renewed mission, and news of faithful others reshape Elijah's isolation?",
+        "Try a QUIET LISTEN practice: one minute of silence, one honest feeling, one truth from the passage, one wise next step.",
+        "God who speaks, quiet our noise, meet us honestly, correct our distorted perspective, and reconnect us to purpose and community.",
+        "How can quiet attention help us notice truth without assuming every inner thought is God's voice?",
+    ),
+    126: (
+        "How does Elisha pause his work, respond to Elijah's call, provide a farewell meal, and deliberately enter a new season of service?",
+        "Make a CALLING BRIDGE: gifts behind me, people to honor, responsibilities to finish, and the next faithful step ahead.",
+        "Calling God, help us respond thoughtfully, honor people affected by change, release what must end, and serve with humility.",
+        "What is the difference between an impulsive escape and a carefully confirmed next step?",
+    ),
 }
 
 
