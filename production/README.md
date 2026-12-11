@@ -7,6 +7,9 @@ This directory contains the approved visual anchors and final raster exports for
 - Sapphire, antique gold, parchment ivory, emerald and coral palette
 - Painterly storybook realism with illuminated-manuscript borders
 - Modern families in present-day clothing
+- Deliberate visual variety across the year: modern lifestyle scenes only when relationships or activities are central; otherwise use symbolic still lifes, meaningful objects, cinematic landscapes, architecture, maps, timelines, diagrams, close-up hands, and painterly biblical atmosphere
+- Avoid repeating the same posed-family-at-a-table composition across consecutive pages or weeks
+- When people appear in buyer-facing lifestyle scenes, keep clothing contemporary; do not use costume-like ancient-family imagery as a substitute for visual variety
 - US Letter portrait printable pages
 - Minimum 0.40-inch safe area on every side
 - Global footer on interior pages
