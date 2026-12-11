@@ -1435,6 +1435,48 @@ CURATED_COPY = {
         "Rejoicing God, draw near to fearful people, gather those pushed aside, restore dignity, and make our communities places of safe belonging.",
         "What would change if celebration centered people who are often excluded rather than treating them as an afterthought?",
     ),
+    176: (
+        "How do besieged weakness, little Bethlehem, a ruler with ancient roots, shepherd-like strength, worldwide security, and peace shape messianic hope?",
+        "Build a SMALL-PLACE HOPE map: overlooked place, hidden strength, people needing safety, shepherd action, horizon of peace.",
+        "God of Bethlehem, work through overlooked places, raise leaders who shepherd rather than dominate, and bring secure peace through Your Messiah.",
+        "Why does God's promised ruler come from a small place, and how does shepherding redefine greatness?",
+    ),
+    177: (
+        "How do a humble king on a donkey, removed war equipment, peace to nations, and freed prisoners of hope overturn triumph built on domination?",
+        "Create a HUMBLE-KING contrast: spectacle versus presence, control versus service, weapons versus peace, captivity versus restored hope.",
+        "King of peace, disarm our love of spectacle and control, free people trapped by fear, and teach leaders to serve with humble strength.",
+        "What makes humility powerful rather than passive, and how can authority reduce fear instead of producing it?",
+    ),
+    178: (
+        "How do the preparing messenger, unexpected arrival, refiner's fire, launderer's soap, purified service, and restored offering join welcome with needed change?",
+        "Make a PREPARE-THE-WAY workshop: clear obstacle, test motive, clean practice, repair relationship, strengthen service, invite accountability.",
+        "Purifying God, prepare us for Your presence, remove corruption without crushing dignity, and make our service honest, safe, and just.",
+        "How is healthy refinement different from humiliation, harsh control, or perfectionism?",
+    ),
+    179: (
+        "How do the day of accountability, sunrise of righteousness, healing, remembered instruction, and turned hearts hold justice and reconciliation together?",
+        "Design a SUNRISE REPAIR wheel: truth, accountability, healing, remembered wisdom, listening across generations, safe reconciliation.",
+        "God of healing light, expose destructive pride, protect vulnerable people, and turn generations toward one another with truth and safe boundaries.",
+        "Why must reconciliation include truth, accountability, consent, and safety rather than forced closeness?",
+    ),
+    180: (
+        "How do steadfast love, covenant promise, chosen service, enduring line, fatherly relationship, and worldwide purpose anchor the psalmist's song?",
+        "Make a PROMISE-AND-LAMENT timeline: promise remembered, present tension, honest question, evidence of faithfulness, support while waiting.",
+        "Promise-keeping God, help us remember Your covenant while speaking honestly about delay, disappointment, and the support we need.",
+        "How can remembering a promise strengthen us without requiring us to deny present contradiction or pain?",
+    ),
+    181: (
+        "How do the cry from the depths, honest guilt, abundant forgiveness, attentive waiting, watchmen's hope, and promised redemption form patient rescue?",
+        "Create a WATCHMAN WAIT plan: cry honestly, receive forgiveness, name the long wait, seek support, watch for light, take today's faithful step.",
+        "Redeeming God, hear people in the depths, assure forgiveness, provide wise support, and sustain hope through nights that do not end quickly.",
+        "Why is waiting with hope different from pretending pain is small or refusing practical help?",
+    ),
+    182: (
+        "How do many prior accounts, eyewitness testimony, careful investigation, orderly writing, and a reader's informed certainty describe responsible storytelling?",
+        "Build a TRUSTED STORY desk: source, proximity, corroboration, sequence, purpose, uncertainty to name, conclusion supported.",
+        "God of truth, make us careful listeners and honest storytellers who investigate, organize, credit sources, and avoid claiming more than evidence supports.",
+        "How can careful source-checking strengthen faith and protect us from confidently repeating misinformation?",
+    ),
 }
 
 

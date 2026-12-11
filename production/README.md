@@ -93,10 +93,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-25-family-devotional-combined.png`
 - `pages/week-25-days-169-172.png`
 - `pages/week-25-days-173-175.png`
+- `pages/week-26-family-devotional-combined.png`
+- `pages/week-26-days-176-179.png`
+- `pages/week-26-days-180-182.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–25 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–26 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -119,6 +122,10 @@ Week 23 uses Persian textile, embroidery, and layered paper-cut storytelling. It
 Week 24 uses an architectural blueprint and handcrafted construction-kit system with isometric models, drafting tools, cut-paper charts, and scale-city pieces. The copy validates joy and grief together, centers affected voices, supports accessible roles, and rejects displacement heroism or exploitative teamwork.
 
 Week 25 uses bold hand-carved linocut and layered relief-print artwork with justice rivers, compass imagery, turnaround arrows, mountain paths, and inclusive belonging symbols. The copy joins worship to repair, repentance to changed behavior, compassion to boundaries, and joy to practical help.
+
+Week 26 uses luminous celestial paper-theatre and layered shadow-box artwork with night skies, dimensional arches, watchtowers, constellation timelines, and a source-checking desk. Its copy frames waiting as honest, supported, safety-aware, evidence-grounded hope.
+
+Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
 The earlier one-day-per-page Week 1 images, separate devotional, separate huddle and existing Etsy gallery images are retained only as legacy prototypes. They must not be assembled into the 190-page production PDF or used to advertise the new page count. The Etsy gallery will be regenerated after the condensed print system is approved.
 
