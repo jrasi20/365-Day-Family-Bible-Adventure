@@ -1309,6 +1309,48 @@ CURATED_COPY = {
         "Rescuing God, protect people trapped by unjust systems, expose false accusations, free the innocent, and lead justice away from revenge.",
         "Why should Daniel's rescue inspire protection of the innocent without making the story's harsh retaliation a model for us?",
     ),
+    155: (
+        "How do Esther's orphaned background, Mordecai's care, limited choices inside royal power, concealed identity, and unexpected favor place her within a complicated system?",
+        "Create an AGENCY MAP: choices I have, pressures I face, safe people, information to protect, help I can request, next wise action.",
+        "God who sees hidden people, protect those with limited choices, provide trustworthy advocates, and open wise paths without romanticizing coercion.",
+        "How can we honor Esther's courage while acknowledging that the royal search involved unequal power and constrained choices?",
+    ),
+    156: (
+        "How do Mordecai's attention, report through Esther, verification, written record, and temporarily unrewarded service show quiet integrity?",
+        "Make a SAFE REPORT chain: notice, write facts, tell a trusted person, verify, protect privacy, follow up.",
+        "God of truth, make us attentive to danger, careful with facts, wise about reporting, and faithful even when good work is not immediately recognized.",
+        "Why should a serious concern be reported through safe, trustworthy channels instead of spread as rumor?",
+    ),
+    157: (
+        "How do wounded pride, prejudice against an entire people, bribed authority, sealed bureaucracy, and public confusion turn one conflict into organized mass harm?",
+        "Create a PREJUDICE ALERT: dehumanizing label, group blame, unchecked power, secret incentive, people at risk, intervention point.",
+        "God of justice, expose hatred before it becomes policy, protect targeted communities, and give leaders courage to interrupt dehumanization.",
+        "What warning signs show that frustration with one person is being turned into blame or danger for an entire group?",
+    ),
+    158: (
+        "How do public lament, Mordecai's challenge, Esther's fear, shared fasting, communal solidarity, and her decision to act create a turning point?",
+        "Build a COURAGE CIRCLE: people at risk, voices to hear, support to gather, cost to name, wise action, backup plan.",
+        "God of courage, connect brave action to community support, protect people at risk, and help us count the cost without surrendering to fear.",
+        "Why is Esther's courage a communal story rather than a lone-hero story?",
+    ),
+    159: (
+        "How do Esther's preparation, respectful approach, first request, two banquets, and deliberate timing show strategic courage rather than impulsive confrontation?",
+        "Design a WISE APPROACH plan: goal, audience, timing, first request, allies, evidence, safety, next meeting.",
+        "Wise God, give advocates courage joined to patience, good timing, clear requests, trustworthy allies, and protection from retaliation.",
+        "When can careful pacing make truth-telling more effective without becoming avoidance?",
+    ),
+    160: (
+        "How do Esther identify herself with the threatened people, name the harm, expose Haman, and appeal for protection while hidden violence becomes visible?",
+        "Create a TRUTH-AT-THE-TABLE card: identity, harm, evidence, person responsible, protection requested, accountable next step.",
+        "God of justice, give threatened people voice, expose concealed harm, guide authorities toward protection, and keep us from celebrating another person's death.",
+        "How can we seek strong accountability and protection without turning justice into delight in humiliation or death?",
+    ),
+    161: (
+        "How do written remembrance, shared meals, gifts to one another, care for people in poverty, and annual practice turn rescue into communal memory?",
+        "Plan a RESCUE REMEMBRANCE: story to preserve, gratitude meal, mutual gift, generosity partner, safety lesson, yearly date.",
+        "Delivering God, help communities remember rescue truthfully, celebrate without exclusion, share resources, and protect future generations.",
+        "Why should a rescue celebration include generosity and memory rather than only entertainment?",
+    ),
 }
 
 
