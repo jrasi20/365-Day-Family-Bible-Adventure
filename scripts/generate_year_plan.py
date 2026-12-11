@@ -931,6 +931,48 @@ CURATED_COPY = {
         "God our light, meet us in fear and teach us to seek You, act wisely, and wait with courage.",
         "What can we do faithfully while an answer, change, or rescue is still taking time?",
     ),
+    92: (
+        "How do shared recognition, covenant responsibility, patient timing, and God's presence shape David's beginning as king?",
+        "Make a SERVANT LEADER card with three responsibilities: listen, protect, and use influence for the good of others.",
+        "God of justice, make every leader accountable, patient, protective, and ready to serve rather than control.",
+        "How can we recognize leadership gifts while still expecting character, responsibility, and accountability?",
+    ),
+    93: (
+        "How do David's wholehearted celebration, shared food, and Michal's contempt show very different responses to worship?",
+        "Create a five-line praise list and share a simple snack so celebration includes gratitude and generosity.",
+        "Worthy God, receive sincere joy and keep us from mocking another person's heartfelt worship.",
+        "How can our worship be joyful, generous, and respectful rather than performative or contemptuous?",
+    ),
+    94: (
+        "How does God respond to David's building plan by promising to establish a lasting house and future beyond David's achievement?",
+        "Build a paper house labeled GOD'S GRACE, then add one promise that does not depend on impressing others.",
+        "Promise-keeping God, ground our hope in Your grace and teach us to receive before trying to prove ourselves.",
+        "When do we need to remember that God's faithfulness is larger than our plans and accomplishments?",
+    ),
+    95: (
+        "How does David honor covenant loyalty by restoring land and giving Mephibosheth a permanent place at the royal table?",
+        "Set an extra place card at a meal and plan one accessible, dignity-honoring way to include someone often excluded.",
+        "Welcoming God, teach us covenant kindness that restores belonging, access, provision, and dignity without pity.",
+        "What practical change could make our table, activity, or community more accessible and welcoming?",
+    ),
+    96: (
+        "How does David misuse royal power, take what is not his, hide wrongdoing, and cause escalating harm to others?",
+        "Make a safety-and-accountability card: misuse of power is wrong, harm is never the victim's fault, and trusted help should be sought.",
+        "God of truth and protection, expose abuse of power, protect vulnerable people, and lead responsible adults to act justly.",
+        "Which trusted adults and safeguarding steps help people report harm without blame or secrecy?",
+    ),
+    97: (
+        "How does Nathan's story help David recognize injustice before the prophet courageously names the king's responsibility?",
+        "Practice a safe truth-telling pathway: notice harm, document what is known, tell a trusted adult, and seek appropriate protection.",
+        "God of justice, give truth-tellers wisdom and courage, hold powerful people accountable, and protect those who are harmed.",
+        "Why should children seek trusted adult help rather than confront a dangerous or powerful person alone?",
+    ),
+    98: (
+        "How does Psalm 51 move beyond excuses toward mercy, inward truth, a renewed heart, and a willing spirit?",
+        "Privately name one wrong, one truthful confession, and one repair step; never require public disclosure of sensitive harm.",
+        "Merciful God, create truth within us and lead us into confession, changed behavior, repair, and respect for consequences.",
+        "How is repentance more than feeling sorry, and why does forgiveness never erase needed safety boundaries?",
+    ),
 }
 
 
