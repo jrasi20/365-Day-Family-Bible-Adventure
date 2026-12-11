@@ -1141,6 +1141,48 @@ CURATED_COPY = {
         "Calling God, help us respond thoughtfully, honor people affected by change, release what must end, and serve with humility.",
         "What is the difference between an impulsive escape and a carefully confirmed next step?",
     ),
+    127: (
+        "How do Elijah's final journey, the parted Jordan, Elisha's request for an heir's share, grief at separation, and the returning mantle mark both loss and calling?",
+        "Make a LEGACY MANTLE from paper: write one gift received, one lesson to carry, and one responsibility to practice humbly.",
+        "God across generations, comfort us in change, help us honor faithful mentors, and make us humble stewards of what we receive.",
+        "How can we continue someone's faithful influence without trying to copy their personality or claim their status?",
+    ),
+    128: (
+        "How do the widow's debt crisis, borrowed jars from neighbors, poured oil, paid debts, and remaining provision join divine help with community participation and practical action?",
+        "Create a JARS OF SUPPORT map: need, trusted people, available resources, action, and follow-through.",
+        "God of provision and justice, protect families under financial pressure, connect them to trustworthy help, and guide practical next steps with dignity.",
+        "Why is asking a safe community for help sometimes part of courage rather than evidence of failure?",
+    ),
+    129: (
+        "How do the Shunammite woman's attentive hospitality, a simple furnished room, and Elisha's desire to bless her show mutual care without turning generosity into a transaction?",
+        "Design a WELCOME SPACE on paper with four labels: safety, rest, privacy, and thoughtful care.",
+        "Welcoming God, make our hospitality observant, safe, noncontrolling, and free from demands for repayment.",
+        "How can we welcome someone in a way that respects privacy, boundaries, and what they actually need?",
+    ),
+    130: (
+        "How do the mother's grief, determined journey, refusal of shallow reassurance, Elisha's sustained presence, and the child's restoration portray urgent compassion?",
+        "Make a STAY-PRESENT plan: believe the concern, seek urgent help, remain nearby, pray with permission, and avoid easy explanations.",
+        "Compassionate God, hear anguished families, guide helpers to respond urgently, and surround suffering people with steady presence and wise care.",
+        "What does faithful presence sound like when someone is grieving and does not need a quick explanation?",
+    ),
+    131: (
+        "How do a servant girl's courageous suggestion, Naaman's expectations and anger, wise servants, simple washing, and healing reveal humility across differences of status and nationality?",
+        "Build a HUMILITY LADDER: listen to overlooked voices, release pride, follow wise guidance, give thanks; add 'use appropriate medical care.'",
+        "Healing God, free us from stigma and pride, help us listen across differences, and guide us toward wise spiritual, relational, and medical care.",
+        "Whose trustworthy voice might be easy to dismiss because of age, status, background, or role?",
+    ),
+    132: (
+        "Why does Elisha pause for one worker's borrowed axe head, ask where it fell, and respond to a practical loss that might seem small to others?",
+        "Make a BORROWED-CARE checklist: ask permission, use carefully, report problems honestly, repair or replace when possible, return promptly.",
+        "God who notices small losses, make us responsible with what belongs to others and compassionate when an accident creates fear or cost.",
+        "How does taking responsibility for borrowed things build trust even when an accident was unintentional?",
+    ),
+    133: (
+        "How do opened eyes, protection without panic, restrained power, a shared meal for captured enemies, and release turn a dangerous confrontation toward de-escalation?",
+        "Create a PEACE TABLE with steps: see clearly, reduce danger, refuse revenge, meet basic needs, choose a safe path forward.",
+        "God of peace, open our eyes beyond fear, restrain revenge, protect people in danger, and guide courageous de-escalation with wise boundaries.",
+        "How can mercy interrupt hostility without pretending danger is harmless or abandoning appropriate protection?",
+    ),
 }
 
 
