@@ -30,10 +30,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-05-family-devotional-combined.png`
 - `pages/week-05-days-29-32.png`
 - `pages/week-05-days-33-35.png`
+- `pages/week-06-family-devotional-combined.png`
+- `pages/week-06-days-36-39.png`
+- `pages/week-06-days-40-42.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–5 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–6 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 The earlier one-day-per-page Week 1 images, separate devotional, separate huddle and existing Etsy gallery images are retained only as legacy prototypes. They must not be assembled into the 190-page production PDF or used to advertise the new page count. The Etsy gallery will be regenerated after the condensed print system is approved.
 

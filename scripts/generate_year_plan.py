@@ -595,6 +595,48 @@ CURATED_COPY = {
         "God of restoration, help us forgive wisely, keep healthy boundaries, and trust You to bring good from harm.",
         "What can forgiveness look like when trust and safety still need time?",
     ),
+    36: (
+        "How do Moses' mother, sister, and Pharaoh's daughter each act courageously to protect a vulnerable child?",
+        "Draw a circle of helpers and add one way each person can protect or encourage someone vulnerable.",
+        "God who protects, make us courageous, attentive, and ready to care for people at risk.",
+        "Who needs safe, practical care, and which trusted adults can help provide it?",
+    ),
+    37: (
+        "What do Moses' violent reaction, escape, and God's attention to suffering teach about anger and justice?",
+        "Practice a safe anger plan: pause, move away, tell the truth, and ask a trusted person for help.",
+        "God of justice, keep anger from becoming harm and teach us to seek help in wise and peaceful ways.",
+        "How can we respond to wrongdoing without adding more harm?",
+    ),
+    38: (
+        "How does God reveal His holiness, His name, and His concern for people who are suffering?",
+        "Create a 'God sees, God hears, God sends' card and name one need your family can notice.",
+        "Holy God, thank You for seeing suffering. Help us listen and respond when You call.",
+        "Which need might God be asking our family to notice?",
+    ),
+    39: (
+        "How does God respond to Moses' fears by providing signs, abilities, and help from Aaron?",
+        "Make a gifts inventory: list what is in your hands, what you can learn, and who can help.",
+        "Patient God, use what we have, grow what we lack, and teach us to accept trustworthy help.",
+        "Which task feels too large until we remember God's help and the people beside us?",
+    ),
+    40: (
+        "How do Moses' return, family support, and the elders' response turn a private call into shared mission?",
+        "Choose one next step and name the person who can encourage you while you take it.",
+        "Guiding God, give us courage to return, speak truth, and receive support from faithful people.",
+        "Who can walk beside us in the next faithful step?",
+    ),
+    41: (
+        "Why does obedience seem to make life harder at first, and how do Moses and the people bring pain to God?",
+        "Write an honest lament with three lines: 'This is hard,' 'This is what we need,' and 'God, stay near.'",
+        "God who hears, meet us when faithful action is difficult and keep discouragement from becoming despair.",
+        "How can our family support someone whose situation became harder after doing the right thing?",
+    ),
+    42: (
+        "How does God answer discouragement by repeating His identity, covenant, and promise to rescue?",
+        "Make an 'I will remember' card with one dependable truth about God's character.",
+        "Promise-keeping God, speak hope into exhaustion and help us trust Your faithful presence.",
+        "Which truth about God can we repeat when discouragement makes hope difficult to hear?",
+    ),
 }
 
 
