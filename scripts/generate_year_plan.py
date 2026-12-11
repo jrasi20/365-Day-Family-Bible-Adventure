@@ -1981,6 +1981,48 @@ CURATED_COPY = {
         "Lord of every nation, send us humbly, protect people from coercion and cultural erasure, raise local leaders, safeguard children, and keep our teaching joined to Your living presence.",
         "How can Christians make disciples without colonialism, manipulation, pressured conversion, cultural contempt, unsafe child access, or confusing loyalty to Jesus with loyalty to one culture?",
     ),
+    267: (
+        "How do Jesus' post-resurrection teaching, command to wait, promise of the Spirit, widening witness, ascension, cloud, and the messengers' question turn upward wonder into Spirit-empowered mission?",
+        "Set a PROMISE-AND-MISSION launch board: resurrection evidence, wait together, no date guessing, receive the Spirit's power, begin locally, cross barriers humbly, return from sky-gazing, serve faithfully.",
+        "Ascended Jesus, steady our waiting, free us from speculation, fill us with Your Spirit, and turn wonder into humble witness from our neighborhood outward.",
+        "Why should Jesus' ascension produce patient mission rather than date-setting, endless prediction, neglect of ordinary duties, or claims that someone knows the hidden timetable?",
+    ),
+    268: (
+        "How do the gathered apostles, women, Mary and Jesus' brothers, sustained prayer, remembered Scripture, named qualifications, two candidates, communal petition, and selection of Matthias model discernment?",
+        "Arrange a LEADERSHIP-DISCERNMENT table: diverse voices present, role defined, qualifications public, safeguarding checks, multiple candidates, conflicts disclosed, prayer shared, process documented, leader accountable.",
+        "God of wisdom, gather diverse voices, expose hidden conflicts, protect communities through careful checks, and give leaders who remain transparent, teachable, and accountable.",
+        "Why is the casting of lots descriptive rather than permission to bypass qualifications, background checks, affected voices, written process, or ongoing accountability?",
+    ),
+    269: (
+        "How do the gathered community, wind-like sound, fire-like signs, Spirit-given languages, Jewish pilgrims from many regions, astonishment, mockery, and Joel's inclusive promise reveal accessible witness?",
+        "Raise a MANY-LANGUAGES welcome signal: use interpreters, translate key words, honor migrants, avoid accents as jokes, include disability access, hear women and men, young and old, test claims, practice fire safety.",
+        "Holy Spirit, make our witness understandable, honor every language and generation, widen access, expose stereotypes, and give courage that can be tested by truth and love.",
+        "How does Pentecost celebrate intelligible languages and diverse voices without reducing cultures to costumes, mocking accents, performing spirituality, or imitating literal fire unsafely?",
+    ),
+    270: (
+        "How do Peter's appeal to Israel's story, Jesus' attested ministry, crucifixion under lawless power, resurrection, David's witness, Jesus' exaltation, the Spirit's outpouring, pierced hearts, and promised welcome proclaim good news?",
+        "Print a GOOD-NEWS response sheet: Jesus centered, Jewish context honored, Roman execution named, collective blame rejected, questions welcomed, response voluntary, baptism under church guidance, children safeguarded, follow-up community ready.",
+        "Risen and exalted Jesus, keep our message truthful and free of prejudice, draw people without manipulation, guide baptism wisely, safeguard children, and form communities that follow through.",
+        "Why must Peter's Jewish sermon never become collective blame against Jewish people, when Jesus, Peter, the first believers, and the festival crowd are Jewish and Rome carried out crucifixion?",
+    ),
+    271: (
+        "How do teaching, fellowship, shared meals, prayers, signs, generous redistribution, Temple worship, home gatherings, gladness, sincerity, praise, and growing favor portray a learning and caring community?",
+        "Set a SHARED-LIFE care table: teaching tested, prayer practiced, meals food-safe, homes safeguarded, needs assessed privately, giving voluntary and transparent, professional services included, no one controlled by aid.",
+        "Generous Spirit, make our communities devoted, joyful, transparent, and safe; protect dignity, guide voluntary sharing, and connect people with skilled help as well as friendship.",
+        "How can shared life meet needs without coerced giving, financial secrecy, unsafe home access, food risks, dependency control, lost privacy, or replacing professional support?",
+    ),
+    272: (
+        "How do the man carried daily, his request for money, Peter and John's attention, the command in Jesus' name, a helping hand, restored movement, public praise, amazement, and Peter's refusal of personal credit reveal power and dignity?",
+        "Post a DIGNITY-AND-ACCESS response: person speaks first, ask what is wanted, consent before touch, remove barriers, offer practical aid, include medical care, avoid promises, protect privacy, reject healer celebrity.",
+        "Jesus of compassionate power, honor disabled people, make us ask rather than assume, remove barriers, support appropriate care, protect privacy, and keep attention from becoming exploitation.",
+        "Why must this sign never imply disability is shameful or caused by weak faith, justify grabbing someone without consent, replace medical care, or turn a person into publicity?",
+    ),
+    273: (
+        "How do arrest, overnight custody, interrogation about authority, Peter's Spirit-given answer, an undeniable sign, leaders' private deliberation, threats, public pressure, release, and continued witness display courageous truth?",
+        "Prepare a WISE-COURAGE brief: truth concise, legal counsel sought, events documented, nonviolence maintained, rights understood, vulnerable people protected, risk assessed, support ready, no bribery or falsehood.",
+        "Spirit of courage, give us truthful words before power, wise legal and communal support, nonviolent resolve, protection for vulnerable people, and humility without silence or hatred.",
+        "How can believers resist unjust pressure without reckless exposure, contempt for authorities, collective blame against Jewish people, violence, legal isolation, or sacrificing vulnerable companions?",
+    ),
 }
 
 

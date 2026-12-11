@@ -132,10 +132,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-38-family-devotional-combined.png`
 - `pages/week-38-days-260-263.png`
 - `pages/week-38-days-264-266.png`
+- `pages/week-39-family-devotional-combined.png`
+- `pages/week-39-days-267-270.png`
+- `pages/week-39-days-271-273.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–38 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–39 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -184,6 +187,8 @@ Week 36 uses a carved olive-wood automaton pilgrimage board with a winding mecha
 Week 37 uses a Holy Week shadow-and-light archive built from layered charcoal paper, copper foil, torn vellum, indigo linen, burgundy thread, wax seals, olive leaves, and candlelight. Its non-graphic object language covers consent-aware service, truthful love, safe remembrance, anguish and professional support, pressure and repair, the cross and torn curtain, and witnessed burial. The copy rejects forced touch, abuse compliance, coerced suffering, public humiliation, self-harm, erased accountability, and antisemitic collective blame while preserving age-appropriate theological clarity.
 
 Week 38 uses a luminous resurrection-dawn pop-up atlas built from watercolor paper engineering, pearlescent card, gold edges, fold-out doors, rotating wheels, evidence lenses, shoreline tables, and map routes. Its copy credits women witnesses, welcomes careful investigation and doubt, keeps resurrection peace joined to safe boundaries, treats provision without prosperity promises, makes restoration accountable to harmed people and safeguards, and frames global mission without coercion, colonialism, cultural erasure, or unsafe child access.
+
+Week 39 uses a kinetic wind-and-witness signal house built from translucent silk ribbons, hammered brass instruments, enamel language tiles, acoustic tubes, a careful letterpress, transparent care systems, an accessible Temple-gate model, and a civic courage desk. Its copy rejects date-setting, unaccountable leadership, cultural caricature, antisemitic collective blame, coerced communal economics, disability spectacle, and reckless confrontation while centering accessible language, voluntary response, safeguarding, legal support, and wise nonviolence.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
