@@ -763,6 +763,48 @@ CURATED_COPY = {
         "Blessing God, keep us, show us grace, turn Your attention toward us, and give us peace.",
         "Who needs to hear a sincere blessing today, and how can our words carry God's peace rather than pressure?",
     ),
+    64: (
+        "How can the spies see the same fruitful land yet tell stories shaped either by possibility or by overpowering fear?",
+        "Make two columns labeled FACTS and FEARS; place each concern honestly, then circle one faithful next step.",
+        "Truthful God, help us face real challenges without exaggeration and remember that fear does not tell the whole story.",
+        "When has fear made a challenge seem larger than every sign of hope?",
+    ),
+    65: (
+        "Why do Joshua and Caleb refuse the crowd's panic and ground their courage in God's faithful presence?",
+        "Turn one fearful sentence into a trust-filled sentence that is honest, wise, and hopeful.",
+        "Faithful God, quiet panic, strengthen wise courage, and help us trust Your presence together.",
+        "Whose courageous voice can help our family resist fear-driven choices?",
+    ),
+    66: (
+        "How does Moses prepare Joshua and the people for change by reminding them that God goes ahead and will not abandon them?",
+        "Pass a flashlight from one person to another; name one lesson, responsibility, or encouragement worth passing on.",
+        "God who goes before us, steady us through change and help us encourage the next person to lead faithfully.",
+        "What wisdom or responsibility should one generation intentionally pass to the next?",
+    ),
+    67: (
+        "How are courage, God's presence, careful obedience, and regular meditation joined in Joshua's new calling?",
+        "Write one manageable challenge and one wise action on a courage card; place it beside your Bible.",
+        "Present God, make us strong and courageous as we listen to Your word and take the next faithful step.",
+        "Which brave but wise step becomes possible when we remember that God is with us?",
+    ),
+    68: (
+        "How does Rahab act on her growing faith by protecting others, seeking mercy, and trusting Israel's God?",
+        "Tie a red ribbon around a card labeled COURAGE; write one safe action that protects or welcomes someone.",
+        "Merciful God, grow courageous faith in us and show us how to use our choices to protect and welcome others.",
+        "What does Rahab teach us about faith becoming a brave, concrete action?",
+    ),
+    69: (
+        "Why must the priests step into the Jordan before the people can walk through, and what does the ark show about God's presence?",
+        "Lay blue paper strips as a river; take one step across while naming a faithful action you can begin before seeing the whole path.",
+        "Way-making God, go before us and give us courage for the first obedient step.",
+        "Where do we need to prepare carefully and then step forward in trust?",
+    ),
+    70: (
+        "Why does God tell one person from each tribe to carry a stone so future children can ask about the crossing?",
+        "Choose a stone, write one word of remembrance on a paper label, and tell the story behind it.",
+        "Remembering God, help us preserve stories of Your faithfulness and pass them to the next generation.",
+        "Which story of God's help should our family make easier for children to remember and retell?",
+    ),
 }
 
 
