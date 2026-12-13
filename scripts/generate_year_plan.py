@@ -2359,6 +2359,48 @@ CURATED_COPY = {
         "Saving God, let grace—not shame—teach us, give every generation dignity and agency, free households from domination, and make good works voluntary, wise, just, and hopeful.",
         "Why must Titus 2 never freeze cultures into rigid gender roles, defend slavery or household domination, deny education or leadership, burden older women with unpaid control work, or replace grace with respectability?",
     ),
+    330: (
+        "How do God's earlier speech through the prophets, climactic speech in the Son, Jesus' inheritance, creation, radiant glory, exact divine imprint, sustaining word, purification of sins, and enthronement reveal His unique authority?",
+        "Build a SON-AT-THE-CENTER prism: PROPHETS HONORED, GOD REVEALED, CREATION SUSTAINED, SINS PURIFIED and JESUS EXALTED; place every teacher and institution outside the center.",
+        "God who has spoken, thank You for the prophets and for Your Son; keep Jesus at the center, make us careful listeners, and place every human claim beneath His truth and character.",
+        "Why must Jesus' supremacy never demean the Hebrew Scriptures or Jewish people, create supersessionist contempt, authorize authoritarian leaders, dismiss creation care, or let private revelation outrank Christ?",
+    ),
+    331: (
+        "How do Jesus as great high priest, His passage through the heavens, firm confession, genuine sympathy with weakness, testing without sin, and an open throne of grace invite confident help at the right time?",
+        "Open a MERCY DOORWAY card: weakness named without shame, need specified, safe person contacted, prayer offered, professional help included when needed, boundary protected, and next check-in scheduled.",
+        "Compassionate Jesus, meet us in weakness without shame, give mercy and timely help, provide trustworthy people and skilled care, and teach us to approach You honestly.",
+        "Why does Jesus' sympathy never mean every temptation is chosen, weakness is sin, prayer replaces medical or mental-health care, disclosure must be public, or a person must approach an unsafe leader?",
+    ),
+    332: (
+        "How do God's promise and oath, Abraham's patient reception, God's unchangeable purpose, refuge, strong encouragement, hope as a secure anchor beyond the curtain, and Jesus the forerunner ground waiting?",
+        "Rig a HOPE-ANCHOR line: promise read in context, what is certain, what remains unknown, present safety need, practical support, patient next step, and a false guarantee to release.",
+        "Promise-keeping God, anchor us in Jesus, give strong encouragement while answers are incomplete, provide present safety and support, and free us from false certainty.",
+        "Why must biblical promise never become a personal guarantee of timing, marriage, fertility, wealth, healing or rescue; and why must patient waiting never require remaining in danger or delaying care?",
+    ),
+    333: (
+        "How do confidence through Jesus, a new and living way, cleansed conscience, sincere approach, firm hope, God's faithfulness, thoughtful provocation toward love and good, gathering, encouragement, and approaching Day shape community?",
+        "Map a LIVING-WAY community: access through Jesus, truthful heart, hope held, love prompted, good planned, gathering made safe and accessible, absent people contacted without pressure, and encouragement exchanged.",
+        "Faithful Jesus, draw us near, cleanse shame, steady hope, and form communities where gathering is accessible, questions are safe, love becomes action, and people can report harm.",
+        "Why must 'do not give up meeting' never force attendance during illness, disability, caregiving, danger or abuse; shame home participation; protect harmful churches; or replace online and alternate safe community?",
+    ),
+    334: (
+        "How do faith's orientation toward hoped-for realities, trust in God's unseen work, worship, walking with God, reverent preparation, Abraham and Sarah's imperfect journey, promised descendants, admitted foreignness, and longing for God's city sustain pilgrimage?",
+        "Stitch a FAITH-PILGRIM tapestry: promise, evidence already received, uncertainty honestly named, faithful action, wise preparation, hospitality needed, ancestor to remember, and better-city hope.",
+        "God of every generation, strengthen trust without denying evidence or uncertainty, protect travelers and displaced people, honor imperfect witnesses, and keep our hope in Your prepared city.",
+        "Why must faith never reject evidence, shame doubt or infertility, guarantee outcomes, romanticize displacement, justify colonization or land seizure, force unsafe migration, or present biblical witnesses as flawless?",
+    ),
+    335: (
+        "How do the surrounding witnesses, laid-aside weight and sin, an endurance course, eyes fixed on Jesus, His endured shame and present joy, God's formative correction, shared holiness, strengthened hands and knees, and level paths frame supported perseverance?",
+        "Prepare an ENDURANCE PATH: unnecessary weight released, sin addressed with repair, Jesus in view, injury assessed, support team named, pace adapted, rest and treatment included, path made accessible, finish redefined faithfully.",
+        "Jesus, pioneer and perfecter of faith, strengthen weary people, heal injuries, provide patient support, correct us without cruelty, and make every path safer and more accessible.",
+        "Why must endurance and discipline never justify corporal punishment, spiritual abuse, hazing, ableism, pain denial, untreated injury, shame, inaccessible expectations, or pressure to stay in danger?",
+    ),
+    336: (
+        "How do the contrast between Sinai's fearful scene and joyful heavenly Zion, Jesus the covenant mediator, a warning to listen, created things shaken, an unshakable kingdom received, gratitude, reverent worship, and holy fire reveal grace with seriousness?",
+        "Test an UNSHAKABLE FOUNDATION: JESUS, GRACE, TRUTH, JUSTICE, MERCY and WORSHIP; identify one shakable institution, tradition or plan that must remain open to correction.",
+        "Holy God, thank You for an unshakable kingdom; keep our worship grateful, our institutions correctable, our justice merciful, and our hope centered on Jesus rather than national or religious power.",
+        "Why must this contrast never fuel antisemitism or contempt for Sinai, fear-based control, disaster blame, Christian nationalism, dominion over others, or claims that a church or nation is God's unshakable kingdom?",
+    ),
 }
 
 
