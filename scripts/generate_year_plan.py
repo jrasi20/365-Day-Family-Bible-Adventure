@@ -2527,6 +2527,48 @@ CURATED_COPY = {
         "God who makes all things new, dwell with hurting people, receive our tears, sustain courageous faithfulness, and let future hope energize present care and repair.",
         "Why must new-creation hope never silence grief, minimize death, neglect medical or environmental care, abandon justice, threaten doubters, set dates, or promise that every present loss will quickly disappear?",
     ),
+    358: (
+        "How do God's deliberate creation of humanity in the divine image, shared blessing, embodied difference, provision, entrusted care and the declaration of very good give every person dignity and responsibility within creation?",
+        "Open a CREATION atlas: name one person's equal dignity, one gift to cultivate, one creature or habitat to protect, one resource to share, and one way power must serve life rather than exploit it.",
+        "Creator God, teach us to honor Your image in every person, receive embodied life as gift, share provision, and care for the world without domination.",
+        "Why must image-of-God and dominion language never justify racism, sexism, ableism, body shame, human hierarchy, environmental abuse, or treating productivity as the measure of worth?",
+    ),
+    359: (
+        "How do God's call, land-and-descendants promise, great-name reversal, protection, and purpose to bless all families begin a covenant journey whose gift is meant to move outward?",
+        "Plot a PROMISE route: call heard, losses named, risks assessed, dependents protected, hospitality received, blessing shared across difference, and no destination claimed by harming present neighbors.",
+        "Promise-keeping God, guide uncertain journeys, protect displaced people, and make every gift entrusted to us a source of blessing rather than control.",
+        "Why must Abraham's call never be used to pressure migration, promise wealth, glorify unsafe risk, erase Indigenous neighbors, excuse colonialism, or claim that one family exists only to serve another?",
+    ),
+    360: (
+        "How do the divided sea, fearful people, dry path, pursuing empire stopped, and Israel's awe portray liberation as God's rescue from enslaving power rather than the achievement of a fearless crowd?",
+        "Chart a FREEDOM crossing: danger named, exit route checked, children and vulnerable people supported, emergency help contacted, coercive power resisted, survivors believed, and safe community rebuilt.",
+        "Delivering God, make a way from oppression, protect people in danger, strengthen wise helpers, and lead freed communities toward safety, dignity and healing.",
+        "Why must the Exodus never become a reckless reenactment, racial or national superiority story, antisemitic caricature, promise of instant rescue, excuse for violence, or reason to blame people who cannot leave danger?",
+    ),
+    361: (
+        "How do God's reminder of David's shepherd origins, promised rest, enduring house and future royal descendant place kingship under covenant gift, correction and service rather than self-made greatness?",
+        "Compare two CROWNS: domination, image and immunity versus shepherding, truth, accountability, protection and service; choose one way to make influence answerable this week.",
+        "Covenant God, keep every leader under truth and accountability, protect people from abusive power, and form us in the servant way of Jesus the promised King.",
+        "Why must this promise never support divine-right rulers, nationalism, unaccountable pastors, inherited entitlement, silencing critics, or treating every action of David's dynasty as God's ideal?",
+    ),
+    362: (
+        "How do the eternal Word, creation through Him, light in darkness, rejected and received witness, becoming flesh, dwelling among us, and grace and truth reveal God coming near in Jesus?",
+        "Build an INCARNATION lightbox: WORD, CREATION, WITNESS, FLESH, DWELLING, GRACE and TRUTH; add one embodied act of presence that honors consent, culture and real material need.",
+        "Jesus, eternal Word made flesh, shine in darkness, dignify embodied life, make us truthful witnesses, and teach us to draw near with grace, consent and practical care.",
+        "Why must this passage never fuel antisemitism, contempt for bodies, coercive conversion, Christian superiority, spiritualized neglect, or claims that one leader uniquely controls God's light?",
+    ),
+    363: (
+        "How do the received and passed-on gospel, Jesus' death for sins, burial, resurrection, Scriptures and many named witnesses present Christian hope as public testimony centered on grace?",
+        "Assemble a RESURRECTION evidence table: message received, sources checked, witnesses named, grief respected, questions welcomed, hope shared without pressure, and one life-giving implication practiced.",
+        "Risen Jesus, meet us in grief and questions, ground hope in Your resurrection, make our witness humble and truthful, and turn good news toward courageous love.",
+        "Why must resurrection witness never shame doubt, coerce belief, erase grief, promise immediate healing, replace medical care, exaggerate evidence, or treat respectful questions as disloyalty?",
+    ),
+    364: (
+        "How do the city's direct light from God's glory and the Lamb, walking nations, honored cultural treasures, open gates, healed security and exclusion of destructive falsehood picture diverse peoples welcomed into holy light?",
+        "Illuminate a CITY-OF-LIGHT map: open welcome, truthful records, cultures honored, access designed, exploitation refused, safety maintained, gifts shared freely, and no nation confused with God's kingdom.",
+        "God of radiant welcome, expose falsehood, heal what harms, receive the gifts of every people, and teach communities to keep doors open with wise justice and care.",
+        "Why must this city never justify cultural erasure, ethnic hierarchy, nationalism, surveillance, exclusion by powerful gatekeepers, fear of outsiders, or pretending present injustice is already gone?",
+    ),
 }
 
 

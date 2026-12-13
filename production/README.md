@@ -171,10 +171,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-51-family-devotional-combined.png`
 - `pages/week-51-days-351-354.png`
 - `pages/week-51-days-355-357.png`
+- `pages/week-52-family-devotional-combined.png`
+- `pages/week-52-days-358-361.png`
+- `pages/week-52-days-362-364.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–51 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–52 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -249,6 +252,8 @@ Week 49 uses an everyday faith repair café and kinetic maker lab with a trial s
 Week 50 uses a jewel-toned cloisonné assurance gallery with a light path, advocacy seal, identity tree, action bridge, discernment lenses, love-over-fear shield, and accountable-hospitality ledger. Its figure-free copy keeps confession private and repair-oriented, preserves consequences and restitution alongside forgiveness, rejects perfectionism and shame, joins practical love to consent and boundaries, tests claims communally without paranoia, protects anxiety and trauma care from spiritual shame, and makes hospitality vetted, transparent, safeguarded, and independently reviewable.
 
 Week 51 uses a stained-glass Revelation hope observatory with lampstands and keys, a first-love lantern, rainbow-lit Creator doorway, worthy-Lamb scroll, multilingual welcome tapestry, justice-without-vengeance station, and all-things-new city garden. Its figure-free, nonviolent visual language treats Revelation as resistance, worship and hope rather than a fear puzzle; the copy rejects date-setting, leader mystique, burnout, political worship, Christian violence, antisemitism, nationalism, cultural erasure, tokenism, refugee fear, revenge, dehumanization, and using future hope to silence grief or replace qualified care.
+
+Week 52 uses an illuminated whole-story atlas whose artifact route links a creation garden globe, promise compass, freedom path, accountable servant crown, incarnation lightbox, resurrection evidence table, and open-gate city of light. Its figure-free copy gives every person equal dignity, makes covenant blessing outward-facing, treats Exodus as liberation rather than superiority, places leadership under accountability, honors Jesus' Jewish and embodied context, welcomes resurrection questions without pressure, and presents new-creation hope without nationalism, cultural erasure, violence, unsafe rescue, or neglect of qualified care.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
