@@ -2443,6 +2443,48 @@ CURATED_COPY = {
         "God of all grace, receive our cares, protect isolated and anxious people, expose real danger, provide skilled support, strengthen community, and restore us without shame or false promises.",
         "Why must casting cares never shame anxiety, replace therapy, medication or crisis care, spiritualize abuse, demonize a person or diagnosis, encourage isolation, or promise that restoration will be immediate?",
     ),
+    344: (
+        "How do eyewitness testimony about the Word of life, shared fellowship, God as light, honest walking, refusal of false sinlessness, truthful confession, Jesus' cleansing, and God's faithful forgiveness join assurance to openness?",
+        "Lay a WALK-IN-LIGHT path: fact witnessed, truth told, sin named privately and safely, affected person protected, confession offered without pressure, repair planned, accountability accepted, fellowship bounded wisely.",
+        "God of light, expose what harms without humiliating people, protect those affected, lead us into honest confession and repair, and make fellowship truthful, safe, and centered on Jesus.",
+        "Why must walking in light never require public confession, disclosure to an unsafe leader, loss of privacy, black-and-white labeling of people, denial of abuse dynamics, or instant restored access after apology?",
+    ),
+    345: (
+        "How do the call not to sin, Jesus the righteous advocate when anyone does, His atoning work for the whole world, knowing Him through obedient love, an old-yet-new command, forgiven identity, and stages of growth hold mercy beside changed life?",
+        "Seal a KNOWN-AND-FORGIVEN file: wrong named, Jesus the advocate, mercy received, affected people heard, consequence accepted, restitution planned, repeated pattern addressed, support and review scheduled.",
+        "Righteous Jesus, advocate for us, forgive and transform us, protect people we have harmed, keep mercy from becoming excuse, and lead repentance into sustained repair.",
+        "Why must forgiveness never erase consequences, bypass victims, restore leadership automatically, hide repeated harm, replace restitution, or turn obedience into anxious perfectionism and salvation by performance?",
+    ),
+    346: (
+        "How do the Father's astonishing love, present identity as God's children, future likeness to Christ, hope-shaped purification, sin as lawlessness, Jesus appearing to remove sin, and practiced righteousness describe belonging that changes direction?",
+        "Grow a CHILD-OF-GOD identity tree: LOVED NOW, GROWING, HOPEFUL, TRUTHFUL, REPAIRING and BECOMING LIKE JESUS; add one root of support and one branch of practical righteousness.",
+        "Father, assure us of Your love now, give patient growth toward Christ, comfort painful family stories, and make belonging visible through truth, justice, repair, and love.",
+        "Why must this passage never teach sinless perfection, shame children or adoptees, equate struggle with rejection, demonize mental illness, deny gradual growth, or label an entire person by one harmful act?",
+    ),
+    347: (
+        "How do the command to love, Cain's warning, the world's hostility, Jesus' self-giving life, material goods opened to need, love in truth and action, a reassured conscience, belief in Jesus, mutual love, and the Spirit define embodied assurance?",
+        "Cross a LOVE-IN-ACTION bridge: need verified, recipient asked, resources shared freely, dependents protected, privacy honored, risk assessed, advocacy included, self-sacrifice bounded, impact and repair reviewed.",
+        "Jesus who laid down Your life, make our love practical and truthful, protect vulnerable people and helpers, free giving from guilt, and reassure condemning hearts through Your greater knowledge.",
+        "Why must self-giving love never demand self-harm, abuse endurance, coerced money, neglect of dependents, unsafe rescue, public charity, guilt manipulation, or unlimited access to a harmful person?",
+    ),
+    348: (
+        "How do the command to test spirits, confession of Jesus Christ come in the flesh, many false prophets, God's Spirit in believers, victory rooted in God, worldly appeal, apostolic witness, and listening that discerns truth and error frame communal testing?",
+        "Use a TRUTH-TEST lens set: Jesus centered, incarnation affirmed, Scripture in context, claim documented, teacher accountable, fruit examined, affected people heard, independent expertise consulted, pressure refused, correction possible.",
+        "Spirit of truth, center us on the embodied Jesus, protect communities from manipulation, give wise and communal discernment, and make every teacher and spiritual claim open to testing.",
+        "Why must testing spirits never become paranoia, witch-hunts, cultural contempt, mental-illness stigma, accusation without evidence, private revelation above Scripture, or loyalty tests controlled by one leader?",
+    ),
+    349: (
+        "How do love originating in God, Jesus sent as atoning sacrifice, God's prior love, love for one another, abiding, the Spirit's gift, apostolic testimony, confident judgment, love maturing beyond punishment-fear, and visible sibling-love ground assurance?",
+        "Build a LOVE-OVER-FEAR shield: God's prior love, fear named, punishment story tested, immediate safety checked, trusted support, professional care, boundary honored, one freely chosen act of love.",
+        "God of perfect love, meet fear with Your prior love, protect anxious and traumatized people, provide skilled care, honor safety and boundaries, and grow free rather than coerced love.",
+        "Why must 'perfect love drives out fear' never shame anxiety or trauma, cancel danger signals, force contact with an abuser, replace treatment, demand emotional certainty, or make a frightened person prove faith?",
+    ),
+    350: (
+        "How do Gaius's faithful walk, material support for traveling workers, partnership in truth, Diotrephes's craving for first place, malicious speech, blocked hospitality, expelled members, the call not to imitate evil, and Demetrius's good testimony contrast accountable hospitality with controlling leadership?",
+        "Open a TRUTH-AND-HOSPITALITY ledger: worker vetted, purpose verified, references checked, funds transparent, host consent and privacy, child safeguarding, complaint path, power limits, no retaliation, independent review.",
+        "God of truth, bless trustworthy hospitality, protect hosts and guests, expose leaders who crave control, defend people facing retaliation, and make partnership transparent and accountable.",
+        "Why must hospitality never require unvetted access, unsafe housing, hidden money, child exposure, silence about misconduct, loyalty to a dominant leader, retaliation, or automatic trust in a ministry worker?",
+    ),
 }
 
 
