@@ -2401,6 +2401,48 @@ CURATED_COPY = {
         "Holy God, thank You for an unshakable kingdom; keep our worship grateful, our institutions correctable, our justice merciful, and our hope centered on Jesus rather than national or religious power.",
         "Why must this contrast never fuel antisemitism or contempt for Sinai, fear-based control, disaster blame, Christian nationalism, dominion over others, or claims that a church or nation is God's unshakable kingdom?",
     ),
+    337: (
+        "How do trials distinguished from temptation, perseverance moving toward maturity, wisdom requested from generous God, economic reversal, desire's dangerous growth, God's unchanging goodness, and the word of truth frame resilient faith without blaming God?",
+        "Run a TRIAL-WITH-SUPPORT test: name the hardship, reject victim blame, ask God for wisdom, assess safety, contact support, choose one manageable action, allow lament, and refuse a harmful shortcut.",
+        "Generous God, give wisdom in hardship, protect people from shame and unsafe advice, provide material and professional support, and grow perseverance without asking anyone to call evil good.",
+        "Why must 'count it joy' never demand cheerful trauma, claim God sent abuse, romanticize poverty, shame doubt or distress, delay escape or treatment, or call a person's suffering proof of spiritual maturity?",
+    ),
+    338: (
+        "How do quick listening, slow speech, restrained anger, receiving the implanted word, doing rather than forgetting, a truthful mirror, bridled speech, care for people under pressure, and resistance to corrupt values describe integrated practice?",
+        "Use an ACTION MIRROR: what I heard, what I felt, whose voice is missing, what the text asks, one practical action, speech to restrain, anger to channel constructively, and care to offer with consent.",
+        "God of truth, make us attentive listeners and faithful doers, direct anger toward repair rather than harm, and turn worship into dignified care for people society overlooks.",
+        "Why must slow anger never silence protest or reporting, 'pure religion' never become purity culture, and care for widows or children never become paternalism, publicity, unsafe access, or substitute for systemic justice?",
+    ),
+    339: (
+        "How do unequal seating, admiration of wealth, humiliation of poverty, God's honoring of the poor, the royal law of neighbor-love, whole-law accountability, judgment without mercy, and mercy's triumph expose favoritism?",
+        "Audit an EQUAL-SEAT table: cost barrier, disability access, language, race or caste bias, dress and wealth signals, child welcome, decision power, confidential feedback, and one structural correction.",
+        "Impartial God, expose favoritism in us and our systems, protect people treated as less important, make access practical, and let mercy and justice reshape how decisions are made.",
+        "Why must this passage never romanticize poverty, shame every wealthy person, tokenize excluded guests, offer symbolic seats without power, ignore intersectional barriers, or replace policy change with friendliness?",
+    ),
+    340: (
+        "How do warm words without clothing or food, faith demonstrated through action, Abraham's costly trust, Rahab's protected messengers, embodied faith, and living breath insist that genuine trust becomes concrete without being purchased by works?",
+        "Engage FAITH-TO-ACTION gears: need verified, person asked, immediate material help, safety assessed, skilled partner included, dignity and privacy protected, systemic cause named, follow-up scheduled, no rescue publicity.",
+        "God of living faith, move belief into practical love, provide food and clothing, keep helpers humble and safe, and join immediate relief to long-term justice and accountable partnership.",
+        "Why must faith that acts never teach salvation by works, saviorism, reckless rescue, pressured testimony, illegal danger without counsel, recipient publicity, or blaming people when help is insufficient?",
+    ),
+    341: (
+        "How do stricter accountability for teachers, a small bit and rudder, a spark becoming a fire, the tongue's far reach, inconsistent blessing and cursing, and every person's likeness to God reveal speech's power?",
+        "Set a SPEECH CONTROL console: true, necessary, kind, correctly timed, right audience, consent and privacy checked, power difference named, online permanence considered, correction and apology ready.",
+        "God who made every person in Your likeness, guard our speech, make teachers accountable, stop dehumanizing words, and give courage for truthful reports, correction, apology, and repair.",
+        "Why must warnings about the tongue never silence whistleblowing, survivor testimony, lament, advocacy, or necessary conflict; and why may 'kindness' never require secrecy about harm?",
+    ),
+    342: (
+        "How do wise conduct with meekness, envy and selfish ambition exposed, disorder and harmful practice, and wisdom that is pure, peaceable, gentle, open to reason, merciful, fruitful, impartial, sincere, and peace-making distinguish true wisdom?",
+        "Pass a decision through the WISDOM FILTER: motive, truth, power impact, openness to reason, mercy, good fruit, impartiality, sincerity, safety, and whether peace grows from justice rather than avoidance.",
+        "God of wisdom, expose envy and ambition, make us open to reason, protect people under unequal power, and grow peace through truth, mercy, impartiality, and good fruit.",
+        "Why must peaceable wisdom never become appeasement, false neutrality, tone policing, rushed reconciliation, silence about injustice, or pressure on harmed people to be gentle with unsafe power?",
+    ),
+    343: (
+        "How do humility under God, cares deliberately cast on Him, alertness, a resisted adversary, shared suffering, and the God of all grace who restores, confirms, strengthens and establishes hold vulnerability beside communal resilience?",
+        "Use a CARE-RELEASE pulley: name the care, pray, contact one trusted person, identify professional or emergency support, reduce immediate risk, choose next action, rest, and schedule a follow-up check.",
+        "God of all grace, receive our cares, protect isolated and anxious people, expose real danger, provide skilled support, strengthen community, and restore us without shame or false promises.",
+        "Why must casting cares never shame anxiety, replace therapy, medication or crisis care, spiritualize abuse, demonize a person or diagnosis, encourage isolation, or promise that restoration will be immediate?",
+    ),
 }
 
 
