@@ -179,6 +179,10 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/monthly-02-february-reflection.png`
 - `pages/monthly-03-march-reflection.png`
 - `pages/monthly-04-april-reflection.png`
+- `pages/monthly-05-may-reflection.png`
+- `pages/monthly-06-june-reflection.png`
+- `pages/monthly-07-july-reflection.png`
+- `pages/monthly-08-august-reflection.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
@@ -263,6 +267,8 @@ Week 52 uses an illuminated whole-story atlas whose artifact route links a creat
 The Day 365 finale uses a four-season story compass, testimony scroll, gratitude lantern, next-journey compass and rolled certificate to turn completion into celebration, honest reflection and a realistic next reading goal. Its figure-free design honors joy, questions, grief, varied abilities and different reading speeds without treating completion as spiritual rank or forcing private disclosure, public testimony, instant reconciliation or cheerful language for unresolved loss.
 
 Monthly reflections 1–4 are approved at global pages 164–167. They share a reprint-friendly reflection structure while rotating among a winter promise table, desert covenant cabinet, spring courage archive and royal wisdom studio. Each page provides story memory, prayer and praise, observed growth, multiple family voices, next-month intention, a themed memory object, generous writing space and a privacy-aware grace note.
+
+Monthly reflections 5–8 are approved at global pages 168–171. Their object-led environments rotate through a restorative prophetic-care atelier, Persian rebuilding workshop, Mediterranean kingdom field atlas and accessible welcome courtyard. The shared writing structure remains predictable while the imagery, memory symbols and grace notes follow each month’s passages and protect medical care, consent, boundaries, cultural dignity, safe advocacy and qualified support.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
