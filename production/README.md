@@ -156,10 +156,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-46-family-devotional-combined.png`
 - `pages/week-46-days-316-319.png`
 - `pages/week-46-days-320-322.png`
+- `pages/week-47-family-devotional-combined.png`
+- `pages/week-47-days-323-326.png`
+- `pages/week-47-days-327-329.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–46 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–47 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -224,6 +227,8 @@ Week 44 uses a handcrafted community-symphony atelier with varied instruments, t
 Week 45 uses a miniature architectural Freedom House with seven connected rooms: a canceled earning ledger, accessible belonging hall, consent-aware service gate, fruit conservatory, adoption seal room, good-works craft studio, and peaceful armor watchtower. Its figure-free copy rejects antisemitism and performance-based acceptance, preserves identity within Christian unity, keeps service voluntary and bounded, separates Spirit-fruit language from body or mental-health shame, treats adoption with cultural and family-story care, places gift before work, and frames spiritual armor as truthful, prayerful, nonviolent resistance joined to safeguarding and qualified support.
 
 Week 46 uses a luminous kinetic light-and-character studio built from translucent vellum, folded-paper sculpture, brass mobiles, a truthful joy lantern, star lamp, grace-paced goal track, peace-practice chamber, Christ-centered cosmic orrery, and compassion wardrobe. Its figure-free copy keeps joy honest about suffering and crisis care, separates humility from self-erasure, protects lament and reporting from misused anti-grumbling language, makes growth rest-aware and non-comparative, pairs prayer with mental-health treatment, places every institution beneath Christ, and keeps compassion and forgiveness joined to consent, boundaries, truth, and repair.
+
+Week 47 uses a hand-bound legacy library and apprenticeship desk with encouragement cards, multigenerational thread, sealed teaching folios, a context-rich Scripture toolkit, faithful-finish bookmark, five-pane example lantern, and grace curriculum wheel. Its figure-free copy keeps leadership communal and testable, honors mentoring without forcing inherited faith, requires citation, questions and safeguarding in teaching, rejects proof-texting and leader infallibility, joins endurance to health and succession, protects young leaders from surveillance and perfectionism, and treats grace—not rigid gender, household or respectability systems—as the teacher of every generation.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 

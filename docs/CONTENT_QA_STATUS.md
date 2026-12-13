@@ -58,7 +58,8 @@ This document tells print and interactive contributors which canonical weeks hav
 | 44 | A Loving Church | Curated | Artwork approved | Safe for finished experience and quiz |
 | 45 | Freedom and New Identity | Curated | Artwork approved | Safe for finished experience and quiz |
 | 46 | Joy and Christlike Character | Curated | Artwork approved | Safe for finished experience and quiz |
-| 47–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
+| 47 | Faithful Leadership | Curated | Artwork approved | Safe for finished experience and quiz |
+| 48–52 | See canonical plan | Generated draft | Not started | Engineering/layout only until curated |
 | 53 | Day 365 finale | Generated draft | Not started | Engineering/layout only until curated |
 
 ## Editorial gate for each new week

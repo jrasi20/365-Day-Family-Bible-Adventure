@@ -2317,6 +2317,48 @@ CURATED_COPY = {
         "Beloved Jesus, clothe us with compassion and truth, make peace wise rather than false, guide forgiveness with safety and accountability, and fill our words and actions with grateful love.",
         "Why must compassion never become rescuing without consent, patience never tolerate abuse, forgiveness never force reconciliation, peace never silence truth, and family or church unity never outrank safety?",
     ),
+    323: (
+        "How do mutual encouragement, respect without unquestioning deference, peace, patient responses tailored to different needs, refusal of revenge, persistent goodness, joy, prayer, gratitude, openness, testing, and God's sanctifying faithfulness form a healthy community?",
+        "Create an ENCOURAGEMENT DESK: affirm one specific good, ask what support helps, match response to need, test a claim, record a boundary, plan follow-up, and escalate danger or misconduct to qualified help.",
+        "Faithful God, make encouragement specific and patient, give leaders humility, help communities test every claim, protect people at risk, and complete Your good work in us.",
+        "Why must respect for leaders never block questions, reporting, safeguarding, financial review, or removal from authority; and why may 'help the weak' never become disability stigma or control?",
+    ),
+    324: (
+        "How do Paul's affection, Timothy's tears, sincere faith across generations, remembered gift, power-love-self-control rather than fearful shrinking, faithful testimony, costly endurance, and a guarded gospel trust shape vocation?",
+        "Bind a SINCERE-FAITH folio: gifts received from mentors, beliefs tested personally, one fear named without shame, one wise support, one gift to practice, and one truth to guard with accountable community.",
+        "God of power, love, and self-control, honor faithful mentors, heal painful family stories, meet fear with support, rekindle gifts without pressure, and keep testimony truthful and safe.",
+        "Why must inherited faith never be assumed or forced, women's mentoring never be minimized as invisible labor, fear never be shamed, and suffering for the gospel never excuse preventable harm or abuse?",
+    ),
+    325: (
+        "How do strength in Christ's grace, trustworthy teaching entrusted through reliable people, focused service, disciplined effort, patient labor, careful reflection, remembering risen Jesus, endurance, and God's continuing faithfulness describe a truth relay?",
+        "Prepare a TRUTH-RELAY packet: source cited, whole context checked, teacher vetted, learner questions welcomed, practice supervised, safeguarding complete, credit shared, correction route clear, and handoff reviewed.",
+        "Risen Jesus, keep teaching rooted in grace, make mentors trustworthy and accountable, give learners freedom to question, and help truth pass forward without distortion or control.",
+        "Why must soldier, athlete, and farmer metaphors never glorify militarism, hazing, overwork, blind obedience, gatekeeping, plagiarism, or training without child protection and competent oversight?",
+    ),
+    326: (
+        "How do Timothy's long learning history, known teachers, Scripture's wisdom toward salvation in Christ, divine inspiration, and usefulness for teaching, correction and training equip God's servant for every good work?",
+        "Open a SCRIPTURE TOOLKIT: read the whole passage, identify genre and audience, observe before interpreting, center Christ, compare Scripture, consult trustworthy scholarship, include community wisdom, and apply without harm.",
+        "God who speaks through Scripture, make us careful readers, humble interpreters, and truthful teachers; protect children and communities from verses used to control, shame, or conceal harm.",
+        "Why does 'God-breathed' never authorize isolated proof-texts, antisemitism, anti-intellectualism, leader infallibility, corporal abuse, child secrecy, or ignoring genre, history, translation, and context?",
+    ),
+    327: (
+        "How do accountable witness before God, patient teaching, resistance to convenient falsehood, sober endurance, Paul's poured-out life, completed course, kept faith, and the Lord's righteous welcome frame finishing with integrity?",
+        "Mark a FAITHFUL-FINISH route: calling clarified, truth taught patiently, feedback heard, health and dependents protected, succession prepared, records transferred, misconduct addressed, rest honored, and hope centered on Jesus.",
+        "Righteous Lord, give teachers patience and courage, protect them from burnout and pride, help communities hear truth, prepare wise succession, and keep final hope in Your grace.",
+        "Why must finishing the race never demand dying at one's post, conceal illness, neglect family, reject retirement, silence feedback, glamorize martyrdom, or assume one leader alone represents truth?",
+    ),
+    328: (
+        "How do nourishment in good teaching, rejection of harmful myths, training in godliness, hope in the living God, public Scripture reading, exhortation, teaching, practiced gifts, visible progress, self-watch and doctrinal care shape credible example?",
+        "Light an EXAMPLE LANTERN with five panes: SPEECH, CONDUCT, LOVE, FAITH and PURITY; add supervision, feedback, rest, financial and relational boundaries, and a response plan when example and reality diverge.",
+        "Living God, make leaders teachable and consistent, protect young leaders from ageism and exploitation, keep gifts accountable, and let progress be honest rather than performed.",
+        "Why must 'set an example' never create surveillance, purity shame, charisma-based access, impossible perfection, unpaid overwork, hidden mistakes, or a reason to bypass experience, vetting, and safeguards?",
+    ),
+    329: (
+        "How do teaching fitted to different life stages, integrity, sound speech, grace appearing for salvation, grace actively training people to reject harm and practice self-control, justice and devotion, blessed hope, redemption, and eager good form a grace curriculum?",
+        "Turn a GRACE-TEACHES wheel: WELCOME, DISCERN, SAY NO TO HARM, PRACTICE GOOD, REPAIR, WAIT WITH HOPE and SERVE FREELY; adapt the practice to age, ability, culture and actual responsibility.",
+        "Saving God, let grace—not shame—teach us, give every generation dignity and agency, free households from domination, and make good works voluntary, wise, just, and hopeful.",
+        "Why must Titus 2 never freeze cultures into rigid gender roles, defend slavery or household domination, deny education or leadership, burden older women with unpaid control work, or replace grace with respectability?",
+    ),
 }
 
 
