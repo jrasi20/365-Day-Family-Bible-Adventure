@@ -175,6 +175,10 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-52-days-358-361.png`
 - `pages/week-52-days-362-364.png`
 - `pages/day-365-year-end-celebration.png`
+- `pages/monthly-01-january-reflection.png`
+- `pages/monthly-02-february-reflection.png`
+- `pages/monthly-03-march-reflection.png`
+- `pages/monthly-04-april-reflection.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
@@ -257,6 +261,8 @@ Week 51 uses a stained-glass Revelation hope observatory with lampstands and key
 Week 52 uses an illuminated whole-story atlas whose artifact route links a creation garden globe, promise compass, freedom path, accountable servant crown, incarnation lightbox, resurrection evidence table, and open-gate city of light. Its figure-free copy gives every person equal dignity, makes covenant blessing outward-facing, treats Exodus as liberation rather than superiority, places leadership under accountability, honors Jesus' Jewish and embodied context, welcomes resurrection questions without pressure, and presents new-creation hope without nationalism, cultural erasure, violence, unsafe rescue, or neglect of qualified care.
 
 The Day 365 finale uses a four-season story compass, testimony scroll, gratitude lantern, next-journey compass and rolled certificate to turn completion into celebration, honest reflection and a realistic next reading goal. Its figure-free design honors joy, questions, grief, varied abilities and different reading speeds without treating completion as spiritual rank or forcing private disclosure, public testimony, instant reconciliation or cheerful language for unresolved loss.
+
+Monthly reflections 1–4 are approved at global pages 164–167. They share a reprint-friendly reflection structure while rotating among a winter promise table, desert covenant cabinet, spring courage archive and royal wisdom studio. Each page provides story memory, prayer and praise, observed growth, multiple family voices, next-month intention, a themed memory object, generous writing space and a privacy-aware grace note.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
