@@ -2233,6 +2233,48 @@ CURATED_COPY = {
         "Generous God, provide daily needs, free giving from pressure and pride, protect vulnerable donors, make stewardship transparent, and turn shared resources toward dignified care and thanksgiving.",
         "Why must cheerful giving never become prosperity promises, public shaming, manipulation, debt, neglect of dependents, leader enrichment, donor control, or proof that a person has enough faith?",
     ),
+    309: (
+        "How do Paul's confrontation of hypocrisy, shared need for justification, faith in Christ, death to law as a way of earning, union with Christ, and life by faith expose both performance and exclusion?",
+        "Cancel an EARNING LEDGER: cross out columns labeled IMPRESS, COMPARE and DESERVE; replace them with GIFT RECEIVED, TRUTH PRACTICED and PEOPLE WELCOMED, then choose one action free from image management.",
+        "Jesus, thank You for grace we cannot earn; expose hypocrisy, free us from comparison, keep our welcome consistent, and let faith reshape how we treat people across every boundary.",
+        "Why must justification by faith never fuel contempt for Judaism, erase the value of God's law, excuse hypocrisy, demand self-erasure, glorify suffering, or remove accountability for harm?",
+    ),
+    310: (
+        "How do faith, baptismal belonging, being clothed with Christ, the refusal of status-based superiority, unity across Jew and Greek, enslaved and free, male and female, and Abraham's promise form a new family?",
+        "Build a BELONGING HALL: place distinct name cards around one center marked IN CHRIST; preserve each story and culture, remove a status barrier, add an access path, and make room for a missing voice.",
+        "Promise-keeping God, clothe us with Christ, dismantle superiority, honor distinct stories, protect people under unequal power, and make our community genuinely accessible and welcoming.",
+        "Why does oneness in Christ never erase ethnicity, sex, culture, disability, history, or unequal power; silence injustice; defend slavery; force baptism; or require identical roles and experiences?",
+    ),
+    311: (
+        "How do standing firm in Christ's freedom, resisting a new yoke, faith working through love, refusing manipulative pressure, serving one another, loving a neighbor, and stopping mutual harm define freedom relationally?",
+        "Open a FREEDOM-TO-SERVE gate: identify one coercive pressure to refuse, one boundary to protect, one freely chosen service, the recipient's stated need, shared workload, and a stop or rest point.",
+        "Liberating Jesus, keep us free from coercion and pride, teach us to serve by love without exploitation, protect wise boundaries, and stop words and systems that consume people.",
+        "Why is Christian freedom never permission to dominate, ignore consent, exploit volunteers, demand unlimited availability, neglect dependents, abandon healthy commitments, or call abuse loving service?",
+    ),
+    312: (
+        "How do walking by the Spirit, naming destructive relational patterns, belonging to Christ, putting harmful desires to death, the Spirit's ninefold fruit, humility, and mutual care describe patient formation?",
+        "Tend a FRUIT CONSERVATORY: choose one fruit, name a small practice, a realistic barrier, a helper, a repair plan after failure, and a way to notice growth without comparison or public scoring.",
+        "Holy Spirit, grow love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control in us through honest practice, support, repair, and grace.",
+        "Why must 'flesh' never mean the body is evil, and why must fruit language never shame mental illness, neurodivergence, disability, emotion, slow growth, treatment, or people escaping harm?",
+    ),
+    313: (
+        "How do blessing in Christ, God's gracious choosing, adoption, redemption, forgiveness, revealed purpose, inheritance, hope, hearing the gospel, believing, and the Spirit's seal create a secure identity of praise?",
+        "Seal an IDENTITY DEED: IN CHRIST, LOVED, ADOPTED, REDEEMED, FORGIVEN, GIVEN HOPE and SEALED BY THE SPIRIT; add one truth that counters performance or rejection.",
+        "Father, ground our identity in Your grace, comfort people whose family stories are painful, help adoptive families honor truth and first families, and make belonging safe rather than possessive.",
+        "Why must spiritual adoption never trivialize complex earthly adoption, erase first families or culture, pressure gratitude, excuse secrecy, create replacement theology, or make belonging depend on emotional certainty?",
+    ),
+    314: (
+        "How do former death in sin, God's rich mercy and love, life with Christ, salvation by grace through faith rather than works, and creation in Christ for prepared good works order gift before vocation?",
+        "Open a GOOD-WORKS STUDIO: receive the GIFT first, then match one ability or resource to a verified need, ask what helps, choose an accessible role, share credit, and review whether the work served well.",
+        "Merciful God, thank You for saving grace; free service from earning and comparison, reveal accessible good work for each person, and help our efforts follow real needs with humility.",
+        "Why do good works never purchase salvation, measure human worth, exclude disabled or ill people, justify overwork, turn recipients into projects, replace systemic repair, or make leaders own volunteers?",
+    ),
+    315: (
+        "How do strength in the Lord, truth, righteousness, readiness for the gospel of peace, faith, salvation, God's word, alert prayer, perseverance, and Paul's request for courageous speech frame spiritual resistance?",
+        "Equip a PEACEFUL ARMOR station: truth checked, integrity practiced, peace route chosen, trust supported, identity secured, Scripture read in context, prayer sustained, allies contacted, and de-escalation planned.",
+        "Mighty God, strengthen us in truth and peace, protect our minds from fear, give courage without aggression, help us recognize real human dignity, and keep prayer joined to wise support.",
+        "Why must spiritual warfare never demonize people, cultures, mental illness, disability, or disagreement; glorify weapons; frighten children; bypass safeguarding; or replace medical, legal, and crisis care?",
+    ),
 }
 
 

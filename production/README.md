@@ -150,10 +150,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-44-family-devotional-combined.png`
 - `pages/week-44-days-302-305.png`
 - `pages/week-44-days-306-308.png`
+- `pages/week-45-family-devotional-combined.png`
+- `pages/week-45-days-309-312.png`
+- `pages/week-45-days-313-315.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–44 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–45 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -214,6 +217,8 @@ Week 42 uses a vibrant Mediterranean mission-voyage archive built from tactile m
 Week 43 uses a grace-and-restoration epistle studio built from Roman mosaic tesserae, gold-repaired pottery, layered vellum, an olivewood letterpress, wax seals, a stone bridge, adoption papers, a braided assurance cord, and a transformed-life loom. With no posed figures, its copy presents grace without superiority, peace without romanticized suffering, new life without perfectionism, adoption without erased accountability, assurance without denial of danger, and living sacrifice without self-harm, coercion, exhaustion, or unsafe reconciliation.
 
 Week 44 uses a handcrafted community-symphony atelier with varied instruments, tuning tools, accessibility symbols, acoustic diagrams, a rising resurrection score, resonant comfort bowls, an illuminated clay vessel, care-plan tags, and a transparent generosity ledger. Its figure-free copy honors quiet and disabled members, distinguishes love from abuse tolerance, prioritizes understandable and accessible communication, keeps resurrection beside honest grief, pairs comfort with qualified care, protects fragile workers from burnout, and makes generosity voluntary, proportionate, verified, and accountable.
+
+Week 45 uses a miniature architectural Freedom House with seven connected rooms: a canceled earning ledger, accessible belonging hall, consent-aware service gate, fruit conservatory, adoption seal room, good-works craft studio, and peaceful armor watchtower. Its figure-free copy rejects antisemitism and performance-based acceptance, preserves identity within Christian unity, keeps service voluntary and bounded, separates Spirit-fruit language from body or mental-health shame, treats adoption with cultural and family-story care, places gift before work, and frames spiritual armor as truthful, prayerful, nonviolent resistance joined to safeguarding and qualified support.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
