@@ -64,7 +64,7 @@ This document tells print and interactive contributors which canonical weeks hav
 | 50 | Love, Truth, and Assurance | Curated | Artwork approved | Safe for finished experience and quiz |
 | 51 | Hope in Revelation | Curated | Artwork approved | Safe for finished experience and quiz |
 | 52 | The Whole Story | Curated | Artwork approved | Safe for finished experience and quiz |
-| 53 | Day 365 finale | Generated draft | Not started | Engineering/layout only until curated |
+| 53 | Day 365 finale | Curated | Artwork approved | Safe for finished experience and certificate pathway |
 
 ## Editorial gate for each new week
 

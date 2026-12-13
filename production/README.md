@@ -174,6 +174,7 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-52-family-devotional-combined.png`
 - `pages/week-52-days-358-361.png`
 - `pages/week-52-days-362-364.png`
+- `pages/day-365-year-end-celebration.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
@@ -254,6 +255,8 @@ Week 50 uses a jewel-toned cloisonné assurance gallery with a light path, advoc
 Week 51 uses a stained-glass Revelation hope observatory with lampstands and keys, a first-love lantern, rainbow-lit Creator doorway, worthy-Lamb scroll, multilingual welcome tapestry, justice-without-vengeance station, and all-things-new city garden. Its figure-free, nonviolent visual language treats Revelation as resistance, worship and hope rather than a fear puzzle; the copy rejects date-setting, leader mystique, burnout, political worship, Christian violence, antisemitism, nationalism, cultural erasure, tokenism, refugee fear, revenge, dehumanization, and using future hope to silence grief or replace qualified care.
 
 Week 52 uses an illuminated whole-story atlas whose artifact route links a creation garden globe, promise compass, freedom path, accountable servant crown, incarnation lightbox, resurrection evidence table, and open-gate city of light. Its figure-free copy gives every person equal dignity, makes covenant blessing outward-facing, treats Exodus as liberation rather than superiority, places leadership under accountability, honors Jesus' Jewish and embodied context, welcomes resurrection questions without pressure, and presents new-creation hope without nationalism, cultural erasure, violence, unsafe rescue, or neglect of qualified care.
+
+The Day 365 finale uses a four-season story compass, testimony scroll, gratitude lantern, next-journey compass and rolled certificate to turn completion into celebration, honest reflection and a realistic next reading goal. Its figure-free design honors joy, questions, grief, varied abilities and different reading speeds without treating completion as spiritual rank or forcing private disclosure, public testimony, instant reconciliation or cheerful language for unresolved loss.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
