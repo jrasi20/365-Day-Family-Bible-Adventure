@@ -2149,6 +2149,48 @@ CURATED_COPY = {
         "God with us in the storm, give leaders humility, rescuers skill, frightened people courage, displaced families shelter, and communities generous care before, during, and long after disaster.",
         "Why must Paul's survival never excuse reckless travel, ignoring forecasts, refusing evacuation, spiritualizing trauma, attempting untrained rescue, or claiming that faith guarantees everyone the same outcome?",
     ),
+    295: (
+        "How do Paul's gratitude, longing for mutual encouragement, sense of obligation across cultures, eagerness, refusal of shame, and declaration that the gospel is God's saving power frame a humble mission?",
+        "Make a GOOD-NEWS WINDOW: write what God has done in Jesus, name one reason it brings hope, identify a listener's real context, ask permission to share, and leave room for questions or refusal.",
+        "God of saving grace, keep us grateful and unashamed, free us from superiority, help us listen across cultures, and make our witness truthful, humble, patient, and unforced.",
+        "Why does confidence in the gospel never justify cultural contempt, aggressive debate, manipulation, fear tactics, forced disclosure, or treating another person like a mission target?",
+    ),
+    296: (
+        "How do God's righteousness, universal human need, grace as a gift, redemption in Christ, faith, patient justice, and the exclusion of boasting place every person on level ground before God?",
+        "Assemble a GRACE MOSAIC: each person adds a different broken paper piece, then joins it to one shared gold center labeled GIFT; name something no one can earn and no one may boast over.",
+        "Just and merciful God, thank You for grace we cannot earn; expose our boasting, protect people from shame, and help our family practice humble gratitude and equal dignity.",
+        "Why must 'all have sinned' never become public humiliation, abuse equivalence, victim blame, antisemitism, denial of consequences, or a reason to keep wrongdoing secret?",
+    ),
+    297: (
+        "How do justification, peace with God, access to grace, hope in God's glory, endurance through hardship, the Spirit's poured-out love, and Christ's reconciling death describe secure hope rather than easy circumstances?",
+        "Build a PEACE-AND-HOPE bridge: name one pressure, one safe support, one next action, one truth about God's love, and one rest point; seek qualified help when a burden is too heavy.",
+        "God of peace, anchor us in Christ, meet us in hardship, surround us with wise support, and grow hope without asking anyone to pretend pain is good or easy.",
+        "Why should this passage never romanticize suffering, demand endurance of abuse, promise quick emotional progress, shame treatment or medication, or suggest hardship proves spiritual failure?",
+    ),
+    298: (
+        "How do baptism into Christ's death, burial and new life, freedom from sin's rule, grace, and the call to offer ourselves to God distinguish a new identity from sinless perfection?",
+        "Draw a NEW-LIFE PATH with two columns: OLD PATTERN and LIFE-GIVING NEXT STEP; choose one small, measurable change, name support, plan repair after setbacks, and review without shame.",
+        "Risen Jesus, unite us to Your life, loosen destructive patterns, give us honest support, and help us practice freedom with patience, responsibility, and grace after setbacks.",
+        "Why does new life never mean instant perfection, coerced baptism, body shame, hiding relapse, rejecting professional care, or using grace to avoid restitution and accountability?",
+    ),
+    299: (
+        "How do no condemnation in Christ, the Spirit's life and guidance, freedom from fear, adoption, belonging, prayerful closeness, and shared inheritance replace a courtroom of shame with a secure family identity?",
+        "Seal an ADOPTION LETTER: write 'In Christ, condemnation is not my name'; add one true identity, one safe person to contact when shame rises, and one compassionate action toward another person.",
+        "Abba Father, quiet condemning shame, assure us of Your welcome in Christ, guide us by Your Spirit, and make our home a place of truth, belonging, and compassionate help.",
+        "Why must 'no condemnation' never erase healthy conviction, legal consequences, safeguarding, restitution, trauma care, or the difference between a person's body and destructive self-centered patterns?",
+    ),
+    300: (
+        "How do God's giving love, Jesus' death, resurrection and intercession, the full list of danger and loss, and the repeated claim that nothing can separate believers from Christ's love create resilient assurance?",
+        "Weave a LOVE-HOLDS cord: label strands CHANGE, FEAR, LOSS, PRESSURE and HELP; tie them around a center marked CHRIST'S LOVE, then name practical support needed in each circumstance.",
+        "Faithful God, hold us through fear, loss, change, and opposition; send practical helpers, protect people in danger, and root our courage in Christ's love rather than denial.",
+        "Why does inseparable love never promise safety from every harm, guaranteed wealth or healing, immunity from grief, refusal to leave danger, or permission to minimize another person's pain?",
+    ),
+    301: (
+        "How do mercy, embodied worship, renewed thinking, humble self-assessment, diverse gifts, sincere love, patient hope, hospitality, peacemaking, and overcoming evil with good describe a transformed community?",
+        "Set a LIVING-WORSHIP loom: choose one strand each for body care, renewed thinking, humble gift, practical service, safe hospitality, truthful peace, and good that resists evil without imitation.",
+        "Merciful God, renew our minds, help us honor our bodies, use gifts humbly, practice sincere love, protect those at risk, and overcome evil through courageous, accountable good.",
+        "Why is a 'living sacrifice' never permission for self-harm, abuse, exhaustion, coerced service, unsafe hospitality, fake peace, silenced anger, or surrendering lawful protection and boundaries?",
+    ),
 }
 
 

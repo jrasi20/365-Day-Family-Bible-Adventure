@@ -144,10 +144,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/week-42-family-devotional-combined.png`
 - `pages/week-42-days-288-291.png`
 - `pages/week-42-days-292-294.png`
+- `pages/week-43-family-devotional-combined.png`
+- `pages/week-43-days-295-298.png`
+- `pages/week-43-days-299-301.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
-Weeks 1–42 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+Weeks 1–43 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
@@ -204,6 +207,8 @@ Week 40 uses a bold handmade screenprint-and-collage community studio with visib
 Week 41 uses an analog transformation lightbox and photographic-darkroom archive with glass plates, contact sheets, route negatives, evidence files, projection lenses, safelights, and oversight records. Its copy places victim protection before Saul's transformation story, validates Ananias's boundaries, requires trust and authority to develop through vetting and time, respects Jewish and cross-cultural dignity, holds Peter's rescue beside James's death without guarantees, and makes mission communal, locally invited, safeguarded, funded clearly, and accountable.
 
 Week 42 uses a vibrant Mediterranean mission-voyage archive built from tactile maps, indigo textiles, an open doorway, prison lamp, care kit, Berean scroll desk, Athenian stonework, tentmaking tools, amphitheater model, storm ship, weather chart, and emergency supplies. Its artifact-led pages avoid posed lifestyle imagery while teaching hospitality without pressure, suicide-crisis response alongside prayer, careful Scripture reading, respectful interfaith conversation, sustainable mission work, crowd safety, disaster preparation, and dignified post-crisis care.
+
+Week 43 uses a grace-and-restoration epistle studio built from Roman mosaic tesserae, gold-repaired pottery, layered vellum, an olivewood letterpress, wax seals, a stone bridge, adoption papers, a braided assurance cord, and a transformed-life loom. With no posed figures, its copy presents grace without superiority, peace without romanticized suffering, new life without perfectionism, adoption without erased accountability, assurance without denial of danger, and living sacrifice without self-harm, coercion, exhaustion, or unsafe reconciliation.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
