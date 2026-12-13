@@ -2191,6 +2191,48 @@ CURATED_COPY = {
         "Merciful God, renew our minds, help us honor our bodies, use gifts humbly, practice sincere love, protect those at risk, and overcome evil through courageous, accountable good.",
         "Why is a 'living sacrifice' never permission for self-harm, abuse, exhaustion, coerced service, unsafe hospitality, fake peace, silenced anger, or surrendering lawful protection and boundaries?",
     ),
+    302: (
+        "How do one Spirit, many body parts, different functions, mutual dependence, special honor for parts treated as weaker, shared suffering, shared joy, and Christ's body confront both superiority and exclusion?",
+        "Arrange a ONE-BODY ORCHESTRA: give each household object a different sound or silent support role; perform one rhythm, then name an access change that would help every person participate with dignity.",
+        "Jesus, Head of the church, free us from comparison, honor overlooked gifts, make access and care practical, and teach us to suffer and rejoice with one another.",
+        "Why must the body metaphor never shame disability, force public participation, demand unpaid labor, erase individuality, excuse harmful leaders, or call anyone useless because their contribution is quiet?",
+    ),
+    303: (
+        "How do patience, kindness, refusal to envy or boast, protection from dishonor and self-seeking, delight in truth, perseverance, and love's lasting value evaluate even impressive speech, knowledge, faith, and sacrifice?",
+        "Use a LOVE TUNER on one relationship: KIND and TRUE, not boastful, not self-seeking, respects boundaries, repairs harm, seeks wise help, and protects people at risk; choose one observable action.",
+        "God of love, tune our words and actions to kindness and truth, expose selfishness, strengthen boundaries and repair, and keep impressive gifts from becoming more important than people.",
+        "Why can 'love is patient' never require tolerating abuse, hiding truth, endless access, instant forgiveness, unsafe reconciliation, emotional suppression, or sacrificing a child's protection?",
+    ),
+    304: (
+        "How do the pursuit of love, desire for gifts that build others, understandable communication, interpretation, meaningful sound, and concern for the gathered church make edification—not display—the measure?",
+        "Design a BUILD-OTHERS-UP message: purpose clear, words understandable, language access or interpretation planned, volume and sensory needs considered, questions welcomed, and benefit to listeners checked.",
+        "Spirit of wisdom, make our worship loving and understandable, help every learner participate, give interpreters skill, and turn our gifts away from display and toward the good of others.",
+        "Why must this passage never mock languages or spiritual gifts, shame non-speaking people, reject AAC or sign language, demand sensory overload, rank cultures, or let a platform replace accountability?",
+    ),
+    305: (
+        "How do the received gospel, Christ's death for sins, burial, resurrection, named witnesses, Paul's testimony, the defeat of death, and the final handing of the kingdom to God ground hope in an announced event?",
+        "Compose a RESURRECTION SCORE: GOOD NEWS received, CROSS named without graphic detail, TOMB, RISEN JESUS, WITNESSES, FUTURE HOPE; add one grief that needs patient companionship now.",
+        "Risen Jesus, anchor our hope in Your victory, meet people who grieve, strengthen truthful witness, and help us offer presence and practical care while we await resurrection.",
+        "Why does resurrection hope never cancel grief, guarantee immediate healing, replace medicine or funeral care, pressure testimony, invite antisemitism, or make Christians careless with mortal life?",
+    ),
+    306: (
+        "How do the Father of compassion, comfort received in affliction, comfort shared, severe pressure, honest despair, reliance on God, rescue, prayer, and communal thanksgiving hold suffering and support together?",
+        "Create a COMFORT RELAY: ASK what helps, LISTEN without fixing, CONNECT to safe support, OFFER one practical task, CHECK BACK, and protect confidential details unless safety requires help.",
+        "Father of compassion, meet overwhelmed people, send skilled and trustworthy support, teach us to listen, and make comfort practical without explanations that minimize pain.",
+        "Why must this passage never claim suffering is deserved, require traumatized people to counsel others, replace crisis or clinical care, promise rescue on schedule, or make private pain public?",
+    ),
+    307: (
+        "How do fragile clay jars, God's surpassing power, pressure without abandonment, Jesus' life revealed in mortal bodies, faithful speech, resurrection hope, inward renewal, and unseen eternal glory hold weakness without despair?",
+        "Prepare a CLAY-JAR CARE PLAN: name a limit, one source of God's strength, a person to contact, a task to pause, professional help if needed, and one gentle practice that supports body and mind.",
+        "God of surpassing power, meet us in fragile bodies, protect exhausted workers, provide medical and emotional care, renew hope, and let Your strength be seen without pretending we are unbreakable.",
+        "Why can treasure in clay jars never glorify burnout, deny disability or illness, excuse unsafe conditions, shame limits, spiritualize depression, or make endurance a substitute for leaving harm?",
+    ),
+    308: (
+        "How do willing intention, thoughtful planning, proportionate generosity, freedom from reluctance or compulsion, God's provision, thanksgiving, shared need, and accountable service describe cheerful giving?",
+        "Set a GENEROSITY SCORE: essential household needs protected, amount chosen freely, recipient or project verified, fees and stewardship checked, privacy respected, no reward promised, and impact reviewed.",
+        "Generous God, provide daily needs, free giving from pressure and pride, protect vulnerable donors, make stewardship transparent, and turn shared resources toward dignified care and thanksgiving.",
+        "Why must cheerful giving never become prosperity promises, public shaming, manipulation, debt, neglect of dependents, leader enrichment, donor control, or proof that a person has enough faith?",
+    ),
 }
 
 
