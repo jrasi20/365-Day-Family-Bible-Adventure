@@ -2275,6 +2275,48 @@ CURATED_COPY = {
         "Mighty God, strengthen us in truth and peace, protect our minds from fear, give courage without aggression, help us recognize real human dignity, and keep prayer joined to wise support.",
         "Why must spiritual warfare never demonize people, cultures, mental illness, disability, or disagreement; glorify weapons; frighten children; bypass safeguarding; or replace medical, legal, and crisis care?",
     ),
+    316: (
+        "How do imprisonment, unexpected gospel progress, mixed motives, Christ-centered hope, courageous witness, Paul's honest tension about life and death, and his choice of fruitful presence hold joy inside—not outside—hard circumstances?",
+        "Build a JOY-WITH-TRUTH lantern: name the hard fact, one evidence of God's work, one practical support, one meaningful task for today, and one reason to remain connected to life and community.",
+        "Jesus, meet people in confinement, illness, grief, and uncertainty; expose harmful motives, provide practical support, and grow honest joy that does not deny pain.",
+        "Why must 'to die is gain' never romanticize death, shame survival, discourage suicide intervention or treatment, glorify imprisonment, silence lament, or pressure a suffering person to appear joyful?",
+    ),
+    317: (
+        "How do encouragement in Christ, shared love, unity without selfish ambition, attention to others, Jesus' divine status, self-giving descent, servant form, costly obedience, and God's exaltation define power through humility?",
+        "Balance a CHRISTLIKE-MIND mobile: TRUTH and LOVE, SELF and OTHERS, SPEAK and LISTEN, SERVE and REST, HUMILITY and BOUNDARIES; adjust one imbalance with a concrete action.",
+        "Jesus, form humility without self-erasure, teach leaders to use power for others, protect people from exploitation, and help our family unite around truth, love, service, and rest.",
+        "Why can Jesus' self-emptying never be used to demand abuse compliance, silence victims, erase identity, glorify exhaustion, force unpaid service, or protect powerful people from accountability?",
+    ),
+    318: (
+        "How do continuing obedience, salvation worked out with reverent seriousness, God actively working within, refusal of corrosive grumbling and harmful dispute, blameless witness, holding to the word of life, and shared joy create visible faithfulness?",
+        "Make a SHINE-WITHOUT-PERFORMING star: one faithful choice, one complaint to express constructively, one question to ask safely, one person who helps, and one way God is already at work.",
+        "God at work within us, replace corrosive speech with honest and constructive words, welcome sincere questions, keep us from performance, and make ordinary faithfulness shine.",
+        "Why must 'without grumbling' never ban lament, questions, whistleblowing, disagreement, reporting harm, disability accommodation, or a child's honest emotion; and why is salvation not earned by effort?",
+    ),
+    319: (
+        "How do former status and achievement counted as loss, knowing Christ, received righteousness, resurrection power, shared suffering, admitted incompleteness, releasing what lies behind, and pressing toward God's call frame mature pursuit?",
+        "Lay a GRACE-PACED GOAL TRACK: what to release, truth to remember, reachable next step, needed support, rest station, repair after setback, and a finish defined by faithfulness rather than comparison.",
+        "Jesus, become our deepest treasure, free us from status and perfectionism, give patient courage for the next step, and provide support, rest, and grace when progress is uneven.",
+        "Why must pressing forward never erase trauma or history, shame disability, demand unsafe persistence, reject rest, glorify suffering, compare timelines, or treat human achievement as worthless in every sense?",
+    ),
+    320: (
+        "How do joy in the Lord, repeated gentleness, God's nearness, specific prayer, petition, thanksgiving, guarding peace, disciplined attention, learned practice, and community example address anxiety with spiritual and practical habits?",
+        "Prepare a PEACE PRACTICE box: name the worry, breathe slowly, pray specifically, list one gratitude without denying pain, choose a helpful thought, contact support, and follow a care plan or clinician's guidance.",
+        "God of peace, meet anxious hearts with Your nearness, guard minds and bodies, provide skilled care and trusted support, and help us practice truth without pretending fear is simple.",
+        "Why must 'do not be anxious' never become blame, diagnosis, forced calm, toxic positivity, treatment or medication shame, a ban on safety planning, or proof that distress means weak faith?",
+    ),
+    321: (
+        "How do Jesus as God's image, firstborn over creation, creator and sustainer, head of the church, firstborn from the dead, bearer of divine fullness, reconciler through the cross, and presenter of a restored people center all things in Him?",
+        "Assemble a CHRIST-HOLDS-ALL orrery: CREATION, CHURCH, BODY, WORK, RELATIONSHIPS and HOPE orbit Christ; name one area needing truthful reconciliation and one responsible action.",
+        "Lord Jesus, hold our scattered lives together, reconcile what sin has fractured, teach us to care for creation and community, and keep every leader beneath Your authority.",
+        "Why can Christ's supremacy never justify authoritarian leadership, Christian nationalism, environmental neglect, cultural domination, antisemitism, coerced belief, or claims that a human institution is beyond correction?",
+    ),
+    322: (
+        "How do chosen and beloved identity, compassion, kindness, humility, gentleness, patience, bearing with one another, forgiveness, love, peace, gratitude, Christ's word, teaching, song, and Jesus' name form a shared wardrobe of character?",
+        "Fill a COMPASSION WARDROBE: choose one garment-word to practice, ask what care is wanted, add a boundary, repair any harm, forgive without forcing access, and let gratitude become a specific action.",
+        "Beloved Jesus, clothe us with compassion and truth, make peace wise rather than false, guide forgiveness with safety and accountability, and fill our words and actions with grateful love.",
+        "Why must compassion never become rescuing without consent, patience never tolerate abuse, forgiveness never force reconciliation, peace never silence truth, and family or church unity never outrank safety?",
+    ),
 }
 
 
