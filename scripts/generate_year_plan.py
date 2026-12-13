@@ -2485,6 +2485,48 @@ CURATED_COPY = {
         "God of truth, bless trustworthy hospitality, protect hosts and guests, expose leaders who crave control, defend people facing retaliation, and make partnership transparent and accountable.",
         "Why must hospitality never require unvetted access, unsafe housing, hidden money, child exposure, silence about misconduct, loyalty to a dominant leader, retaliation, or automatic trust in a ministry worker?",
     ),
+    351: (
+        "How do John's exile, the Spirit-given vision, seven lampstands, Jesus' blazing symbolic appearance, His touch, and His claim to be the Living One who holds the keys of death turn terror toward resilient hope?",
+        "Build a RISEN-JESUS signal tower: EXILE named, FEAR acknowledged, JESUS PRESENT, DEATH DEFEATED, CHURCHES HELD, HOPE SENT; add one safe support for a frightening season.",
+        "Risen Jesus, meet isolated and frightened people, hold Your churches accountable and close, and turn fear toward truthful, supported hope.",
+        "Why must Revelation's symbols never fuel date-setting, fear campaigns, leader mystique, demonizing groups, vision-chasing, or shame people who remain afraid and need skilled care?",
+    ),
+    352: (
+        "How does Jesus commend work, endurance and resistance to false teaching while naming abandoned first love, calling for remembrance, repentance and renewed first works, and promising life?",
+        "Tend a FIRST-LOVE lamp: remember received love, name cooled compassion, repent without spectacle, restore one life-giving practice, repair one neglected relationship safely, review workload and rest.",
+        "Jesus among the lampstands, rekindle truthful love, protect weary people from performance pressure, and join sound teaching to patient compassion and repair.",
+        "Why must returning to first love never mean forced reconciliation, restored access for an unsafe person, burnout disguised as devotion, nostalgia, surveillance, or measuring faith by emotional intensity?",
+    ),
+    353: (
+        "How do the open door, throne, rainbow, gathered elders, living creatures, thunder and unceasing worship place the Creator—not empire, chaos or any earthly ruler—at the center of reality?",
+        "Map a CREATOR-CENTERED observatory: wonder, power, covenant mercy, diverse praise, creation's voice, humble leadership, and one act of care for the world God made.",
+        "Holy Creator, center our imagination on You, humble every human power, receive accessible praise, and teach us to care for creation with reverence.",
+        "Why should this symbolic throne-room vision inspire worship and faithful living rather than speculative diagrams, secret-status claims, political worship, or contempt for the created world?",
+    ),
+    354: (
+        "How do the sealed scroll, universal tears, the Lion announced as a Lamb standing as slain, His costly redemption, a kingdom of servants, and creation-wide praise redefine victory through Jesus' faithful self-giving?",
+        "Seal a WORTHY-LAMB scroll: grief named, false domination refused, Jesus' costly love remembered, every people honored, service chosen, power made accountable, praise released.",
+        "Worthy Lamb, receive our worship, expose domination, honor every people and language, and shape our use of power through Your truthful, self-giving love.",
+        "Why must the Lamb's victory never authorize Christian violence, coercive conversion, antisemitism, nationalism, cultural erasure, leader worship, or pressure on harmed people to imitate suffering?",
+    ),
+    355: (
+        "How do the countless multitude from every nation, tribe, people and language, shared worship, remembered suffering, the Lamb's shepherding, living water, shelter and wiped tears portray belonging without erased difference?",
+        "Create an EVERY-NATION welcome tapestry: languages heard, cultures honored, access provided, displaced people protected, suffering remembered, basic needs met, no group used as decoration, shared leadership practiced.",
+        "Shepherding Lamb, gather people without erasing them, shelter those facing violence or displacement, provide living water, and help communities honor grief, language and dignity.",
+        "Why must this vision never excuse tokenism, colonial mission, forced assimilation, romanticized persecution, anti-refugee fear, inaccessible worship, or pretending present tears do not matter?",
+    ),
+    356: (
+        "How does Revelation's symbolic judgment announce that violent, deceptive and exploitative powers do not endure, while the faithful and true rider judges with justice rather than private revenge?",
+        "Use a JUSTICE-WITHOUT-VENGEANCE chart: harm documented, vulnerable people protected, lawful help contacted, evidence preserved, dehumanizing speech refused, leaders reviewed, repair pursued, retaliation prevented.",
+        "Faithful and true Jesus, end violent and deceptive power, protect those at risk, guide just accountability, and keep us from hatred, revenge and triumphal cruelty.",
+        "Why must this passage never become a children's battle game, a license for human violence, a label for political enemies, a revenge fantasy, antisemitic propaganda, or an excuse to ignore due process?",
+    ),
+    357: (
+        "How do new heaven and new earth, God's dwelling with humanity, tears wiped away, death and pain ended, trustworthy words, living water, courageous endurance and final truth gather the Bible's hope of restored creation?",
+        "Design an ALL-THINGS-NEW window: grief honored, presence welcomed, water shared, death resisted, creation tended, justice practiced, courage supported, one repair begun now without pretending we can build the final kingdom ourselves.",
+        "God who makes all things new, dwell with hurting people, receive our tears, sustain courageous faithfulness, and let future hope energize present care and repair.",
+        "Why must new-creation hope never silence grief, minimize death, neglect medical or environmental care, abandon justice, threaten doubters, set dates, or promise that every present loss will quickly disappear?",
+    ),
 }
 
 
