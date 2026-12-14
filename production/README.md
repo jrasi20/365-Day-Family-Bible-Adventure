@@ -195,6 +195,13 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/reusable-06-gratitude-generosity.png`
 - `pages/reusable-07-quiz-response.png`
 - `pages/reusable-08-teaching-notes.png`
+- `pages/bonus-01-scripture-cards.png`
+- `pages/bonus-02-bookmarks.png`
+- `pages/bonus-03-prayer-conversation-cards.png`
+- `pages/bonus-04-family-quiz.png`
+- `pages/bonus-05-52-week-tracker.png`
+- `pages/bonus-06-next-reading-lists.png`
+- `pages/190-final-certificate.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
@@ -285,6 +292,10 @@ Monthly reflections 5–8 are approved at global pages 168–171. Their object-l
 Monthly reflections 9–12 are approved at global pages 172–175. They move through a resurrection-dawn pilgrimage archive, accessible mission-and-grace studio, warm formation library and jewel-toned assurance gallery. The final sequence preserves grief and questions, rejects antisemitism and coercion, honors local leadership and access, keeps growth grace-paced and leadership testable, and treats year completion as celebration rather than spiritual rank.
 
 Reusable tools 1–8 are approved at global pages 176–183. The set provides adult, family and child SOAP formats; an ACTS prayer and answered-prayer journal; an accessible praise-and-lament soundscape; an honest gratitude and consent-aware generosity ledger; a context-first family quiz response sheet; and accountable sermon or lesson notes. These pages are intentionally supplied once for selective reprinting and include privacy, consent, access, safeguarding, medical-care and anti-ranking protections.
+
+Print bonuses 1–6 are approved at global pages 184–189: eight original Scripture truth cards, four fully worded bookmarks, eight prayer and conversation cards, a ten-question family quiz with answer key, the complete 52-week plus Day 365 tracker, and four flexible seven-day next-reading trails. All cut-apart pieces contain finished buyer-facing words, and the tracker was visually checked for a single ordered Week 1–52 sequence.
+
+The completion certificate is approved as global page 190 and the final page of the edition. Its name, date, signature and next-goal fields remain blank for buyers, while the surrounding AI-generated archive visually recalls creation, promise, resurrection, hope and new creation.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
