@@ -23,7 +23,9 @@ Make daily family Bible time achievable through a repeatable rhythm:
 
 ## Current status
 
-This initial repository establishes the content system, print scope, interactive foundation, and collaboration plan. The 365-day data file is the source of truth. Production artwork and finished monthly print PDFs will be added in controlled batches after content QA.
+The 190-page print edition is complete: six opening pages, 52 three-page weekly units, Day 365, twelve monthly reflections, eight reusable tools, six print bonuses, and the final certificate. The exact global order is recorded in `production/final-page-manifest.txt`. A high-resolution 190-page master can be rebuilt locally, and five buyer-ready PDF parts are tracked in `output/pdf/` for reliable GitHub delivery.
+
+The interactive companion remains a coordinated parallel product. Its canonical content contract and Claude handoff are documented, but it is not required to use the finished print edition.
 
 ## Non-negotiables
 
@@ -50,4 +52,6 @@ Read `docs/CLAUDE_HANDOFF.md` before making changes. Keep work scoped, preserve 
 ## Production assets
 
 Approved AI-generated raster pages and Etsy gallery images live in `production/`. See `docs/AI_VISUAL_PRODUCTION_PLAN.md` for the approximately 190-page modular print plan and `docs/ETSY_LISTING_DRAFT.md` for the listing copy and gallery sequence.
+
+See `docs/PRODUCTION_COMPLETION_REPORT.md` for the final print audit, visual-variety revision, packaging details, and rebuild commands.
 

@@ -17,6 +17,12 @@ This directory contains the approved visual anchors and final raster exports for
 
 ## Current approved anchors
 
+- `pages/opening-01-thank-you-cover.png`
+- `pages/opening-02-how-it-works.png`
+- `pages/opening-03-family-covenant.png`
+- `pages/opening-04-family-goals.png`
+- `pages/opening-05-year-map-directory.png`
+- `pages/opening-06-printing-guide.png`
 - `pages/001-thank-you-cover.png`
 - `pages/week-01-family-devotional-combined.png`
 - `pages/week-01-days-01-04.png`
@@ -206,6 +212,10 @@ This directory contains the approved visual anchors and final raster exports for
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
 Weeks 1–52 are complete in the approved three-page rhythm: all-in-one family devotional → first four days → final three days.
+
+The final buyer order is defined by `final-page-manifest.txt`, not by alphabetical directory order. The legacy `001-thank-you-cover.png` and the extra Week 1 prototype pages remain historical production assets and are excluded from the final manifest.
+
+After the full-edition contact-sheet audit, the family-heavy opening quarter was rebalanced. The Week 1, 3, 5, 7, 9, 11 and 13 devotional hero images now use Creation landscape, desert covenant, Joseph still life, Exodus sea, worship objects, courage still life and Davidic symbolic imagery. Modern families remain on application-focused reading pages, producing an intentional alternating rhythm rather than removing the family identity.
 
 Week 15 is the first approved anchor for the expanded visual-variety system: cinematic landscape, symbolic still life, meaningful objects and diagram-like aids carry the imagery without relying on posed family lifestyle photography.
 
