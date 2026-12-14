@@ -187,6 +187,14 @@ This directory contains the approved visual anchors and final raster exports for
 - `pages/monthly-10-october-reflection.png`
 - `pages/monthly-11-november-reflection.png`
 - `pages/monthly-12-december-reflection.png`
+- `pages/reusable-01-adult-soap.png`
+- `pages/reusable-02-family-soap.png`
+- `pages/reusable-03-child-soap.png`
+- `pages/reusable-04-prayer-answered-prayer.png`
+- `pages/reusable-05-praise-lament.png`
+- `pages/reusable-06-gratitude-generosity.png`
+- `pages/reusable-07-quiz-response.png`
+- `pages/reusable-08-teaching-notes.png`
 
 All future page generations should use the cover and these three Week 1 images as visual references to prevent style drift.
 
@@ -275,6 +283,8 @@ Monthly reflections 1–4 are approved at global pages 164–167. They share a r
 Monthly reflections 5–8 are approved at global pages 168–171. Their object-led environments rotate through a restorative prophetic-care atelier, Persian rebuilding workshop, Mediterranean kingdom field atlas and accessible welcome courtyard. The shared writing structure remains predictable while the imagery, memory symbols and grace notes follow each month’s passages and protect medical care, consent, boundaries, cultural dignity, safe advocacy and qualified support.
 
 Monthly reflections 9–12 are approved at global pages 172–175. They move through a resurrection-dawn pilgrimage archive, accessible mission-and-grace studio, warm formation library and jewel-toned assurance gallery. The final sequence preserves grief and questions, rejects antisemitism and coercion, honors local leadership and access, keeps growth grace-paced and leadership testable, and treats year completion as celebration rather than spiritual rank.
+
+Reusable tools 1–8 are approved at global pages 176–183. The set provides adult, family and child SOAP formats; an ACTS prayer and answered-prayer journal; an accessible praise-and-lament soundscape; an honest gratitude and consent-aware generosity ledger; a context-first family quiz response sheet; and accountable sermon or lesson notes. These pages are intentionally supplied once for selective reprinting and include privacy, consent, access, safeguarding, medical-care and anti-ranking protections.
 
 Across the complete edition, lifestyle-family scenes are supporting accents rather than the default. Each weekly batch should rotate among biblical landscapes, symbolic still lifes, nature, architecture, maps, artifacts, diagrams, celestial imagery, tactile craft systems, and story-specific objects; use people only when their presence materially helps the teaching.
 
