@@ -20,10 +20,8 @@ The affected weekly devotional pages are:
 
 The companion is a substantial working PWA, not an empty placeholder. It includes onboarding, all 365 canonical days, progress, weekly huddles, SOAP and prayer journals, backups, badges, cards, certificate flow, offline scaffolding and automated tests.
 
-It is not yet ready to satisfy every printed promise:
+All 52 weekly quizzes are now present and pass the strict alignment check: 52 quiz weeks and 260 questions. It is still not ready to satisfy every printed promise:
 
-- Only Weeks 1–23 have reviewed quizzes: 23 quiz weeks and 115 questions.
-- Weeks 24–52 still need 29 aligned quizzes, explanations and Scripture-card review.
 - The local buyer access-code file is absent from the current workspace.
 - The print package has no buyer-facing access page, fallback URL, QR code, clickable link or instructions.
 - Real-device keyboard, screen-reader, Safari and Firefox release checks remain open in the handoff documentation.
@@ -111,7 +109,7 @@ The Print + Interactive listing is ready only after all of the following pass:
 - canonical copy complies with the new Scripture-observation structure;
 - all affected print pages are regenerated with global page numbers preserved;
 - dense-page physical print test passes at actual size;
-- all 52 weekly quizzes are reviewed and aligned;
+- all 52 weekly quizzes remain reviewed and aligned after the canonical-copy revision;
 - interactive URL, QR code, clickable link, fallback URL and manual access code are buyer-ready;
 - keyboard, screen-reader, Safari, Firefox, offline and backup/restore checks pass;
 - one final buyer-access PDF clearly explains the five 300-DPI downloads and the interactive companion.
