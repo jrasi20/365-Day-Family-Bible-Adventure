@@ -17,6 +17,7 @@ def assemble(
     *,
     quality: int = 94,
     subsampling: int = 0,
+    target_dpi: int = 300,
 ) -> None:
     destination.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix="bible-adventure-pdf-") as temp_dir:
@@ -30,13 +31,20 @@ def assemble(
 
             jpeg = temp_root / f"page-{index:03d}.jpg"
             with Image.open(source) as image:
-                image.convert("RGB").save(
+                artwork = image.convert("RGB")
+                if target_dpi != 300:
+                    scale = target_dpi / 300
+                    artwork = artwork.resize(
+                        (round(artwork.width * scale), round(artwork.height * scale)),
+                        Image.Resampling.LANCZOS,
+                    )
+                artwork.save(
                     jpeg,
                     format="JPEG",
                     quality=quality,
                     subsampling=subsampling,
                     optimize=True,
-                    dpi=(300, 300),
+                    dpi=(target_dpi, target_dpi),
                 )
 
             pdf.drawImage(
@@ -58,12 +66,14 @@ def main() -> None:
     parser.add_argument("sources", type=Path, nargs="+")
     parser.add_argument("--quality", type=int, default=94)
     parser.add_argument("--subsampling", type=int, default=0)
+    parser.add_argument("--target-dpi", type=int, default=300)
     args = parser.parse_args()
     assemble(
         args.destination,
         args.sources,
         quality=args.quality,
         subsampling=args.subsampling,
+        target_dpi=args.target_dpi,
     )
 
 

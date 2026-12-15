@@ -55,3 +55,5 @@ Approved AI-generated raster pages and Etsy gallery images live in `production/`
 
 See `docs/PRODUCTION_COMPLETION_REPORT.md` for the final print audit, visual-variety revision, packaging details, and rebuild commands.
 
+Before an Etsy release, also review `docs/ETSY_RELEASE_AND_SCRIPTURE_AUDIT.md`. It records the 300-DPI delivery constraint, online-companion gap, dense-page print-test set, global page-number check and the stricter Scripture-observation compliance findings.
+
