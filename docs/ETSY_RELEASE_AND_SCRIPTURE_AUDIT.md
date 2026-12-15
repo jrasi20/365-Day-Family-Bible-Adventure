@@ -34,6 +34,8 @@ Etsy currently permits up to five instant-download files, with a maximum of 20 M
 
 A controlled 300-DPI test using strong JPEG quality 25 still produced **28.11 MB for Part 1 alone**. Reaching the five-file ceiling would require harsher compression, which is not approved for pages containing small rasterized text.
 
+An optimal ZIP test on the largest existing part reduced it from **81.73 MB to 65.37 MB** (20.02%). That is a useful packaging reduction, but the ZIP remains more than three times Etsy's 20 MB per-file ceiling. Zipping all five parts therefore does not make direct Etsy attachment feasible.
+
 Recommended delivery:
 
 1. Preserve the current 300-DPI PDFs as archival/customer masters.
