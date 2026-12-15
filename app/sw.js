@@ -1,7 +1,7 @@
 // Offline support: the app shell and the reading plan are cached on install; code is network-first
 // (updates land on the next visit), images/audio are cache-first. Only same-origin files and web fonts are touched.
-const CACHE = "fba365-v2";
-const V = "?v=2";
+const CACHE = "fba365-v3";
+const V = "?v=3";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./css/app.css" + V,
   ...["main", "content", "storage", "context", "progress", "badges", "backup", "audio", "fx", "ui", "views", "views-day", "views-journal", "views-more", "views-quiz", "quiz"].map(m => `./js/${m}.js${V}`),
   "./data/year-plan.json", "./data/weeks.json", "./data/quizzes.json",

@@ -1,15 +1,15 @@
 // Views part 2: the daily quest (Read, Discover, Talk, Do, Pray, Complete), the weekly family
 // huddle with its Story Order game, and the Day 365 year-end celebration.
 
-import { app } from "./context.js?v=2";
-import { audio, reader } from "./audio.js?v=2";
-import { confetti, flyStar, sparkle, fireworks } from "./fx.js?v=2";
-import { $, $$, esc, icon, dialog, toast, announce, confirmDialog } from "./ui.js?v=2";
-import { scene, avatar, celebrateDay, celebrateBadges } from "./views.js?v=2";
-import { uid } from "./storage.js?v=2";
-import { localDateKey } from "./progress.js?v=2";
-import { cardUnlocked } from "./quiz.js?v=2";
-import { scard, cardDialog } from "./views-quiz.js?v=2";
+import { app } from "./context.js?v=3";
+import { audio, reader } from "./audio.js?v=3";
+import { confetti, flyStar, sparkle, fireworks } from "./fx.js?v=3";
+import { $, $$, esc, icon, dialog, toast, announce, confirmDialog } from "./ui.js?v=3";
+import { scene, avatar, celebrateDay, celebrateBadges } from "./views.js?v=3";
+import { uid } from "./storage.js?v=3";
+import { localDateKey } from "./progress.js?v=3";
+import { cardUnlocked } from "./quiz.js?v=3";
+import { scard, cardDialog } from "./views-quiz.js?v=3";
 
 const STEPS = [
   { id: "read", label: "Read", icon: "book", heading: "Read together" },

@@ -1,12 +1,12 @@
 // Views part 5: the weekly family quiz (#/quiz/N) and the Scripture-card collection (#/cards).
 // Quizzes are cooperative: no timer, no perfect-score gate, every answer comes with a short explanation.
 
-import { app } from "./context.js?v=2";
-import { audio } from "./audio.js?v=2";
-import { confetti, sparkle } from "./fx.js?v=2";
-import { $, esc, icon, dialog, toast, download } from "./ui.js?v=2";
-import { avatar, scene } from "./views.js?v=2";
-import { deal, cardUnlocked, cardsEarned, drawCard, canvasToBlob } from "./quiz.js?v=2";
+import { app } from "./context.js?v=3";
+import { audio } from "./audio.js?v=3";
+import { confetti, sparkle } from "./fx.js?v=3";
+import { $, esc, icon, dialog, toast, download } from "./ui.js?v=3";
+import { avatar, scene } from "./views.js?v=3";
+import { deal, cardUnlocked, cardsEarned, drawCard, canvasToBlob } from "./quiz.js?v=3";
 
 const LETTERS = ["A", "B", "C", "D"];
 

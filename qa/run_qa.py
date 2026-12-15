@@ -163,8 +163,10 @@ def journey_test(browser, base):
     dismiss_dialogs(page)
     page.evaluate("location.hash = '#/cards'"); page.wait_for_selector(".card-grid")
     check(page.locator('a.card-slot[data-w="1"]').count() == 1, "Week 1 card is in the collection")
-    page.evaluate("location.hash = '#/quiz/40'"); page.wait_for_selector(".quiz-soon")
-    check(page.locator("[data-start]").count() == 0, "uncurated week shows 'quiz on its way' instead of questions")
+    for wk in (40, 52):
+        page.evaluate(f"location.hash = '#/quiz/{wk}'"); page.wait_for_selector(f".quiz-stage, .quiz-soon")
+        page.wait_for_timeout(150)
+        check(page.locator(".quiz-soon").count() == 0 and page.locator("[data-start]").count() == 1, f"Week {wk} quiz is ready to play")
 
     # huddle + story order game
     page.evaluate("location.hash = '#/week/1'"); page.wait_for_selector("#order-game")

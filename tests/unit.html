@@ -4,12 +4,12 @@
 <body><h1>Unit tests</h1><p id="sum">Running…</p><ol id="out"></ol>
 <script type="module">
 // Serve the repository root (py -m http.server) and open /tests/unit.html. qa/run_qa.py runs this headlessly.
-import { createRepository, validateRecords, testamentOf, loadContent } from "../app/js/content.js?v=2";
-import { markComplete, computeStreaks, completedSet, plannedDay, welcomeMood, daysBetween } from "../app/js/progress.js?v=2";
-import { BADGES, badgeContext, evaluate, nextGoal } from "../app/js/badges.js?v=2";
-import { buildBackup, readBackup, mergeStates, BACKUP_FORMAT } from "../app/js/backup.js?v=2";
-import { emptyState, migrate, createStore, memoryAdapter, fromLegacy, SCHEMA_VERSION } from "../app/js/storage.js?v=2";
-import { fnv1a, weekFingerprint, createQuizRepo, deal, cardUnlocked, cardsEarned } from "../app/js/quiz.js?v=2";
+import { createRepository, validateRecords, testamentOf, loadContent } from "../app/js/content.js?v=3";
+import { markComplete, computeStreaks, completedSet, plannedDay, welcomeMood, daysBetween } from "../app/js/progress.js?v=3";
+import { BADGES, badgeContext, evaluate, nextGoal } from "../app/js/badges.js?v=3";
+import { buildBackup, readBackup, mergeStates, BACKUP_FORMAT } from "../app/js/backup.js?v=3";
+import { emptyState, migrate, createStore, memoryAdapter, fromLegacy, SCHEMA_VERSION } from "../app/js/storage.js?v=3";
+import { fnv1a, weekFingerprint, createQuizRepo, deal, cardUnlocked, cardsEarned } from "../app/js/quiz.js?v=3";
 
 const results = []; let current = "";
 const t = async (name, fn) => { current = name; try { await fn(); results.push([name, true]); } catch (e) { results.push([name, false, e.message]); } };
@@ -157,7 +157,7 @@ await t("deal keeps one right answer per question and day order", () => {
   for (let i = 1; i < d.length; i++) ok(d[i].day >= d[i - 1].day, "day order");
 });
 await t("cards unlock from quiz or huddle, only for reviewed weeks", () => {
-  const qr = createQuizRepo(quizData, repo);
+  const qr = createQuizRepo({ ...quizData, weeks: quizData.weeks.filter((w) => w.week !== 40) }, repo);
   ok(!cardUnlocked({}, 1)); ok(cardUnlocked({ 1: { quiz: { completedAt: "x" } } }, 1)); ok(cardUnlocked({ 2: { completedAt: "x" } }, 2));
   eq(cardsEarned({ 1: { completedAt: "x" }, 40: { completedAt: "x" } }, qr), [1]);
 });

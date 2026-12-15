@@ -223,7 +223,7 @@ Changes must preserve all of the following:
 - [x] Implement badges and milestones with unit tests.
 - [x] Complete SOAP journal CRUD, search and IndexedDB migration.
 - [x] Complete prayer and praise CRUD, filters and IndexedDB migration.
-- [ ] Add 52 canonical week-aligned cooperative quizzes with explanations and no perfect-score gate. *(Engine done; Weeks 1–23 authored. Remaining weeks are written as each week is marked curated.)*
+- [x] Add 52 canonical week-aligned cooperative quizzes with explanations and no perfect-score gate. *(All 52 weeks authored and stamped, 260 questions. If a week's readings change, re-review its quiz and run `py scripts/quizzes.py stamp N`.)*
 - [x] Add weekly digital Scripture-card/bookmark rewards with accessible download-on-demand output.
 - [x] Implement versioned JSON backup and restore.
 - [x] Add printable progress and journal views.

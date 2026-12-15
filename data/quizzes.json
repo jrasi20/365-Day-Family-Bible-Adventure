@@ -1380,6 +1380,1746 @@
           "explain": "Purim is a joyful feast remembering how God's people were saved."
         }
       ]
+    },
+    {
+      "week": 24,
+      "source": "9772f7cd",
+      "memory": {
+        "ref": "Nehemiah 8:10",
+        "text": "For the joy of the LORD is your strength."
+      },
+      "questions": [
+        {
+          "day": 162,
+          "q": "Which Persian king let the exiles go home to rebuild the temple?",
+          "options": [
+            "Cyrus",
+            "Nebuchadnezzar",
+            "Pharaoh"
+          ],
+          "explain": "God moved King Cyrus's heart, just as the prophets had promised."
+        },
+        {
+          "day": 163,
+          "q": "What did the returning people rebuild first?",
+          "options": [
+            "The altar",
+            "The city walls",
+            "A palace"
+          ],
+          "explain": "They put worship first, even before the temple was finished."
+        },
+        {
+          "day": 165,
+          "q": "When Nehemiah heard Jerusalem's walls were broken, what did he do?",
+          "options": [
+            "He wept, fasted and prayed",
+            "He ignored the news",
+            "He ran away"
+          ],
+          "explain": "Nehemiah brought his sadness to God before he did anything else."
+        },
+        {
+          "day": 166,
+          "q": "What was Nehemiah's job for the king?",
+          "options": [
+            "Cupbearer",
+            "Baker",
+            "General"
+          ],
+          "explain": "As cupbearer he served the king, and God used that place to open a door."
+        },
+        {
+          "day": 168,
+          "q": "Who read God's Law aloud to all the people?",
+          "options": [
+            "Ezra",
+            "Haman",
+            "Jonah"
+          ],
+          "explain": "The people listened from morning till noon, and the reading brought joy."
+        }
+      ]
+    },
+    {
+      "week": 25,
+      "source": "ec8e54ae",
+      "memory": {
+        "ref": "Micah 6:8",
+        "text": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?"
+      },
+      "questions": [
+        {
+          "day": 169,
+          "q": "Amos said justice should roll on like what?",
+          "options": [
+            "A river",
+            "A wheel",
+            "A storm"
+          ],
+          "explain": "God wants fairness to flow everywhere, like water that never stops."
+        },
+        {
+          "day": 170,
+          "q": "What does God require, according to Micah 6:8?",
+          "options": [
+            "Do justice, love mercy, walk humbly with God",
+            "Bring bigger offerings",
+            "Build a bigger temple"
+          ],
+          "explain": "God cares most about our hearts and how we treat others."
+        },
+        {
+          "day": 171,
+          "q": "What swallowed Jonah when he ran from God?",
+          "options": [
+            "A great fish",
+            "A lion",
+            "A crocodile"
+          ],
+          "explain": "God sent the fish to rescue Jonah and give him another chance."
+        },
+        {
+          "day": 172,
+          "q": "What did the people of Nineveh do when Jonah warned them?",
+          "options": [
+            "Turned from evil and fasted",
+            "Laughed at him",
+            "Threw him out"
+          ],
+          "explain": "God saw their changed hearts and showed them mercy."
+        },
+        {
+          "day": 174,
+          "q": "Even if the crops fail, what does Habakkuk choose to do?",
+          "options": [
+            "Rejoice in the Lord",
+            "Give up",
+            "Move away"
+          ],
+          "explain": "Habakkuk's joy came from God, not from how things were going."
+        }
+      ]
+    },
+    {
+      "week": 26,
+      "source": "2dcab6b3",
+      "memory": {
+        "ref": "Psalm 130:5",
+        "text": "I wait for the LORD, my soul doth wait, and in his word do I hope."
+      },
+      "questions": [
+        {
+          "day": 176,
+          "q": "Micah said a ruler would come from which small town?",
+          "options": [
+            "Bethlehem",
+            "Jericho",
+            "Nineveh"
+          ],
+          "explain": "Hundreds of years later, Jesus was born in Bethlehem."
+        },
+        {
+          "day": 177,
+          "q": "Zechariah said the coming King would ride on what?",
+          "options": [
+            "A donkey",
+            "A war horse",
+            "A chariot"
+          ],
+          "explain": "Jesus rode a donkey into Jerusalem, a humble King bringing peace."
+        },
+        {
+          "day": 178,
+          "q": "Malachi said God would send whom to prepare the way?",
+          "options": [
+            "A messenger",
+            "An army",
+            "A new king"
+          ],
+          "explain": "John the Baptist became that messenger, getting hearts ready for Jesus."
+        },
+        {
+          "day": 181,
+          "q": "In Psalm 130, the writer waits for the Lord more than watchmen wait for what?",
+          "options": [
+            "The morning",
+            "Dinner",
+            "Rain"
+          ],
+          "explain": "Watchmen long for sunrise. We can long for God with hope."
+        },
+        {
+          "day": 182,
+          "q": "Who did Luke write his careful account of Jesus for?",
+          "options": [
+            "Theophilus",
+            "Pilate",
+            "Goliath"
+          ],
+          "explain": "Luke checked everything carefully so Theophilus could be sure of the truth."
+        }
+      ]
+    },
+    {
+      "week": 27,
+      "source": "f65ed5e0",
+      "memory": {
+        "ref": "Luke 2:11",
+        "text": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord."
+      },
+      "questions": [
+        {
+          "day": 183,
+          "q": "What happened to Zechariah when he doubted the angel?",
+          "options": [
+            "He could not speak",
+            "He went blind",
+            "He fell asleep"
+          ],
+          "explain": "He was silent until his son John was born, and then he praised God."
+        },
+        {
+          "day": 184,
+          "q": "Which angel brought Mary the news about Jesus?",
+          "options": [
+            "Gabriel",
+            "Michael",
+            "Elijah"
+          ],
+          "explain": "Mary answered, 'I am the Lord's servant.'"
+        },
+        {
+          "day": 186,
+          "q": "What name did Zechariah write for his baby son?",
+          "options": [
+            "John",
+            "Zechariah",
+            "James"
+          ],
+          "explain": "He obeyed the angel, and right away he could speak again."
+        },
+        {
+          "day": 187,
+          "q": "Where did Mary lay baby Jesus?",
+          "options": [
+            "In a manger",
+            "In a palace bed",
+            "In a boat"
+          ],
+          "explain": "The King of the world was born in a humble place."
+        },
+        {
+          "day": 189,
+          "q": "What led the wise men to Jesus?",
+          "options": [
+            "A star",
+            "A river",
+            "An army"
+          ],
+          "explain": "They followed the star and worshiped Jesus with gifts."
+        }
+      ]
+    },
+    {
+      "week": 28,
+      "source": "a0d3b954",
+      "memory": {
+        "ref": "Matthew 3:17",
+        "text": "And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased."
+      },
+      "questions": [
+        {
+          "day": 190,
+          "q": "Where did Mary and Joseph find twelve-year-old Jesus?",
+          "options": [
+            "In the temple",
+            "In the market",
+            "At the lake"
+          ],
+          "explain": "Jesus was listening and asking questions in His Father's house."
+        },
+        {
+          "day": 191,
+          "q": "What did John the Baptist eat in the wilderness?",
+          "options": [
+            "Locusts and wild honey",
+            "Bread and fish",
+            "Figs and milk"
+          ],
+          "explain": "John lived simply while he called people to turn back to God."
+        },
+        {
+          "day": 192,
+          "q": "What came down like a dove when Jesus was baptized?",
+          "options": [
+            "The Spirit of God",
+            "An angel",
+            "A cloud of fire"
+          ],
+          "explain": "The Father spoke and the Spirit came. God showed His love for His Son."
+        },
+        {
+          "day": 193,
+          "q": "How did Jesus answer each temptation in the wilderness?",
+          "options": [
+            "With words from Scripture",
+            "By running away",
+            "By calling angels"
+          ],
+          "explain": "Jesus used God's Word to stand strong."
+        },
+        {
+          "day": 196,
+          "q": "What was Jesus' first sign in John's Gospel?",
+          "options": [
+            "Turning water into wine",
+            "Walking on water",
+            "Feeding five thousand"
+          ],
+          "explain": "At a wedding in Cana, Jesus showed His glory."
+        }
+      ]
+    },
+    {
+      "week": 29,
+      "source": "34669e39",
+      "memory": {
+        "ref": "Matthew 5:16",
+        "text": "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven."
+      },
+      "questions": [
+        {
+          "day": 197,
+          "q": "What did Jesus say He would make Peter and Andrew?",
+          "options": [
+            "Fishers of people",
+            "Kings",
+            "Builders"
+          ],
+          "explain": "They left their nets and followed Him right away."
+        },
+        {
+          "day": 199,
+          "q": "Jesus said His followers are the salt of the earth and the what of the world?",
+          "options": [
+            "Light",
+            "Bread",
+            "Rock"
+          ],
+          "explain": "A light on a hill can't be hidden. Our good deeds point to God."
+        },
+        {
+          "day": 200,
+          "q": "What did Jesus say to do for our enemies?",
+          "options": [
+            "Love them and pray for them",
+            "Avoid them forever",
+            "Get even"
+          ],
+          "explain": "Jesus asks us to love like our Father in heaven loves."
+        },
+        {
+          "day": 202,
+          "q": "Where did the wise man build his house?",
+          "options": [
+            "On the rock",
+            "On the sand",
+            "In a tree"
+          ],
+          "explain": "Hearing and doing Jesus' words gives us a strong foundation."
+        },
+        {
+          "day": 203,
+          "q": "What did the Roman centurion ask Jesus to do?",
+          "options": [
+            "Just say the word to heal his servant",
+            "Come to a feast",
+            "Become his king"
+          ],
+          "explain": "Jesus was amazed at his faith, and the servant was healed."
+        }
+      ]
+    },
+    {
+      "week": 30,
+      "source": "01987cd3",
+      "memory": {
+        "ref": "Mark 4:39",
+        "text": "And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm."
+      },
+      "questions": [
+        {
+          "day": 204,
+          "q": "How did four friends get the paralyzed man to Jesus?",
+          "options": [
+            "They lowered him through the roof",
+            "They waited outside for a week",
+            "They climbed in a window"
+          ],
+          "explain": "Jesus saw their faith, forgave the man and healed him."
+        },
+        {
+          "day": 205,
+          "q": "What did Jesus say to calm the storm?",
+          "options": [
+            "Peace, be still",
+            "Go away, wind",
+            "Stop raining"
+          ],
+          "explain": "Even the wind and waves obey Jesus."
+        },
+        {
+          "day": 208,
+          "q": "Who shared five loaves and two fish?",
+          "options": [
+            "A boy",
+            "Peter",
+            "A soldier"
+          ],
+          "explain": "Jesus gave thanks, and the small lunch fed thousands."
+        },
+        {
+          "day": 209,
+          "q": "Who stepped out of the boat to walk toward Jesus on the water?",
+          "options": [
+            "Peter",
+            "John",
+            "Judas"
+          ],
+          "explain": "When Peter began to sink, Jesus reached out and caught him."
+        },
+        {
+          "day": 210,
+          "q": "Where did Jesus tell the man born blind to wash?",
+          "options": [
+            "The pool of Siloam",
+            "The Jordan River",
+            "The Sea of Galilee"
+          ],
+          "explain": "He washed, and for the first time in his life he could see."
+        }
+      ]
+    },
+    {
+      "week": 31,
+      "source": "34d94665",
+      "memory": {
+        "ref": "Matthew 16:16",
+        "text": "And Simon Peter answered and said, Thou art the Christ, the Son of the living God."
+      },
+      "questions": [
+        {
+          "day": 211,
+          "q": "What was Matthew's job before he followed Jesus?",
+          "options": [
+            "Tax collector",
+            "Fisherman",
+            "Carpenter"
+          ],
+          "explain": "Jesus called Matthew, and he got up and followed."
+        },
+        {
+          "day": 212,
+          "q": "When Jesus sent out the Twelve, what did He tell them to take?",
+          "options": [
+            "Nothing extra for the journey",
+            "Lots of money",
+            "Swords"
+          ],
+          "explain": "They trusted God to provide as they shared the good news."
+        },
+        {
+          "day": 213,
+          "q": "When Jesus asked, 'Who do you say I am?', what did Peter answer?",
+          "options": [
+            "You are the Christ, the Son of the living God",
+            "You are a prophet",
+            "You are John the Baptist"
+          ],
+          "explain": "Jesus said the Father had shown Peter this truth."
+        },
+        {
+          "day": 215,
+          "q": "Jesus said whoever wants to be first must be what?",
+          "options": [
+            "The servant of all",
+            "The strongest",
+            "The richest"
+          ],
+          "explain": "In God's kingdom, greatness looks like serving others."
+        },
+        {
+          "day": 216,
+          "q": "What did Jesus tell the rich young man to do?",
+          "options": [
+            "Sell his things, give to the poor, and follow Him",
+            "Build a bigger house",
+            "Become a priest"
+          ],
+          "explain": "Jesus looked at him and loved him, but the man went away sad."
+        }
+      ]
+    },
+    {
+      "week": 32,
+      "source": "c768efa3",
+      "memory": {
+        "ref": "Luke 19:10",
+        "text": "For the Son of man is come to seek and to save that which was lost."
+      },
+      "questions": [
+        {
+          "day": 218,
+          "q": "What did Jesus do for the man with leprosy?",
+          "options": [
+            "Touched him and healed him",
+            "Sent him away",
+            "Told him to come back later"
+          ],
+          "explain": "No one touched people with leprosy, but Jesus did."
+        },
+        {
+          "day": 220,
+          "q": "What did Jesus do in the town of Nain?",
+          "options": [
+            "Raised a widow's son to life",
+            "Fed a crowd",
+            "Calmed a storm"
+          ],
+          "explain": "Jesus' heart went out to the grieving mother."
+        },
+        {
+          "day": 222,
+          "q": "When the disciples tried to stop the children, what did Jesus say?",
+          "options": [
+            "Let the little children come to me",
+            "Children must wait",
+            "Send them home"
+          ],
+          "explain": "Jesus welcomed and blessed the children."
+        },
+        {
+          "day": 223,
+          "q": "Why did Zacchaeus climb a tree?",
+          "options": [
+            "He was short and wanted to see Jesus",
+            "To hide from Jesus",
+            "To pick fruit"
+          ],
+          "explain": "Jesus called him by name and came to his house."
+        },
+        {
+          "day": 224,
+          "q": "Jesus healed ten men with leprosy. How many came back to thank Him?",
+          "options": [
+            "One",
+            "Five",
+            "All ten"
+          ],
+          "explain": "The one who returned was a Samaritan, and Jesus praised his thankful heart."
+        }
+      ]
+    },
+    {
+      "week": 33,
+      "source": "669ed0b8",
+      "memory": {
+        "ref": "Luke 15:7",
+        "text": "I say unto you, that likewise joy shall be in heaven over one sinner that repenteth, more than over ninety and nine just persons, which need no repentance."
+      },
+      "questions": [
+        {
+          "day": 225,
+          "q": "In the parable of the soils, what does the seed stand for?",
+          "options": [
+            "God's word",
+            "Money",
+            "Rain"
+          ],
+          "explain": "Good soil is a heart that hears God's word and lives it."
+        },
+        {
+          "day": 226,
+          "q": "Jesus said the kingdom is like a tiny what seed?",
+          "options": [
+            "Mustard",
+            "Apple",
+            "Sunflower"
+          ],
+          "explain": "A tiny seed grows into a big plant where birds can rest."
+        },
+        {
+          "day": 227,
+          "q": "What did the man do after finding treasure hidden in a field?",
+          "options": [
+            "Sold all he had to buy the field",
+            "Told everyone",
+            "Buried it somewhere else"
+          ],
+          "explain": "God's kingdom is worth more than everything else."
+        },
+        {
+          "day": 228,
+          "q": "In Jesus' story, who stopped to help the hurt man on the road?",
+          "options": [
+            "A Samaritan",
+            "A priest",
+            "A Levite"
+          ],
+          "explain": "Jesus said, 'Go and do likewise.'"
+        },
+        {
+          "day": 230,
+          "q": "When the lost son came home, what did his father do?",
+          "options": [
+            "Ran to hug him and threw a party",
+            "Sent him away",
+            "Made him sleep outside"
+          ],
+          "explain": "This is how God welcomes people who come home to Him."
+        }
+      ]
+    },
+    {
+      "week": 34,
+      "source": "1b5e6ff0",
+      "memory": {
+        "ref": "Matthew 6:9",
+        "text": "After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name."
+      },
+      "questions": [
+        {
+          "day": 232,
+          "q": "What prayer did Jesus teach His disciples?",
+          "options": [
+            "The Lord's Prayer",
+            "The Song of Moses",
+            "Psalm 23"
+          ],
+          "explain": "Jesus taught us to call God 'Our Father.'"
+        },
+        {
+          "day": 233,
+          "q": "In Jesus' story, why did the sleepy friend finally give bread at midnight?",
+          "options": [
+            "His friend kept asking",
+            "He was paid",
+            "The bakery opened"
+          ],
+          "explain": "Jesus encourages us to keep asking, seeking and knocking."
+        },
+        {
+          "day": 234,
+          "q": "Which man went home right with God?",
+          "options": [
+            "The humble tax collector",
+            "The proud Pharisee",
+            "Neither of them"
+          ],
+          "explain": "God welcomes humble hearts that ask for mercy."
+        },
+        {
+          "day": 235,
+          "q": "What did Mary do while Martha was busy working?",
+          "options": [
+            "Sat at Jesus' feet and listened",
+            "Went to the market",
+            "Fell asleep"
+          ],
+          "explain": "Jesus said Mary had chosen what was best."
+        },
+        {
+          "day": 236,
+          "q": "Jesus said true worshipers worship the Father in spirit and in what?",
+          "options": [
+            "Truth",
+            "Gold",
+            "Silence"
+          ],
+          "explain": "God looks for worship that is real and from the heart."
+        }
+      ]
+    },
+    {
+      "week": 35,
+      "source": "483dcdea",
+      "memory": {
+        "ref": "John 10:11",
+        "text": "I am the good shepherd: the good shepherd giveth his life for the sheep."
+      },
+      "questions": [
+        {
+          "day": 239,
+          "q": "Who appeared with Jesus on the mountain when His face shone?",
+          "options": [
+            "Moses and Elijah",
+            "Abraham and Isaac",
+            "David and Solomon"
+          ],
+          "explain": "A voice said, 'This is my beloved Son. Listen to Him.'"
+        },
+        {
+          "day": 241,
+          "q": "What does the good shepherd do for his sheep?",
+          "options": [
+            "Lays down his life for them",
+            "Sells them",
+            "Leaves them alone"
+          ],
+          "explain": "Jesus is our Good Shepherd who knows each of us by name."
+        },
+        {
+          "day": 242,
+          "q": "What did Jesus call into the tomb?",
+          "options": [
+            "Lazarus, come out!",
+            "Wake up, Peter!",
+            "Roll the stone away!"
+          ],
+          "explain": "Lazarus walked out alive after four days in the tomb."
+        },
+        {
+          "day": 243,
+          "q": "Who heard Jesus say, 'I am the resurrection and the life'?",
+          "options": [
+            "Martha",
+            "Mary Magdalene",
+            "Peter"
+          ],
+          "explain": "Martha answered that she believed Jesus is the Christ."
+        },
+        {
+          "day": 244,
+          "q": "What did Mary pour on Jesus' feet?",
+          "options": [
+            "Expensive perfume",
+            "Water from a well",
+            "Lamp oil"
+          ],
+          "explain": "The whole house was filled with the smell of her loving gift."
+        }
+      ]
+    },
+    {
+      "week": 36,
+      "source": "928ac145",
+      "memory": {
+        "ref": "Luke 19:38",
+        "text": "Blessed be the King that cometh in the name of the Lord: peace in heaven, and glory in the highest."
+      },
+      "questions": [
+        {
+          "day": 246,
+          "q": "Toward which city did Jesus set His face to go?",
+          "options": [
+            "Jerusalem",
+            "Rome",
+            "Egypt"
+          ],
+          "explain": "Jesus knew what waited there, and He went anyway, out of love."
+        },
+        {
+          "day": 247,
+          "q": "Jesus told people to work hard to enter through which door?",
+          "options": [
+            "The narrow door",
+            "The golden door",
+            "The back door"
+          ],
+          "explain": "Jesus calls us to follow Him wholeheartedly."
+        },
+        {
+          "day": 249,
+          "q": "What did the persistent widow keep asking the judge for?",
+          "options": [
+            "Justice",
+            "Money",
+            "A house"
+          ],
+          "explain": "Jesus told this story so we would always pray and not give up."
+        },
+        {
+          "day": 250,
+          "q": "What did the blind man near Jericho call out?",
+          "options": [
+            "Jesus, Son of David, have mercy on me!",
+            "Give me money!",
+            "Please be quiet!"
+          ],
+          "explain": "People told him to hush, but he called louder, and Jesus healed him."
+        },
+        {
+          "day": 251,
+          "q": "What did people spread on the road as Jesus rode into Jerusalem?",
+          "options": [
+            "Their cloaks",
+            "Gold coins",
+            "Snow"
+          ],
+          "explain": "The crowd praised God for the King who comes in the Lord's name."
+        }
+      ]
+    },
+    {
+      "week": 37,
+      "source": "fdf44459",
+      "memory": {
+        "ref": "John 13:34",
+        "text": "A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another."
+      },
+      "questions": [
+        {
+          "day": 253,
+          "q": "How did Jesus show His disciples how to serve?",
+          "options": [
+            "He washed their feet",
+            "He gave them crowns",
+            "He built them a house"
+          ],
+          "explain": "The Teacher took the job of a servant."
+        },
+        {
+          "day": 254,
+          "q": "What new command did Jesus give?",
+          "options": [
+            "Love one another as I have loved you",
+            "Never rest",
+            "Pray only at night"
+          ],
+          "explain": "Our love for each other shows we belong to Jesus."
+        },
+        {
+          "day": 255,
+          "q": "At the Last Supper, what did Jesus share so we would remember Him?",
+          "options": [
+            "Bread and the cup",
+            "Fish and honey",
+            "Figs and water"
+          ],
+          "explain": "Jesus said to do this in remembrance of Him."
+        },
+        {
+          "day": 257,
+          "q": "How many times did Peter say he didn't know Jesus before the rooster crowed?",
+          "options": [
+            "Three",
+            "Seven",
+            "One"
+          ],
+          "explain": "Peter wept, but later Jesus lovingly restored him."
+        },
+        {
+          "day": 258,
+          "q": "What did Jesus pray for the people who crucified Him?",
+          "options": [
+            "Father, forgive them",
+            "Punish them",
+            "Nothing at all"
+          ],
+          "explain": "Even on the cross, Jesus showed forgiving love."
+        }
+      ]
+    },
+    {
+      "week": 38,
+      "source": "ffeae12b",
+      "memory": {
+        "ref": "Luke 24:6",
+        "text": "He is not here, but is risen."
+      },
+      "questions": [
+        {
+          "day": 260,
+          "q": "What did the women find at Jesus' tomb?",
+          "options": [
+            "The stone rolled away and the tomb empty",
+            "Soldiers asleep inside",
+            "A locked door"
+          ],
+          "explain": "Angels said, 'He is not here; He has risen!'"
+        },
+        {
+          "day": 261,
+          "q": "When did the two travelers recognize Jesus at Emmaus?",
+          "options": [
+            "When He broke the bread",
+            "When He sang",
+            "When it rained"
+          ],
+          "explain": "Their hearts had been burning as He explained the Scriptures."
+        },
+        {
+          "day": 263,
+          "q": "What did Thomas say when he saw the risen Jesus?",
+          "options": [
+            "My Lord and my God!",
+            "I still don't believe",
+            "Who are you?"
+          ],
+          "explain": "Jesus blessed everyone who believes without seeing."
+        },
+        {
+          "day": 264,
+          "q": "What happened when the disciples threw their net on the right side?",
+          "options": [
+            "They caught a huge number of fish",
+            "The net stayed empty",
+            "The boat sank"
+          ],
+          "explain": "Then Jesus made them breakfast on the beach."
+        },
+        {
+          "day": 265,
+          "q": "How many times did Jesus ask Peter, 'Do you love me?'",
+          "options": [
+            "Three",
+            "Two",
+            "Seven"
+          ],
+          "explain": "Three questions for three denials. Jesus gave Peter a fresh start."
+        }
+      ]
+    },
+    {
+      "week": 39,
+      "source": "368c2746",
+      "memory": {
+        "ref": "Acts 1:8",
+        "text": "But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth."
+      },
+      "questions": [
+        {
+          "day": 267,
+          "q": "What did Jesus tell the disciples to wait for before He went up to heaven?",
+          "options": [
+            "The gift of the Holy Spirit",
+            "A new king",
+            "A ship"
+          ],
+          "explain": "Jesus promised power to tell the world about Him."
+        },
+        {
+          "day": 268,
+          "q": "Who was chosen to take Judas's place among the apostles?",
+          "options": [
+            "Matthias",
+            "Barnabas",
+            "Paul"
+          ],
+          "explain": "The believers prayed together before choosing."
+        },
+        {
+          "day": 269,
+          "q": "What appeared over the believers on the day of Pentecost?",
+          "options": [
+            "Tongues like fire",
+            "Rainbows",
+            "Doves"
+          ],
+          "explain": "The Spirit came, and they spoke in other languages about God's wonders."
+        },
+        {
+          "day": 270,
+          "q": "About how many people were baptized after Peter's message?",
+          "options": [
+            "About three thousand",
+            "About thirty",
+            "About twelve"
+          ],
+          "explain": "The church grew in a single day!"
+        },
+        {
+          "day": 272,
+          "q": "What did Peter give the man who couldn't walk at the temple gate?",
+          "options": [
+            "Healing in Jesus' name",
+            "Silver and gold",
+            "A new mat"
+          ],
+          "explain": "The man jumped up, walking and praising God."
+        }
+      ]
+    },
+    {
+      "week": 40,
+      "source": "4713152e",
+      "memory": {
+        "ref": "Acts 4:32",
+        "text": "And the multitude of them that believed were of one heart and of one soul."
+      },
+      "questions": [
+        {
+          "day": 274,
+          "q": "Which generous man was nicknamed 'son of encouragement'?",
+          "options": [
+            "Barnabas",
+            "Ananias",
+            "Simon"
+          ],
+          "explain": "Barnabas sold a field and gave the money to help others."
+        },
+        {
+          "day": 276,
+          "q": "Why were seven helpers chosen in the early church?",
+          "options": [
+            "To share food fairly with widows",
+            "To lead an army",
+            "To build a temple"
+          ],
+          "explain": "Serving people well let the apostles keep teaching and praying."
+        },
+        {
+          "day": 277,
+          "q": "What did Stephen see as he was dying?",
+          "options": [
+            "Jesus standing at God's right hand",
+            "A burning bush",
+            "A ladder to heaven"
+          ],
+          "explain": "Like Jesus, Stephen forgave the people who hurt him."
+        },
+        {
+          "day": 279,
+          "q": "What was the Ethiopian official reading when Philip met him?",
+          "options": [
+            "Isaiah",
+            "Genesis",
+            "Psalms"
+          ],
+          "explain": "Philip explained that the passage was about Jesus."
+        },
+        {
+          "day": 280,
+          "q": "What was Tabitha, also called Dorcas, known for?",
+          "options": [
+            "Making clothes and helping the poor",
+            "Singing loudly",
+            "Fishing"
+          ],
+          "explain": "God used Peter to raise her to life, and many believed."
+        }
+      ]
+    },
+    {
+      "week": 41,
+      "source": "1b0d09dd",
+      "memory": {
+        "ref": "2 Corinthians 5:17",
+        "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."
+      },
+      "questions": [
+        {
+          "day": 281,
+          "q": "What happened to Saul on the road to Damascus?",
+          "options": [
+            "A bright light shone and Jesus spoke to him",
+            "He found treasure",
+            "He fell into a river"
+          ],
+          "explain": "Saul, who hurt Christians, met Jesus and was changed."
+        },
+        {
+          "day": 282,
+          "q": "Whom did God send to pray for Saul?",
+          "options": [
+            "Ananias",
+            "Peter",
+            "Barnabas"
+          ],
+          "explain": "Ananias was afraid, but he obeyed and called Saul 'Brother.'"
+        },
+        {
+          "day": 283,
+          "q": "How did Saul escape from Damascus?",
+          "options": [
+            "He was lowered in a basket over the wall",
+            "He hid on a ship",
+            "He dressed as a soldier"
+          ],
+          "explain": "His new friends helped him escape danger."
+        },
+        {
+          "day": 284,
+          "q": "In Peter's vision, what came down from heaven?",
+          "options": [
+            "A large sheet full of animals",
+            "A golden ladder",
+            "A burning scroll"
+          ],
+          "explain": "God was teaching Peter that the good news is for everyone."
+        },
+        {
+          "day": 286,
+          "q": "Which servant girl was so excited to hear Peter at the door that she forgot to open it?",
+          "options": [
+            "Rhoda",
+            "Lydia",
+            "Mary"
+          ],
+          "explain": "The church had been praying, and God set Peter free!"
+        }
+      ]
+    },
+    {
+      "week": 42,
+      "source": "b3b85a2f",
+      "memory": {
+        "ref": "Acts 16:31",
+        "text": "Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house."
+      },
+      "questions": [
+        {
+          "day": 288,
+          "q": "What did Lydia sell?",
+          "options": [
+            "Purple cloth",
+            "Pottery",
+            "Fish"
+          ],
+          "explain": "Lydia believed and opened her home to Paul and his friends."
+        },
+        {
+          "day": 289,
+          "q": "What were Paul and Silas doing at midnight in prison?",
+          "options": [
+            "Praying and singing hymns",
+            "Sleeping",
+            "Digging a tunnel"
+          ],
+          "explain": "An earthquake opened the doors, and the jailer's family believed."
+        },
+        {
+          "day": 290,
+          "q": "Why were the people of Berea praised?",
+          "options": [
+            "They searched the Scriptures every day",
+            "They were very rich",
+            "They built a big synagogue"
+          ],
+          "explain": "They checked what they heard against God's Word."
+        },
+        {
+          "day": 291,
+          "q": "In Athens, Paul found an altar 'To an unknown...' what?",
+          "options": [
+            "God",
+            "King",
+            "Hero"
+          ],
+          "explain": "Paul told them about the true God who made the world."
+        },
+        {
+          "day": 294,
+          "q": "On which island did Paul land after the shipwreck?",
+          "options": [
+            "Malta",
+            "Crete",
+            "Cyprus"
+          ],
+          "explain": "Everyone on board reached land safely, just as God promised."
+        }
+      ]
+    },
+    {
+      "week": 43,
+      "source": "c88d674a",
+      "memory": {
+        "ref": "Romans 8:38-39",
+        "text": "For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord."
+      },
+      "questions": [
+        {
+          "day": 295,
+          "q": "Paul was not ashamed of the gospel because it is what?",
+          "options": [
+            "The power of God for salvation",
+            "A secret",
+            "Just a nice story"
+          ],
+          "explain": "The good news can change anyone who believes."
+        },
+        {
+          "day": 296,
+          "q": "Romans 3 says everyone has sinned and falls short of what?",
+          "options": [
+            "The glory of God",
+            "Their goals",
+            "The laws of Rome"
+          ],
+          "explain": "Everyone needs God's grace, and God offers it freely in Jesus."
+        },
+        {
+          "day": 297,
+          "q": "How does Romans 5 say God showed His love?",
+          "options": [
+            "Christ died for us while we were still sinners",
+            "By making us rich",
+            "By keeping every problem away"
+          ],
+          "explain": "God loved us before we ever loved Him."
+        },
+        {
+          "day": 300,
+          "q": "What can separate us from the love of God in Christ?",
+          "options": [
+            "Nothing",
+            "Hard times",
+            "Being far away"
+          ],
+          "explain": "Nothing in all creation can separate God's children from His love."
+        },
+        {
+          "day": 301,
+          "q": "Romans 12 says to offer our bodies to God as a what?",
+          "options": [
+            "Living sacrifice",
+            "Temple tax",
+            "Building"
+          ],
+          "explain": "Our whole lives can be worship to God."
+        }
+      ]
+    },
+    {
+      "week": 44,
+      "source": "ab502628",
+      "memory": {
+        "ref": "1 Corinthians 13:13",
+        "text": "And now abideth faith, hope, charity, these three; but the greatest of these is charity."
+      },
+      "questions": [
+        {
+          "day": 302,
+          "q": "Paul compares the church to what?",
+          "options": [
+            "A body with many parts",
+            "A city wall",
+            "A river"
+          ],
+          "explain": "Every person matters and has a part to play."
+        },
+        {
+          "day": 303,
+          "q": "1 Corinthians 13 says love is patient and what?",
+          "options": [
+            "Kind",
+            "Loud",
+            "Fast"
+          ],
+          "explain": "Love is not proud or rude, and it never gives up."
+        },
+        {
+          "day": 305,
+          "q": "According to Paul, how many people saw the risen Jesus at one time?",
+          "options": [
+            "More than five hundred",
+            "Twelve",
+            "Seventy"
+          ],
+          "explain": "Many eyewitnesses saw Jesus alive."
+        },
+        {
+          "day": 307,
+          "q": "Paul says we carry God's treasure in what?",
+          "options": [
+            "Jars of clay",
+            "Golden boxes",
+            "Locked chests"
+          ],
+          "explain": "God's power shines through ordinary, breakable people."
+        },
+        {
+          "day": 308,
+          "q": "What kind of giver does God love?",
+          "options": [
+            "A cheerful giver",
+            "A rich giver",
+            "A secret giver"
+          ],
+          "explain": "God loves when we give gladly, not grudgingly."
+        }
+      ]
+    },
+    {
+      "week": 45,
+      "source": "4fc6108d",
+      "memory": {
+        "ref": "Galatians 5:22-23",
+        "text": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law."
+      },
+      "questions": [
+        {
+          "day": 309,
+          "q": "Galatians 2 says we are made right with God by what?",
+          "options": [
+            "Faith in Jesus Christ",
+            "Keeping every rule perfectly",
+            "Being born in the right family"
+          ],
+          "explain": "Grace is a gift we receive, not a prize we earn."
+        },
+        {
+          "day": 310,
+          "q": "Galatians 3 says that in Christ Jesus we are all what?",
+          "options": [
+            "One",
+            "Strangers",
+            "Servants of Rome"
+          ],
+          "explain": "Jesus brings all kinds of people together into one family."
+        },
+        {
+          "day": 312,
+          "q": "Which of these is part of the fruit of the Spirit?",
+          "options": [
+            "Patience",
+            "Pride",
+            "Jealousy"
+          ],
+          "explain": "The Spirit grows love, joy, peace, patience and more in us."
+        },
+        {
+          "day": 313,
+          "q": "Ephesians 1 says God chose and adopted us as His what?",
+          "options": [
+            "Children",
+            "Soldiers",
+            "Guests"
+          ],
+          "explain": "God was pleased to welcome us into His family."
+        },
+        {
+          "day": 315,
+          "q": "In the armor of God, what is the sword of the Spirit?",
+          "options": [
+            "The word of God",
+            "Prayer",
+            "Faith"
+          ],
+          "explain": "Faith is the shield. God's Word is our sword."
+        }
+      ]
+    },
+    {
+      "week": 46,
+      "source": "ab072bbd",
+      "memory": {
+        "ref": "Philippians 4:4",
+        "text": "Rejoice in the Lord alway: and again I say, Rejoice."
+      },
+      "questions": [
+        {
+          "day": 316,
+          "q": "Where was Paul when he wrote his joyful letter to the Philippians?",
+          "options": [
+            "In chains as a prisoner",
+            "On a beach",
+            "In a palace"
+          ],
+          "explain": "Paul's joy came from Jesus, not his circumstances."
+        },
+        {
+          "day": 317,
+          "q": "Philippians 2 says to value others above whom?",
+          "options": [
+            "Yourselves",
+            "Kings",
+            "Angels"
+          ],
+          "explain": "Jesus humbled Himself, and we can follow His example."
+        },
+        {
+          "day": 318,
+          "q": "Philippians 2 says God's children shine like what?",
+          "options": [
+            "Stars",
+            "Candles",
+            "Gold"
+          ],
+          "explain": "Living God's way shines in a dark world."
+        },
+        {
+          "day": 319,
+          "q": "What did Paul say he presses on toward?",
+          "options": [
+            "The goal, to win the prize",
+            "A bigger house",
+            "Being famous"
+          ],
+          "explain": "Paul kept running his race toward Jesus."
+        },
+        {
+          "day": 320,
+          "q": "Instead of being anxious, what does Philippians 4 tell us to do?",
+          "options": [
+            "Pray with thanksgiving",
+            "Worry harder",
+            "Keep it secret"
+          ],
+          "explain": "Then God's peace guards our hearts and minds."
+        }
+      ]
+    },
+    {
+      "week": 47,
+      "source": "680787f8",
+      "memory": {
+        "ref": "2 Timothy 3:16",
+        "text": "All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness."
+      },
+      "questions": [
+        {
+          "day": 323,
+          "q": "1 Thessalonians 5 says to encourage one another and do what?",
+          "options": [
+            "Build each other up",
+            "Compete",
+            "Keep score"
+          ],
+          "explain": "Kind words help each other keep going."
+        },
+        {
+          "day": 324,
+          "q": "Who first taught Timothy his sincere faith?",
+          "options": [
+            "His grandmother Lois and mother Eunice",
+            "A Roman soldier",
+            "King Herod"
+          ],
+          "explain": "Faith can be passed down in families."
+        },
+        {
+          "day": 326,
+          "q": "What does 2 Timothy 3 say Scripture is useful for?",
+          "options": [
+            "Teaching and training in righteousness",
+            "Only history",
+            "Only for priests"
+          ],
+          "explain": "God's Word equips us for every good work."
+        },
+        {
+          "day": 327,
+          "q": "Near the end of his life, Paul said he had finished what?",
+          "options": [
+            "The race",
+            "A building",
+            "A trip to Spain"
+          ],
+          "explain": "Paul kept the faith all the way to the end."
+        },
+        {
+          "day": 328,
+          "q": "Paul told Timothy not to let anyone look down on him because he was what?",
+          "options": [
+            "Young",
+            "Short",
+            "Poor"
+          ],
+          "explain": "Even young people can be an example in speech, love and faith."
+        }
+      ]
+    },
+    {
+      "week": 48,
+      "source": "8e010b63",
+      "memory": {
+        "ref": "Hebrews 6:19",
+        "text": "Which hope we have as an anchor of the soul, both sure and stedfast."
+      },
+      "questions": [
+        {
+          "day": 330,
+          "q": "Hebrews 1 says that in these last days God has spoken to us through whom?",
+          "options": [
+            "His Son",
+            "Angels only",
+            "A talking donkey"
+          ],
+          "explain": "Jesus shows us exactly what God is like."
+        },
+        {
+          "day": 331,
+          "q": "Why can we come to God's throne with confidence?",
+          "options": [
+            "Jesus understands our weakness",
+            "We are perfect",
+            "We bring gifts"
+          ],
+          "explain": "Jesus was tempted like us, so He helps us with mercy."
+        },
+        {
+          "day": 332,
+          "q": "Hebrews 6 compares our hope in God to what?",
+          "options": [
+            "An anchor for the soul",
+            "A sail",
+            "A kite"
+          ],
+          "explain": "God's promises keep us steady in every storm."
+        },
+        {
+          "day": 334,
+          "q": "Hebrews 11 says faith is being sure of what we hope for and certain of what?",
+          "options": [
+            "What we do not see",
+            "What we can touch",
+            "What we already own"
+          ],
+          "explain": "Noah, Abraham and Sarah trusted God's promises."
+        },
+        {
+          "day": 335,
+          "q": "Hebrews 12 says to run our race with our eyes fixed on whom?",
+          "options": [
+            "Jesus",
+            "The crowd",
+            "The finish line"
+          ],
+          "explain": "Jesus is the One who starts and finishes our faith."
+        }
+      ]
+    },
+    {
+      "week": 49,
+      "source": "efd16524",
+      "memory": {
+        "ref": "James 1:22",
+        "text": "But be ye doers of the word, and not hearers only, deceiving your own selves."
+      },
+      "questions": [
+        {
+          "day": 337,
+          "q": "James says to consider it joy when you face what?",
+          "options": [
+            "Trials",
+            "Holidays",
+            "Birthdays"
+          ],
+          "explain": "Hard times can grow patience and strong faith."
+        },
+        {
+          "day": 338,
+          "q": "James says be quick to listen, slow to speak and slow to what?",
+          "options": [
+            "Become angry",
+            "Eat",
+            "Walk"
+          ],
+          "explain": "Listening well is a way of loving others."
+        },
+        {
+          "day": 339,
+          "q": "What does James 2 warn against?",
+          "options": [
+            "Favoritism",
+            "Hard work",
+            "Generosity"
+          ],
+          "explain": "God wants us to treat rich and poor with the same respect."
+        },
+        {
+          "day": 340,
+          "q": "James says faith without what is dead?",
+          "options": [
+            "Works",
+            "Music",
+            "Money"
+          ],
+          "explain": "Real faith shows up in what we do."
+        },
+        {
+          "day": 341,
+          "q": "James compares the tongue to a small what that steers a big ship?",
+          "options": [
+            "Rudder",
+            "Sail",
+            "Anchor"
+          ],
+          "explain": "Our words are small but powerful, so we choose them with care."
+        }
+      ]
+    },
+    {
+      "week": 50,
+      "source": "bbf8dc9c",
+      "memory": {
+        "ref": "1 John 4:19",
+        "text": "We love him, because he first loved us."
+      },
+      "questions": [
+        {
+          "day": 344,
+          "q": "1 John says God is what, and in Him there is no darkness at all?",
+          "options": [
+            "Light",
+            "Fire",
+            "Wind"
+          ],
+          "explain": "When we walk in the light, we have fellowship with God and each other."
+        },
+        {
+          "day": 346,
+          "q": "1 John 3 says the Father loves us so much that we are called His what?",
+          "options": [
+            "Children",
+            "Servants",
+            "Guests"
+          ],
+          "explain": "That is who we really are: God's children!"
+        },
+        {
+          "day": 347,
+          "q": "1 John 3 says to love not just with words but with what?",
+          "options": [
+            "Actions and truth",
+            "Gifts only",
+            "Loud voices"
+          ],
+          "explain": "Love shows up in what we do for others."
+        },
+        {
+          "day": 349,
+          "q": "1 John 4 says perfect love drives out what?",
+          "options": [
+            "Fear",
+            "Joy",
+            "Hope"
+          ],
+          "explain": "God's love makes us secure, not afraid."
+        },
+        {
+          "day": 349,
+          "q": "Finish the verse from 1 John 4: 'God is...'",
+          "options": [
+            "Love",
+            "Far away",
+            "Angry"
+          ],
+          "explain": "Everyone who loves is born of God and knows God."
+        }
+      ]
+    },
+    {
+      "week": 51,
+      "source": "9396632f",
+      "memory": {
+        "ref": "Revelation 21:5",
+        "text": "Behold, I make all things new."
+      },
+      "questions": [
+        {
+          "day": 351,
+          "q": "Where was John when he saw his vision of the risen Jesus?",
+          "options": [
+            "The island of Patmos",
+            "Jerusalem",
+            "Rome"
+          ],
+          "explain": "Jesus told John, 'Do not be afraid. I am the First and the Last.'"
+        },
+        {
+          "day": 352,
+          "q": "What did Jesus tell the church in Ephesus to return to?",
+          "options": [
+            "Their first love",
+            "Their old city",
+            "Their old jobs"
+          ],
+          "explain": "Jesus wants hearts that love Him above all."
+        },
+        {
+          "day": 354,
+          "q": "Who alone was worthy to open the scroll?",
+          "options": [
+            "The Lamb",
+            "An angel",
+            "John"
+          ],
+          "explain": "Jesus, the Lamb, is worthy of all praise."
+        },
+        {
+          "day": 355,
+          "q": "Where did the great crowd worshiping God come from?",
+          "options": [
+            "Every nation, tribe, people and language",
+            "Only Israel",
+            "Only Rome"
+          ],
+          "explain": "God's family includes people from all over the world."
+        },
+        {
+          "day": 357,
+          "q": "In the new creation, what will God wipe away?",
+          "options": [
+            "Every tear",
+            "The stars",
+            "All music"
+          ],
+          "explain": "There will be no more death, sadness or pain."
+        }
+      ]
+    },
+    {
+      "week": 52,
+      "source": "9f08d23c",
+      "memory": {
+        "ref": "John 3:16",
+        "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
+      },
+      "questions": [
+        {
+          "day": 358,
+          "q": "After making people in His image, what did God call everything He had made?",
+          "options": [
+            "Very good",
+            "Almost done",
+            "Too much"
+          ],
+          "explain": "The story began with a good world made by a loving God."
+        },
+        {
+          "day": 359,
+          "q": "God promised Abram that through him all families of the earth would be what?",
+          "options": [
+            "Blessed",
+            "Rich",
+            "Famous"
+          ],
+          "explain": "That promise came true through Jesus, Abraham's descendant."
+        },
+        {
+          "day": 360,
+          "q": "How did Israel cross the sea when God set them free?",
+          "options": [
+            "On dry ground",
+            "On a bridge",
+            "By boat"
+          ],
+          "explain": "God made a way where there was no way."
+        },
+        {
+          "day": 362,
+          "q": "John 1 calls Jesus the what, who became flesh and lived among us?",
+          "options": [
+            "The Word",
+            "The Lamp",
+            "The Song"
+          ],
+          "explain": "God came near to us in Jesus."
+        },
+        {
+          "day": 364,
+          "q": "In the new Jerusalem, what gives the city its light?",
+          "options": [
+            "The glory of God and the Lamb",
+            "A giant sun",
+            "Lanterns"
+          ],
+          "explain": "The story ends with God's people living in His light forever."
+        }
+      ]
     }
   ]
 }

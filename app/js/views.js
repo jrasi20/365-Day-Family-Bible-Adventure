@@ -1,20 +1,20 @@
 // Views part 1: onboarding, home dashboard, journey map, shared scenery and celebrations.
 // Each view: { title(r), tab?, music?, render(r) -> html, mount(el, r) }.
 
-import { app } from "./context.js?v=2";
-import { REALMS } from "./content.js?v=2";
-import { audio } from "./audio.js?v=2";
-import { confetti, fireworks, sparkle } from "./fx.js?v=2";
-import { $, $$, esc, icon, dialog, optImg, toast } from "./ui.js?v=2";
-import { plannedDay, welcomeMood, weekStatus, localDateKey } from "./progress.js?v=2";
-import { BADGES } from "./badges.js?v=2";
-import { dayViews } from "./views-day.js?v=2";
-import { journalViews } from "./views-journal.js?v=2";
-import { moreViews, medal } from "./views-more.js?v=2";
-import { quizViews } from "./views-quiz.js?v=2";
-import { uid } from "./storage.js?v=2";
-import { cardUnlocked, cardsEarned } from "./quiz.js?v=2";
-import { scard } from "./views-quiz.js?v=2";
+import { app } from "./context.js?v=3";
+import { REALMS } from "./content.js?v=3";
+import { audio } from "./audio.js?v=3";
+import { confetti, fireworks, sparkle } from "./fx.js?v=3";
+import { $, $$, esc, icon, dialog, optImg, toast } from "./ui.js?v=3";
+import { plannedDay, welcomeMood, weekStatus, localDateKey } from "./progress.js?v=3";
+import { BADGES } from "./badges.js?v=3";
+import { dayViews } from "./views-day.js?v=3";
+import { journalViews } from "./views-journal.js?v=3";
+import { moreViews, medal } from "./views-more.js?v=3";
+import { quizViews } from "./views-quiz.js?v=3";
+import { uid } from "./storage.js?v=3";
+import { cardUnlocked, cardsEarned } from "./quiz.js?v=3";
+import { scard } from "./views-quiz.js?v=3";
 
 // ---------------- shared pieces ----------------
 export const AVATARS = ["star", "sun", "heart", "leaf", "fish", "crown", "dove", "drop", "flame", "moon"];

@@ -1,10 +1,10 @@
 // Shared application context: one place that joins content (repo), saved data (store) and the rules.
 // Views read through these helpers instead of poking at storage directly.
 
-import { completedSet, computeStreaks, localDateKey, markComplete } from "./progress.js?v=2";
-import { badgeContext, evaluate, nextGoal } from "./badges.js?v=2";
+import { completedSet, computeStreaks, localDateKey, markComplete } from "./progress.js?v=3";
+import { badgeContext, evaluate, nextGoal } from "./badges.js?v=3";
 
-import { emptyQuizRepo, cardsEarned } from "./quiz.js?v=2";
+import { emptyQuizRepo, cardsEarned } from "./quiz.js?v=3";
 
 export const app = {
   repo: null,

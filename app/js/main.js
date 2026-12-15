@@ -1,14 +1,14 @@
 // Boot, access gate, onboarding, app shell and hash router.
 
-import { loadContent } from "./content.js?v=2";
-import { createStore, uid } from "./storage.js?v=2";
-import { app } from "./context.js?v=2";
-import { audio } from "./audio.js?v=2";
-import { sky, setMotion, confetti } from "./fx.js?v=2";
-import { $, $$, esc, icon, toast, announce } from "./ui.js?v=2";
-import { localDateKey } from "./progress.js?v=2";
-import { views, celebrateBadges } from "./views.js?v=2";
-import { loadQuizzes } from "./quiz.js?v=2";
+import { loadContent } from "./content.js?v=3";
+import { createStore, uid } from "./storage.js?v=3";
+import { app } from "./context.js?v=3";
+import { audio } from "./audio.js?v=3";
+import { sky, setMotion, confetti } from "./fx.js?v=3";
+import { $, $$, esc, icon, toast, announce } from "./ui.js?v=3";
+import { localDateKey } from "./progress.js?v=3";
+import { views, celebrateBadges } from "./views.js?v=3";
+import { loadQuizzes } from "./quiz.js?v=3";
 
 const VERSION = "1.0.0";
 // Only a one-way fingerprint of the buyer code lives in this public file (code: _etsy_delivery/ACCESS_CODE.txt).

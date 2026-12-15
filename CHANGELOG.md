@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-14 · Quizzes and Scripture cards for all 52 weeks (Claude)
+
+- Weeks 24–52 quizzes written against the final print plan: 145 new questions (260 total) and a KJV memory
+  verse for every Scripture card. All 52 quizzes are stamped and pass `quizzes.py check --strict`.
+- QA now checks that Weeks 40 and 52 open playable quizzes; the card-unlock unit test no longer depends on
+  which weeks have quizzes. App cache bumped to v3 so installed copies fetch the new quizzes.
+
 ## 2026-12-11 · Weekly quizzes, Scripture cards, glossy dashboard (Claude)
 
 - **Weekly family quiz** (`#/quiz/N`): cooperative, no timer, pass-the-device turns, instant gentle
