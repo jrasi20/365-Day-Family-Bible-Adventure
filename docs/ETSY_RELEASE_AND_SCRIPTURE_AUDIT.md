@@ -1,6 +1,6 @@
 # Etsy Release and Scripture-Observation Audit
 
-Date: 2026-12-14
+Date: 2026-12-15
 
 ## Release recommendation
 
@@ -28,20 +28,19 @@ All 52 weekly quizzes are now present and pass the strict alignment check: 52 qu
 
 ## Etsy file-size and 300-DPI audit
 
-Etsy currently permits up to five instant-download files, with a maximum of 20 MB per file. The current five 300-DPI delivery PDFs range from approximately 56 MB to 82 MB each.
+Etsy currently permits up to five instant-download files, with a maximum of 20 MB per file. A final direct-delivery export now passes that limit while preserving every page at **2550 × 3300 pixels (300 DPI at US Letter size)**:
 
-A controlled 300-DPI test using strong JPEG quality 25 still produced **28.11 MB for Part 1 alone**. Reaching the five-file ceiling would require harsher compression, which is not approved for pages containing small rasterized text.
+| Customer file | Global pages | Pages | Size |
+| --- | ---: | ---: | ---: |
+| Part 1 | 1–42 | 42 | 15.65 MB |
+| Part 2 | 43–78 | 36 | 16.87 MB |
+| Part 3 | 79–111 | 33 | 16.09 MB |
+| Part 4 | 112–150 | 39 | 17.52 MB |
+| Part 5 | 151–190 | 40 | 16.09 MB |
 
-An optimal ZIP test on the largest existing part reduced it from **81.73 MB to 65.37 MB** (20.02%). That is a useful packaging reduction, but the ZIP remains more than three times Etsy's 20 MB per-file ceiling. Zipping all five parts therefore does not make direct Etsy attachment feasible.
+The split points keep complete weekly units together. All 190 compressed pages were re-rendered and reviewed as contact sheets; representative dense pages were also inspected at 300 DPI. The original larger PDFs remain the archival masters. A physical actual-size print test of the dense-page packet is still recommended before commercial release because pixel dimensions alone do not guarantee that small rasterized text will print comfortably.
 
-Recommended delivery:
-
-1. Preserve the current 300-DPI PDFs as archival/customer masters.
-2. Upload a lightweight buyer-access PDF to Etsy.
-3. Link that access PDF to the five full 300-DPI downloads on a controlled, durable file host.
-4. Add the interactive URL, clickable button, QR code and manual access code only after the companion passes its release gate.
-
-Do not claim that a heavily compressed file is high quality merely because its metadata says 300 DPI.
+Weeks 1–15 intentionally retain their established, more family-centered visual treatment. They share the same border system, premium palette, footer and global numbering as the rest of the book, and the gradual shift into more varied symbolic and object-based scenes gives the year visual progression. Regenerating all fifteen weeks would add avoidable AI text and Scripture-reference risk without a proportionate usability benefit.
 
 ## Print-legibility preflight
 
